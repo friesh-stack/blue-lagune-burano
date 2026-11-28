@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:36:29.496Z",
+  "updated": "2026-11-28T18:51:16.833Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1019,7 +1019,10 @@
       "text": "Froschkonzert am Teich 🐸 Wasserfrösche bei der Balz – nur Originalton, Lautsprecher an!\nFrog concert at the pond – original sound only, turn the volume up!\n\nFerienwohnungen nah am Ostseestrand auf Rügen: duenenvilla.de",
       "hashtags": "#Frösche #Wasserfrosch #Froschkonzert #Natur #Teich #Ringelnatter #Kohlmeise #Frühling",
       "videoUrl": "https://myburano.com/social/videos/2026-11_froschkonzert.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-11-28T18:51:16.833Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1663909361813074",
+      "error": ""
     },
     {
       "id": "short-froschkonzert-tiktok",
@@ -1032,7 +1035,8 @@
       "text": "Froschkonzert am Teich 🐸 Wasserfrösche bei der Balz – nur Originalton, Lautsprecher an!\nFrog concert at the pond – original sound only, turn the volume up!\n\nFerienwohnungen nah am Ostseestrand auf Rügen: duenenvilla.de",
       "hashtags": "#Frösche #Wasserfrosch #Froschkonzert #Natur #Teich #Ringelnatter #Kohlmeise #Frühling",
       "videoUrl": "https://myburano.com/social/videos/2026-11_froschkonzert.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-froschkonzert-x",
@@ -1046,7 +1050,8 @@
       "hashtags": "#Frösche #Natur #Froschkonzert",
       "videoUrl": "https://myburano.com/social/videos/2026-11_froschkonzert.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-froschkonzert-youtube"
+      "linkFromId": "short-froschkonzert-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-film57_anreise-youtube",
