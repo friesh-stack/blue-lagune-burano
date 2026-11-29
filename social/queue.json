@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:35:34.070Z",
+  "updated": "2026-11-29T17:42:26.606Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1157,7 +1157,10 @@
       "text": "Advent auf Rügen ✨ Seebrücke Sellin, Lichterbäume, das Kurhaus Binz im Lichterglanz – und kaum ein Mensch unterwegs. 🎵 „Gottverlassen in Sellin“\nAdventszeit an der Ostsee 👉 duenenvilla.de",
       "hashtags": "#Rügen #Advent #Sellin #Binz #Baabe #Weihnachten #Ostsee #Lichterglanz",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-11-29T17:42:20.496Z",
+      "resultUrl": "https://www.instagram.com/reel/DgVY_M3h5B7/",
+      "error": ""
     },
     {
       "id": "short-advent-facebook",
@@ -1170,7 +1173,10 @@
       "text": "Advent auf Rügen ✨ Seebrücke Sellin, Lichterbäume, das Kurhaus Binz im Lichterglanz – und kaum ein Mensch unterwegs. 🎵 „Gottverlassen in Sellin“\nAdventszeit an der Ostsee 👉 duenenvilla.de",
       "hashtags": "#Rügen #Advent #Sellin #Binz #Baabe #Weihnachten #Ostsee #Lichterglanz",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-11-29T17:42:26.605Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2442638103234476",
+      "error": ""
     },
     {
       "id": "short-advent-tiktok",
@@ -1183,7 +1189,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-advent-x",
@@ -1197,7 +1204,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-moenchgut_winter-youtube",
