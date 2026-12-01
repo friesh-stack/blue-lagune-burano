@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:11:15.167Z",
+  "updated": "2026-12-01T10:43:51.262Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1110,10 +1110,10 @@
       "link": "https://ostseebad-mönchgut.de",
       "title": "",
       "videoUrl": "https://myburano.com/social/videos/2026-11_film57_anreise.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "hashtags": "#Rügen #Thiessow #DDR #1957 #Camping #Ostsee #Zeitreise #Familienfilm",
       "text": "Sommer 1957: Mit Wagen, Zelt und Kocher geht's nach Thiessow auf Rügen – erst mal muss das Auto repariert werden, dann steht das Zelt im Kiefernwald. Echte Familienaufnahmen von damals. Fortsetzung folgt im Januar!\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-film57_anreise-x",
@@ -1124,11 +1124,11 @@
       "link": "https://ostseebad-mönchgut.de",
       "title": "",
       "videoUrl": "https://myburano.com/social/videos/2026-11_film57_anreise.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "hashtags": "#Rügen #Thiessow #DDR #1957",
       "text": "Wir fahren an die See 🚗 Urlaub in Thiessow 1957 – Teil 1 👉 ostseebad-mönchgut.de",
       "linkFromId": "short-film57_anreise-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent-youtube",
@@ -1189,8 +1189,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
       "title": "",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent-x",
@@ -1204,8 +1204,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent.mp4",
       "title": "",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-moenchgut_winter-youtube",
