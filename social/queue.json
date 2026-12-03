@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:39:03.037Z",
+  "updated": "2026-12-03T11:22:17.028Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1250,7 +1250,10 @@
       "text": "Mönchgut im Advent 🌅 Frischer Schnee am Strand, Schilf im Abendlicht und die Ostsee, die leise heranrollt.\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Winter #Sonnenuntergang #Thiessow #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_winter.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-03T11:22:17.027Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1413752447501918",
+      "error": ""
     },
     {
       "id": "short-moenchgut_winter-tiktok",
@@ -1263,7 +1266,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_winter.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-moenchgut_winter-x",
@@ -1277,7 +1281,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_winter.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-dez_strandgaenge-youtube",
