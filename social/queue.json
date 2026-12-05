@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:55:27.557Z",
+  "updated": "2026-12-05T07:30:39.883Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2101,8 +2101,8 @@
       "text": "Advent im Ostseebad Binz: das Kurhaus in festlichem Rot, ein Lichterkranz vor den Pavillons, ein Weihnachtsbaum auf der Seebrücke – und ein kleiner Schneemann. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Binz #Advent #Kurhaus #Seebrücke #Weihnachten #Ostsee #Winterurlaub",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_binz.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent_binz-x",
@@ -2115,9 +2115,9 @@
       "text": "Advent in Binz ✨ Kurhaus, Seebrücke & Lichter 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Binz #Advent #Kurhaus",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_binz.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-advent_binz-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-erster_schnee-youtube",
