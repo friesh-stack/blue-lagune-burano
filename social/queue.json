@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:40:42.671Z",
+  "updated": "2026-12-07T21:46:35.176Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3119,7 +3119,10 @@
       "text": "Wenn der Sturm über Rügen zieht: Ein umgestürzter Baum liegt auf den Gleisen des Rasenden Roland, geknickte Kiefern am Straßenrand, die Feuerwehr im Einsatz wegen Windbruch und ein stiller Hafen danach. Aufnahmen von einem Wintersturm im Februar 2022. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sturm #RasenderRoland #Wintersturm #Ostsee #Mönchgut #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sturm_roland.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-07T21:46:35.175Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2213721406247601",
+      "error": ""
     },
     {
       "id": "short-sturm_roland-tiktok",
@@ -3132,7 +3135,8 @@
       "text": "Wenn der Sturm über Rügen zieht: Ein umgestürzter Baum liegt auf den Gleisen des Rasenden Roland, geknickte Kiefern am Straßenrand, die Feuerwehr im Einsatz wegen Windbruch und ein stiller Hafen danach. Aufnahmen von einem Wintersturm im Februar 2022. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sturm #RasenderRoland #Wintersturm #Ostsee #Mönchgut #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sturm_roland.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-sturm_roland-x",
@@ -3146,7 +3150,8 @@
       "hashtags": "#Rügen #Sturm #RasenderRoland #Wintersturm",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sturm_roland.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-sturm_roland-youtube"
+      "linkFromId": "short-sturm_roland-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-stille_wintertage-youtube",
