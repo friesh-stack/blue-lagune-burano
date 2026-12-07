@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:02:20.952Z",
+  "updated": "2026-12-07T07:53:28.326Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1343,8 +1343,8 @@
       "text": "Rügen im Dezember: Von Binz am Strand nach Sellin und durch den Wald zurück, von der Seebrücke Sellin über umgestürzte Bäume zum Südstrand – fast ohne Touristen. Bei Ostwind ist der Strand breit, bei Westwind kommt das Wasser bis an die Dünen.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Dezember #Binz #Sellin #Strandspaziergang #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_strandgaenge.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-dez_strandgaenge-x",
@@ -1357,9 +1357,9 @@
       "text": "Einsame Strandgänge auf Rügen im Dezember 🌊 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Dezember #Binz #Sellin",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_strandgaenge.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-dez_strandgaenge-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-weihnachtszauber-youtube",
