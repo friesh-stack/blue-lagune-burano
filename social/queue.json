@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:40:39.114Z",
+  "updated": "2026-12-08T20:18:11.487Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2184,7 +2184,10 @@
       "text": "Wenn Rügen weiß wird: die Seebrücke Sellin im Schnee, eine Seebrücke im Schneetreiben, verschneite Alleen und Buchenwald. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Schnee #Sellin #Seebrücke #Winter #Ostsee #Allee #Winterurlaub",
       "videoUrl": "https://myburano.com/social/videos/2026-12_erster_schnee.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-08T20:18:11.486Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2076648729679197",
+      "error": ""
     },
     {
       "id": "short-erster_schnee-tiktok",
@@ -2197,7 +2200,8 @@
       "text": "Wenn Rügen weiß wird: die Seebrücke Sellin im Schnee, eine Seebrücke im Schneetreiben, verschneite Alleen und Buchenwald. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Schnee #Sellin #Seebrücke #Winter #Ostsee #Allee #Winterurlaub",
       "videoUrl": "https://myburano.com/social/videos/2026-12_erster_schnee.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-erster_schnee-x",
@@ -2211,7 +2215,8 @@
       "hashtags": "#Rügen #Schnee #Sellin #Seebrücke",
       "videoUrl": "https://myburano.com/social/videos/2026-12_erster_schnee.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-erster_schnee-youtube"
+      "linkFromId": "short-erster_schnee-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-advent_moenchgut-youtube",
