@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:37:19.701Z",
+  "updated": "2026-12-09T20:39:35.118Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1481,7 +1481,10 @@
       "text": "Schneehammer auf Rügen ❄️ Im Dezember 2022 versank Mönchgut im Schnee: brechende Äste, ein zugefrorener Hafen und Eisschollen bis zum Horizont.\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Schnee #Winter #Mönchgut #Eis #Ostsee #Schneehammer",
       "videoUrl": "https://myburano.com/social/videos/2026-12_schneehammer.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-09T20:39:35.117Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2319914612190052",
+      "error": ""
     },
     {
       "id": "short-schneehammer-tiktok",
@@ -1494,7 +1497,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_schneehammer.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-schneehammer-x",
@@ -1508,7 +1512,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_schneehammer.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-dez_bernstein-youtube",
