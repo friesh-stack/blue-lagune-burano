@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:18:11.487Z",
+  "updated": "2026-12-09T05:35:21.252Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3146,8 +3146,8 @@
       "text": "Wenn der Sturm über Rügen zieht: Ein umgestürzter Baum liegt auf den Gleisen des Rasenden Roland, geknickte Kiefern am Straßenrand, die Feuerwehr im Einsatz wegen Windbruch und ein stiller Hafen danach. Aufnahmen von einem Wintersturm im Februar 2022. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sturm #RasenderRoland #Wintersturm #Ostsee #Mönchgut #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sturm_roland.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-sturm_roland-x",
@@ -3160,9 +3160,9 @@
       "text": "Wintersturm auf Rügen 🌪️ 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Sturm #RasenderRoland #Wintersturm",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sturm_roland.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-sturm_roland-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-stille_wintertage-youtube",
