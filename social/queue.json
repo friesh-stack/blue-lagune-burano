@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:39:35.118Z",
+  "updated": "2026-12-10T09:27:13.631Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2211,8 +2211,8 @@
       "text": "Wenn Rügen weiß wird: die Seebrücke Sellin im Schnee, eine Seebrücke im Schneetreiben, verschneite Alleen und Buchenwald. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Schnee #Sellin #Seebrücke #Winter #Ostsee #Allee #Winterurlaub",
       "videoUrl": "https://myburano.com/social/videos/2026-12_erster_schnee.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-erster_schnee-x",
@@ -2225,9 +2225,9 @@
       "text": "Erster Schnee auf Rügen ❄️ 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Schnee #Sellin #Seebrücke",
       "videoUrl": "https://myburano.com/social/videos/2026-12_erster_schnee.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-erster_schnee-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent_moenchgut-youtube",
