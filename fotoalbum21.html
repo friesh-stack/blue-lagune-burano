@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotoalbum 21 × 21</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#111827; --brand-2:#F5F5F4; --accent:#FF6A3D;
+  --bg:#F5F5F4; --ink:#111827; --muted:#6B7280; --card:#FFFFFF; --line:#E5E7EB;
+  --paper:#FFFDF8; --paper-ink:#1F2933;
+  --r:14px; --shadow:0 6px 24px rgba(17,24,39,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0B0F17; --ink:#F5F5F4; --muted:#9CA3AF; --card:#141a25; --line:#263042; --shadow:0 6px 24px rgba(0,0,0,.45); }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+header.app{display:flex;align-items:center;gap:12px;padding:18px 16px 6px;max-width:980px;margin:0 auto}
+header.app .logo{width:40px;height:40px;border-radius:12px;background:var(--accent);display:grid;place-items:center;color:#fff;font-family:"Playfair Display",serif;font-weight:700}
+header.app h1{font-size:1.5rem}
+header.app p{margin:0;color:var(--muted);font-size:.88rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px;margin:14px 0}
+.card h2{font-size:1.15rem;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.step{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font:600 .8rem Inter,sans-serif}
+label{display:block;font-size:.82rem;color:var(--muted);margin:10px 0 4px}
+input[type=text],input[type=number],input[type=date],input[type=time],textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);font:inherit}
+textarea{min-height:72px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.switch{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+.switch b{font-weight:600}.switch small{display:block;color:var(--muted)}
+.tgl{position:relative;width:52px;height:30px;flex:none}
+.tgl input{opacity:0;width:0;height:0}
+.tgl span{position:absolute;inset:0;background:#9CA3AF;border-radius:30px;transition:.2s;cursor:pointer}
+.tgl span:before{content:"";position:absolute;width:24px;height:24px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.tgl input:checked+span{background:var(--accent)}
+.tgl input:checked+span:before{transform:translateX(22px)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:12px;padding:11px 16px;font:600 .92rem Inter,sans-serif;cursor:pointer;background:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.small{padding:6px 10px;font-size:.8rem;border-radius:9px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.drop{border:2px dashed var(--line);border-radius:var(--r);padding:22px;text-align:center;cursor:pointer}
+.drop.over{border-color:var(--accent)}
+.muted{color:var(--muted);font-size:.85rem}
+.info{font-size:.85rem;padding:10px 12px;border-radius:10px;background:rgba(255,106,61,.10);margin-top:10px}
+.plist{display:grid;gap:10px;margin-top:12px}
+.pitem{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:10px;border:1px solid var(--line);border-radius:12px}
+.pitem img{width:84px;height:84px;object-fit:cover;border-radius:10px}
+.pitem .meta{display:grid;gap:6px;min-width:0}
+.pitem .dt{display:grid;grid-template-columns:1fr 92px;gap:6px}
+.pitem input{padding:7px 9px;font-size:.85rem}
+.pitem .row{font-size:.8rem}
+.tag{font-size:.72rem;padding:2px 8px;border-radius:20px;border:1px solid var(--line);color:var(--muted)}
+.tag.cover{background:var(--accent);border-color:var(--accent);color:#fff}
+.chk{display:inline-flex;align-items:center;gap:5px;font-size:.8rem;color:var(--ink);margin:0}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:500 .92rem Inter,sans-serif;padding:11px 6px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--accent);color:#fff;font-weight:600}
+.album.c-mittel .page img{filter:saturate(1.22) contrast(1.05)}
+.album.c-stark .page img{filter:saturate(1.5) contrast(1.1) brightness(1.02)}
+.album.f-klein .page figure img{border:.5cqw solid #fff;background:#fff;box-shadow:0 0 0 .12cqw rgba(0,0,0,.14)}
+.album.f-normal .page figure img{border:1.2cqw solid #fff;background:#fff;box-shadow:0 .4cqw 1.2cqw rgba(0,0,0,.2)}
+.tlist{display:grid;gap:10px;margin-top:12px}
+.titem{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:10px;border:1px solid var(--line);border-radius:12px;align-items:start}
+.titem img{width:96px;height:96px;object-fit:cover;border-radius:10px}
+.titem .pg{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.titem .tt{font-family:"Playfair Display",serif;font-weight:700;font-size:1.02rem;line-height:1.25;margin:2px 0 4px}
+.titem .td{font-size:.92rem;line-height:1.45}
+.titem .row{margin-top:8px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--brand);color:#fff;padding:10px 16px;border-radius:12px;font-size:.9rem;opacity:0;transition:.25s;pointer-events:none;z-index:50;max-width:90vw}
+.toast.on{opacity:1}
+footer.sig{text-align:center;color:var(--muted);font-size:.78rem;padding:24px 16px 40px}
+footer.sig a{color:var(--muted)}
+
+/* ---------- Albumseiten ---------- */
+.album{display:grid;gap:18px;margin-top:12px}
+.pagewrap{position:relative}
+.pnum-ui{font-size:.75rem;color:var(--muted);margin-bottom:4px}
+.page{width:100%;aspect-ratio:1/1;container-type:inline-size;background:var(--paper);color:var(--paper-ink);position:relative;overflow:hidden;border-radius:4px;box-shadow:var(--shadow)}
+.page .in{position:absolute;inset:2.6cqw 2.6cqw 3.2cqw;display:flex;flex-direction:column;gap:1.3cqw}
+.page .dhead{font-family:"Playfair Display",serif;font-size:3.6cqw;line-height:1.1;border-bottom:.25cqw solid var(--accent);padding:0 .4cqw 1cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.page .dhead small{display:inline;margin-right:1.6cqw;font-family:Inter,sans-serif;font-size:1.8cqw;color:#7b8494;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.6cqw}
+.page .dcont{padding:0 .4cqw;font-family:Inter,sans-serif;font-size:1.7cqw;color:#7b8494;letter-spacing:.06em;text-transform:uppercase}
+.page .ph{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2cqw;min-height:0}
+.page .prow{display:flex;gap:1.2cqw;justify-content:center;flex:none}
+.page .prow figure{flex:none}
+.page .prow.side{gap:1.9cqw;align-items:stretch}
+.page .ptext{flex:none;display:flex;flex-direction:column;justify-content:safe center;gap:1.6cqw;overflow:hidden}
+.page .ptext.tl{text-align:right;border-right:.3cqw solid var(--accent);padding-right:1.6cqw}
+.page .ptext.tr{border-left:.3cqw solid var(--accent);padding-left:1.6cqw}
+.page .pt b{display:block;font-family:"Playfair Display",serif;font-size:2.5cqw;line-height:1.15;font-weight:700;color:#1f2933}
+.page .pt span{display:block;margin-top:.7cqw;font-size:1.95cqw;line-height:2.75cqw;color:#4b5563}
+.page .pt i{display:block;font-style:normal;font-size:1.5cqw;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.3cqw}
+.page figure{margin:0;display:flex;flex-direction:column;min-height:0;min-width:0}
+.page figure img{flex:1;background:transparent;width:100%;min-height:0;object-fit:cover;border-radius:.6cqw;display:block}
+.page figcaption{font-size:1.85cqw;height:3cqw;line-height:3.2cqw;color:#374151;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.page figcaption b{font-weight:600}
+.page figcaption.fd{height:7.6cqw;white-space:normal;overflow:hidden}
+.page figcaption.fd b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:3cqw}
+.page figcaption.fd span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:1.6cqw;line-height:2.25cqw;color:#6b7280;font-style:italic}
+.page .pno{position:absolute;bottom:.7cqw;left:0;right:0;text-align:center;font-size:1.5cqw;line-height:1.6cqw;color:#9aa3af}
+.l1{grid-template:1fr/1fr}
+.l2{grid-template:1fr 1fr/1fr}
+.l2.wide{grid-template:1fr/1fr 1fr}
+.l3{grid-template:1.3fr 1fr/1fr 1fr}.l3 figure:first-child{grid-column:1/3}
+.l4{grid-template:1fr 1fr/1fr 1fr}
+.l5{grid-template:1.25fr 1fr/repeat(6,1fr)}.l5 figure:nth-child(-n+2){grid-column:span 3}.l5 figure:nth-child(n+3){grid-column:span 2}
+.l6{grid-template:1fr 1fr/repeat(3,1fr)}
+.lw{grid-template-columns:1fr 1fr;grid-auto-rows:1fr}.lw .wf{grid-column:1/-1}
+.lmany{grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr}
+/* Intro */
+.cover .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.62))}
+.cover .ct{position:absolute;left:7cqw;right:7cqw;bottom:9cqw;color:#fff}
+.cover.nophoto .ct{color:var(--paper-ink);top:30cqw;bottom:auto}
+.cover h2{font-size:9cqw;line-height:1.02;font-weight:700}
+.cover .motto{font-family:"Playfair Display",serif;font-style:italic;font-size:4cqw;margin-top:2cqw;opacity:.95}
+.cover .cdate{position:absolute;left:7cqw;right:7cqw;bottom:4cqw;font-size:2.4cqw;letter-spacing:.1em;text-transform:uppercase;color:#fff;opacity:.92}
+.cover.nophoto .cdate{color:#7b8494}
+.cover .bar{width:12cqw;height:.6cqw;background:var(--accent);margin-bottom:2.4cqw}
+/* Abspann */
+.endp .in{justify-content:center;text-align:center;gap:3cqw}
+.endp h3{font-size:7cqw}
+.endp .lbl{font-size:2cqw;letter-spacing:.14em;text-transform:uppercase;color:#7b8494}
+.endp .names{font-family:"Playfair Display",serif;font-size:3.6cqw;line-height:1.35;white-space:pre-line}
+.endp .mosaic{display:grid;grid-template-columns:repeat(10,1fr);gap:.5cqw;margin:1cqw 6cqw}
+.endp .mosaic img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.3cqw}
+.endp .small{font-size:1.7cqw;color:#7b8494;line-height:1.5}
+
+@media print{
+  @page{size:210mm 210mm;margin:0}
+  body{background:#fff}
+  header.app,.card:not(.albumcard),.albumcard>h2,.albumcard>.row,.albumcard>.info,.pnum-ui,footer.sig,.toast{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .card.albumcard{border:0;box-shadow:none;padding:0;margin:0;background:none}
+  .album{display:block;margin:0}
+  .page{width:210mm;height:210mm;aspect-ratio:auto;border-radius:0;box-shadow:none;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="app">
+  <div class="logo">21</div>
+  <div><h1>Fotoalbum 21 × 21</h1><p>Fotos rein, Orte automatisch erkannt, quadratisches Album als PDF raus.</p></div>
+</header>
+
+<div class="wrap">
+
+  <section class="card">
+    <h2><span class="step">1</span> Album einrichten</h2>
+    <label for="title">Überschrift</label>
+    <input id="title" type="text" placeholder="z. B. 10.000 Schritte">
+    <label for="motto">Motiv / Motto</label>
+    <input id="motto" type="text" placeholder="z. B. Unterwegs im Stadtzentrum von Hamburg">
+    <div class="grid2">
+      <div><label for="pages">Seiten (inkl. Intro &amp; Abspann)</label><input id="pages" type="number" min="3" max="120"></div>
+      <div><label for="maxPhotos">Höchstzahl Fotos</label><input id="maxPhotos" type="number" min="1" max="300"></div>
+    </div>
+    <div class="switch">
+      <div><b>Orte recherchieren &amp; Bildunterschriften</b><small>Gebäude, Straße und Viertel aus den GPS-Daten der Fotos</small></div>
+      <label class="tgl"><input id="geo" type="checkbox"><span></span></label>
+    </div>
+    <div class="switch">
+      <div><b>Gebäude per KI erkennen</b><small>Claude bestimmt Gebäude und Stadtteile auf allen Fotos (bei Aussichtsfotos: was man sieht) – über deinen Worker</small></div>
+      <label class="tgl"><input id="ki" type="checkbox"><span></span></label>
+    </div>
+    <div class="switch">
+      <div><b>Gebäudebeschreibung</b><small>Ein lockerer Satz unter jedem Foto</small></div>
+      <label class="tgl"><input id="descSw" type="checkbox"><span></span></label>
+    </div>
+    <details class="muted" style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;color:var(--ink)">▸ Weitere Einstellungen (hier antippen) – KI und Standortverlauf</summary>
+      <label for="kiUrl">Worker-Adresse</label><input id="kiUrl" type="text">
+      <label for="kiKey">API-Key (leer lassen, wenn der Worker ihn hat)</label><input id="kiKey" type="text" autocomplete="off">
+      <label>Google-Zeitachse (Standortverlauf) – ordnet Fotos per Uhrzeit einen Ort zu</label>
+      <div class="row"><button type="button" class="btn ghost small" id="pickTl">Zeitachse laden (Timeline.json)</button><span id="tlInfo"></span>
+      <input id="fileTl" type="file" accept=".json,application/json" hidden></div>
+      <p style="margin:6px 0 0">Export am Handy: Einstellungen → Standort → Standortdienste → Zeitachse → <b>Zeitachsen-Daten exportieren</b>. Die Datei bleibt auf deinem Gerät.</p>
+    </details>
+    <div class="switch">
+      <div><b>Personen nicht anschneiden</b><small>Erkennt Menschen und Gesichter und legt den Ausschnitt so, dass Köpfe ganz im Bild bleiben</small></div>
+      <label class="tgl"><input id="protect" type="checkbox"><span></span></label>
+    </div>
+    <label>Farbintensität der Fotos</label>
+    <div class="seg" id="color">
+      <button type="button" data-v="keine">Keine</button><button type="button" data-v="mittel">Mittel</button><button type="button" data-v="stark">Stark</button>
+    </div>
+    <label>Seitengestaltung</label>
+    <div class="seg" id="style" style="grid-template-columns:1fr 1fr">
+      <button type="button" data-v="locker">Aufgelockert</button><button type="button" data-v="klassisch">Klassisch</button>
+    </div>
+    <label>Umrandung der Fotos</label>
+    <div class="seg" id="frame">
+      <button type="button" data-v="ohne">Ohne</button><button type="button" data-v="klein">Klein</button><button type="button" data-v="normal">Normal</button>
+    </div>
+    <label for="credits">Abspann – wer hat fotografiert und bearbeitet? (eine Zeile pro Person)</label>
+    <textarea id="credits" placeholder="Fotos: …&#10;Bearbeitung: …"></textarea>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">2</span> Fotos laden</h2>
+    <div class="drop" id="drop">
+      <b>Fotos auswählen</b><br><span class="muted">oder hierher ziehen · JPG mit Kamera-Metadaten (Datum, GPS)</span>
+      <input id="file" type="file" accept="image/*" multiple hidden>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn ghost small" id="pickDocs">Aus „Dateien“ wählen</button>
+      <button class="btn small" id="pickZip">ZIP mit Fotos laden (mit GPS)</button>
+      <input id="file2" type="file" multiple hidden>
+      <input id="file3" type="file" accept=".zip,application/zip,application/x-zip-compressed" multiple hidden>
+    </div>
+    <details class="muted" style="margin-top:8px"><summary>So kommen die GPS-Daten vom Handy mit</summary>
+      <p style="margin:6px 0 0">Android löscht den Standort, wenn eine Webseite einzelne Fotos liest – Fotos in einer ZIP-Datei bleiben unangetastet.<br>
+      1. App <b>Eigene Dateien</b> öffnen → Bilder → Fotos markieren.<br>
+      2. ⋮ → <b>Komprimieren</b> → Name eingeben → ZIP wird erstellt.<br>
+      3. Hier „ZIP mit Fotos laden“ tippen und die ZIP wählen.<br>
+      Die Diagnose unter jedem Foto zeigt, ob GPS angekommen ist. Sicherster Weg: Fotos per Quick Share auf den Computer und die App dort in Chrome öffnen.</p></details>
+    <div class="row" style="display:none">
+    </div>
+    <label for="area">Gebiet für die Ortssuche bei Fotos ohne GPS</label>
+    <input id="area" type="text" placeholder="z. B. Hamburg">
+    <div class="row" style="margin-top:10px;justify-content:space-between">
+      <span class="muted" id="count">0 Fotos</span>
+      <span class="row">
+        <button class="btn ghost small" id="regeo">Orte neu suchen</button>
+        <button class="btn ghost small" id="clear">Alle entfernen</button>
+      </span>
+    </div>
+    <div id="geoProg" class="muted" style="margin-top:6px"></div>
+    <div class="plist" id="plist"></div>
+  </section>
+
+  <section class="card albumcard">
+    <h2><span class="step">3</span> Vorschau</h2>
+    <div class="row">
+      <button class="btn" id="pdf">PDF herunterladen</button>
+      <select id="dpi" style="padding:10px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);font:inherit">
+        <option value="300">Druckqualität · 300 dpi</option>
+        <option value="200">Gut · 200 dpi (kleinere Datei)</option>
+        <option value="120">Zum Ansehen · 120 dpi</option>
+      </select>
+      <button class="btn ghost small" id="print">Drucken …</button>
+    </div>
+    <div id="pdfLinks" class="row" style="margin-top:10px" hidden></div>
+    <div class="muted" id="pdfProg" style="margin-top:6px">Jede Seite 21 × 21 cm, Fotos und Texte als Bild in voller Auflösung – geeignet für Fotobuch-Druckdienste.</div>
+    <div class="info" id="albumInfo" hidden></div>
+    <div class="album" id="album"></div>
+  </section>
+
+  <section class="card" id="textCard">
+    <h2><span class="step">4</span> Texte für CEWE</h2>
+    <p class="muted" style="margin:0 0 10px">Alle Bildtexte mit Vorschaubild in Album-Reihenfolge – zum Kopieren in den CEWE Fotoshop.</p>
+    <div class="row">
+      <button class="btn" id="copyAll">Alle Texte kopieren</button>
+      <button class="btn ghost" id="textFile">Textliste als Datei (für den PC)</button>
+    </div>
+    <div id="textFileLink" class="row" style="margin-top:8px" hidden></div>
+    <div class="tlist" id="tlist"></div>
+  </section>
+</div>
+
+<footer class="sig">Ein friesh-stack Projekt · <a href="https://myburano.com">Burano</a> · <a href="https://friesh-stack.github.io/venezia/">Venice Chronicle</a><br>Ortsdaten © OpenStreetMap-Mitwirkende · Wikipedia</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ================= Zustand & Speicher ================= */
+const DEF = {title:"10.000 Schritte", motto:"Unterwegs im Stadtzentrum von Hamburg", pages:26, maxPhotos:60, geo:true, protect:true, color:"keine", frame:"ohne", style:"locker", area:"Hamburg", ki:true, desc:true, kiUrl:"https://blue-lagune-proxy.friesh.workers.dev/v1/messages", credits:"", coverId:null};
+let S = {...DEF};
+let P = [];               // Fotos
+let geoCache = {};
+const $ = id => document.getElementById(id);
+
+function idb(){return new Promise((res,rej)=>{const r=indexedDB.open("fotoalbum21",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function dbGet(k){try{const d=await idb();return await new Promise(r=>{const q=d.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>r(q.result);q.onerror=()=>r(null);});}catch(e){return null;}}
+async function dbPut(k,v){try{const d=await idb();d.transaction("kv","readwrite").objectStore("kv").put(v,k);}catch(e){}}
+let saveT; function save(){clearTimeout(saveT);saveT=setTimeout(()=>{dbPut("settings",S);dbPut("photos",P);dbPut("geo",geoCache);},400);}
+
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),3200);}
+const uid=()=>Math.random().toString(36).slice(2,10);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ================= EXIF lesen (JPEG) ================= */
+async function readExif(file){
+  const out={date:null,lat:null,lon:null,fmt:"?",exif:false,gpsIfd:false,gpsZero:false};
+  try{
+    const buf=await file.slice(0,262144).arrayBuffer(); const v=new DataView(buf);
+    const head=new Uint8Array(buf.slice(0,16));const h=String.fromCharCode(...head);
+    out.fmt=v.getUint16(0)===0xFFD8?"JPEG":/ftyp(heic|heix|mif1|hevc|heim)/.test(h)?"HEIC":h.startsWith("\x89PNG")?"PNG":/WEBP/.test(h)?"WebP":(file.type||"unbekannt");
+    if(v.getUint16(0)!==0xFFD8) return out;
+    let o=2;
+    while(o<v.byteLength-4){
+      const m=v.getUint16(o); const len=v.getUint16(o+2);
+      if(m===0xFFE1 && v.getUint32(o+4)===0x45786966){ out.exif=true; parseTiff(v,o+10,out); break; }
+      if((m&0xFF00)!==0xFF00) break;
+      o+=2+len;
+    }
+  }catch(e){}
+  return out;
+}
+function parseTiff(v,t,out){
+  const le=v.getUint16(t)===0x4949;
+  const u16=p=>v.getUint16(p,le), u32=p=>v.getUint32(p,le);
+  const ifd=(p,cb)=>{const n=u16(p);for(let i=0;i<n;i++){const e=p+2+i*12;cb(u16(e),u16(e+2),u32(e+4),e+8);}};
+  const str=(off,cnt)=>{let s="";for(let i=0;i<cnt-1;i++)s+=String.fromCharCode(v.getUint8(t+off+i));return s;};
+  const rat3=off=>{const r=i=>u32(t+off+i*8)/u32(t+off+i*8+4);return r(0)+r(1)/60+r(2)/3600;};
+  let exifP=0,gpsP=0,dt0=null;
+  ifd(t+u32(t+4),(tag,type,cnt,vp)=>{ if(tag===0x8769)exifP=u32(vp); if(tag===0x8825)gpsP=u32(vp); if(tag===0x0132)dt0=str(u32(vp),cnt); });
+  let dt=null;
+  if(exifP) ifd(t+exifP,(tag,type,cnt,vp)=>{ if(tag===0x9003) dt=str(u32(vp),cnt); });
+  dt=dt||dt0;
+  if(dt&&/^\d{4}:\d\d:\d\d \d\d:\d\d/.test(dt)) out.date=dt.slice(0,10).replace(/:/g,"-")+"T"+dt.slice(11,19);
+  if(gpsP){ out.gpsIfd=true;
+    let latR="N",lonR="E",lat=null,lon=null;
+    ifd(t+gpsP,(tag,type,cnt,vp)=>{
+      if(tag===1)latR=String.fromCharCode(v.getUint8(vp));
+      if(tag===3)lonR=String.fromCharCode(v.getUint8(vp));
+      if(tag===2)lat=rat3(u32(vp));
+      if(tag===4)lon=rat3(u32(vp));
+    });
+    if(lat!=null&&lon!=null&&!lat&&!lon) out.gpsZero=true;
+    if(lat!=null&&lon!=null&&isFinite(lat)&&isFinite(lon)&&(lat||lon)){out.lat=latR==="S"?-lat:lat;out.lon=lonR==="W"?-lon:lon;}
+  }
+}
+function localIso(ms){const d=new Date(ms),z=n=>String(n).padStart(2,"0");return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}T${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`;}
+
+let exifrP=null;
+async function readExifFallback(file,out){
+  try{
+    exifrP=exifrP||import("https://cdn.jsdelivr.net/npm/exifr@7.1.3/dist/full.esm.mjs");
+    const ex=(await exifrP).default;
+    const g=await ex.gps(file).catch(()=>null);
+    if(g&&isFinite(g.latitude)&&isFinite(g.longitude)&&(g.latitude||g.longitude)){out.lat=g.latitude;out.lon=g.longitude;out.via="exifr";}
+    if(!out.date){const d=await ex.parse(file,["DateTimeOriginal","CreateDate"]).catch(()=>null);const dt=d&&(d.DateTimeOriginal||d.CreateDate);if(dt instanceof Date&&!isNaN(dt))out.date=localIso(dt.getTime());}
+  }catch(e){out.fallbackErr=true;}
+  return out;
+}
+function diagText(ex,f){
+  const parts=[ex.fmt,(f.size/1048576).toFixed(1)+" MB"];
+  if(ex.lat!=null) parts.push("GPS gelesen"+(ex.via?" (2. Leser)":""));
+  else if(ex.gpsZero) parts.push("GPS-Felder leer (0,0) – beim Auswählen entfernt");
+  else if(ex.gpsIfd) parts.push("GPS-Block da, aber unlesbar");
+  else if(ex.exif) parts.push("EXIF da, kein GPS-Block – beim Auswählen entfernt?");
+  else parts.push("keine EXIF-Daten");
+  return parts.join(" · ");
+}
+
+/* ================= Bild verkleinern ================= */
+async function shrink(file,max=2480){
+  let bmp;
+  try{bmp=await createImageBitmap(file,{imageOrientation:"from-image"});}
+  catch(e){bmp=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=URL.createObjectURL(file);});}
+  const w0=bmp.width,h0=bmp.height,k=Math.min(1,max/Math.max(w0,h0));
+  const c=document.createElement("canvas");c.width=Math.round(w0*k);c.height=Math.round(h0*k);
+  c.getContext("2d").drawImage(bmp,0,0,c.width,c.height);
+  return {src:c.toDataURL("image/jpeg",.9),w:c.width,h:c.height};
+}
+
+/* ================= Doppelte Fotos erkennen ================= */
+async function dhash(src){
+  const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});
+  // erst sanft auf 180×160 verkleinern, dann Blöcke mitteln -> unempfindlich gegen Größe/Kompression
+  const c=document.createElement("canvas");c.width=180;c.height=160;const g=c.getContext("2d",{willReadFrequently:true});
+  g.imageSmoothingEnabled=true;g.imageSmoothingQuality="high";g.drawImage(img,0,0,180,160);
+  const d=g.getImageData(0,0,180,160).data;const L=[];
+  for(let by=0;by<8;by++)for(let bx=0;bx<9;bx++){let s=0;for(let y=by*20;y<by*20+20;y++)for(let x=bx*20;x<bx*20+20;x++){const i=(y*180+x)*4;s+=d[i]*.3+d[i+1]*.59+d[i+2]*.11;}L.push(s);}
+  let bits="";for(let y=0;y<8;y++)for(let x=0;x<8;x++)bits+=L[y*9+x]>L[y*9+x+1]?"1":"0";
+  return bits;
+}
+const hamming=(a,b)=>{let n=0;for(let i=0;i<a.length;i++)if(a[i]!==b[i])n++;return n;};
+const DUP=6; // max. abweichende Bits = gleiches Motiv
+const isDup=(dh,list)=>list.find(q=>q.dh&&hamming(q.dh,dh)<=DUP);
+async function dedupeExisting(){
+  for(const p of P)if(!p.dh){try{p.dh=await dhash(p.src);}catch(e){}}
+  const keep=[],gone=[];
+  for(const p of P){const q=isDup(p.dh||"",keep);if(p.dh&&q){
+      if(p.lat!=null&&q.lat==null){keep[keep.indexOf(q)]=p;gone.push(q);}else gone.push(p);
+    }else keep.push(p);}
+  if(gone.length){P=keep;if(gone.some(g=>g.id===S.coverId))S.coverId=null;save();renderList();renderAlbum();toast(`${gone.length} doppelte${gone.length>1?"":"s"} Foto${gone.length>1?"s":""} entfernt.`);}
+}
+
+/* ================= Fotos hinzufügen ================= */
+let zipLib=null;
+function loadZip(){return zipLib=zipLib||new Promise((res,rej)=>{if(window.JSZip)return res(window.JSZip);const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js";sc.onload=()=>res(window.JSZip);sc.onerror=()=>{zipLib=null;rej();};document.head.appendChild(sc);});}
+async function sniff(f){const b=new Uint8Array(await f.slice(0,16).arrayBuffer());const h=String.fromCharCode(...b);
+  if(b[0]===0xFF&&b[1]===0xD8)return"image/jpeg";if(/ftyp(heic|heix|mif1|hevc|heim)/.test(h))return"image/heic";if(b[0]===0x89&&h.slice(1,4)==="PNG")return"image/png";if(h.slice(8,12)==="WEBP")return"image/webp";if(b[0]===0x50&&b[1]===0x4B)return"zip";return null;}
+async function expandFiles(list){
+  const out=[];
+  for(const f of list){
+    const kind=await sniff(f);
+    if(kind==="zip"){
+      let JSZip;try{JSZip=await loadZip();}catch(e){toast("ZIP-Leser konnte nicht geladen werden (Internet?).");continue;}
+      try{
+        const z=await JSZip.loadAsync(f);const entries=Object.values(z.files).filter(e=>!e.dir&&!/(^|\/)(__MACOSX|\.)/.test(e.name));
+        entries.sort((a,b)=>a.name.localeCompare(b.name));
+        for(const e of entries){
+          const blob=await e.async("blob");const base=e.name.split("/").pop();
+          const t=await sniff(blob);if(!t||t==="zip")continue;
+          out.push(new File([blob],base.replace(/\.(txt|bin|dat)$/i,""),{type:t,lastModified:e.date?e.date.getTime():Date.now()}));
+        }
+        toast(`ZIP entpackt: ${out.length} Fotos gefunden.`);
+      }catch(e){toast(`${f.name} ist keine lesbare ZIP-Datei.`);}
+    }else if(kind){out.push(f.type?f:new File([f],f.name,{type:kind,lastModified:f.lastModified}));}
+  }
+  return out;
+}
+async function addFiles(files){
+  files=await expandFiles([...files]);
+  const free=S.maxPhotos-P.length;
+  if(free<=0){toast(`Höchstzahl von ${S.maxPhotos} Fotos erreicht.`);return;}
+  if(files.length>free){toast(`Nur ${free} von ${files.length} Fotos übernommen (Höchstzahl ${S.maxPhotos}).`);files=files.slice(0,free);}
+  let n=0,dups=0;const before=new Set(P.map(p=>p.id));
+  for(const f of files){
+    $("count").textContent=`Lade ${++n} / ${files.length} …`;
+    try{
+      const ex=await readExif(f); if(ex.lat==null||!ex.date) await readExifFallback(f,ex);
+      let img; try{img=await shrink(f);}catch(e){toast(`${f.name}: Format ${ex.fmt} kann der Browser nicht anzeigen – bitte als JPG speichern.`);continue;}
+      let dh=null;try{dh=await dhash(img.src);}catch(e){}
+      if(dh){const q=isDup(dh,P);if(q){dups++;if(q.lat==null&&ex.lat!=null){q.lat=ex.lat;q.lon=ex.lon;q.geoStatus="wait";q.diag=diagText(ex,f);}continue;}}
+      P.push({id:uid(),dh,src:img.src,w:img.w,h:img.h,name:f.name,
+        date:ex.date||localIso(f.lastModified),dateFromExif:!!ex.date,
+        lat:ex.lat,lon:ex.lon,diag:diagText(ex,f),caption:"",captionAuto:"",showCaption:true,full:false,heads:null,detect:"wait",geoStatus:ex.lat!=null?"wait":"nogps"});
+    }catch(e){toast(`${f.name} konnte nicht gelesen werden.`);}
+  }
+  sortP(); save(); renderList(); renderAlbum(); runGeo(); runDetect(); runFind();
+  const added=P.filter(p=>!before.has(p.id));
+  if(dups)toast(`${dups} doppelte${dups>1?"":"s"} Foto${dups>1?"s":""} übersprungen – jedes Motiv kommt nur einmal ins Album.`);
+}
+const sortP=()=>P.sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+
+/* ================= Orts-Recherche ================= */
+let geoRunning=false;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function lookup(lat,lon){
+  const key=lat.toFixed(4)+","+lon.toFixed(4);
+  if(geoCache[key]) return geoCache[key];
+  let nom=null,wiki=null;
+  try{
+    const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}&zoom=18&addressdetails=1&accept-language=de`);
+    if(r.ok) nom=await r.json();
+  }catch(e){}
+  try{
+    const r=await fetch(`https://de.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=${lat}|${lon}&gsradius=120&gslimit=3&format=json&origin=*`);
+    if(r.ok){const j=await r.json();wiki=(j.query&&j.query.geosearch||[])[0]||null;}
+  }catch(e){}
+  const a=(nom&&nom.address)||{};
+  const road=a.road||a.pedestrian||a.footway||a.square||a.path||"";
+  const street=road?(road+(a.house_number?" "+a.house_number:"")):"";
+  const area=a.suburb||a.quarter||a.neighbourhood||a.city_district||"";
+  let main=(nom&&nom.name&&nom.name!==road)?nom.name:"";
+  if(!main&&wiki&&wiki.dist<70) main=wiki.title;
+  const caption=[main,[street,area].filter(Boolean).join(", ")].filter(Boolean).join(" · ") || (a.city||a.town||a.village||"");
+  const res={caption,ok:!!(nom||wiki)};
+  if(res.ok) geoCache[key]=res;
+  return res;
+}
+async function runGeo(force=false){
+  if(!S.geo||geoRunning) return;
+  geoRunning=true;
+  const todo=P.filter(p=>p.lat!=null&&(force||p.geoStatus==="wait"||p.geoStatus==="err"));
+  let i=0;
+  for(const p of todo){
+    if(!S.geo) break;
+    $("geoProg").textContent=`Orte werden recherchiert … ${++i} / ${todo.length}`;
+    const cached=geoCache[p.lat.toFixed(4)+","+p.lon.toFixed(4)];
+    const r=await lookup(p.lat,p.lon);
+    if(r.ok){
+      if(!p.caption||p.caption===p.captionAuto) p.caption=r.caption;
+      p.captionAuto=r.caption; p.geoHint=r.caption; p.geoStatus="ok";
+    } else p.geoStatus="err";
+    updateItem(p); renderAlbum(); save();
+    if(!cached) await sleep(1100); // Nominatim: max. 1 Anfrage pro Sekunde
+  }
+  $("geoProg").textContent=todo.length?"Orte recherchiert. Texte lassen sich unten ändern.":"";
+  geoRunning=false;
+}
+
+/* ================= Ortsfindung ohne GPS ================= */
+let TL=[]; // Zeitachse: [ms, lat, lon] sortiert
+const photoMs=p=>p.date?new Date(p.date).getTime():NaN;
+function parseCoord(v){
+  if(typeof v!=="string")return null;
+  const m=v.match(/(-?\d{1,3}\.\d+)\s*°?\s*,\s*(-?\d{1,3}\.\d+)/);
+  if(!m)return null;const a=+m[1],b=+m[2];return Math.abs(a)<=90&&Math.abs(b)<=180?[a,b]:null;
+}
+const toMs=v=>{if(v==null)return NaN;if(typeof v==="number")return v>1e11?v:v*1000;if(/^\d+$/.test(v))return +v;return new Date(v).getTime();};
+function parseTimeline(j){
+  const pts=[];
+  const walk=(o,ctx)=>{
+    if(Array.isArray(o)){o.forEach(x=>walk(x,ctx));return;}
+    if(!o||typeof o!=="object")return;
+    const c={s:ctx.s,e:ctx.e};
+    if(o.startTime){c.s=toMs(o.startTime);c.e=toMs(o.endTime);}
+    let t=NaN;
+    if(o.timestamp!=null)t=toMs(o.timestamp);else if(o.timestampMs!=null)t=toMs(o.timestampMs);else if(o.time!=null)t=toMs(o.time);
+    else if(o.durationMinutesOffsetFromStartTime!=null&&isFinite(c.s))t=c.s+(+o.durationMinutesOffsetFromStartTime)*60000;
+    if(o.latitudeE7!=null&&o.longitudeE7!=null){const tt=isFinite(t)?t:c.s;if(isFinite(tt))pts.push([tt,o.latitudeE7/1e7,o.longitudeE7/1e7]);}
+    for(const [k,v] of Object.entries(o)){
+      if(typeof v==="string"&&/latlng|point|placelocation|location|position/i.test(k)){
+        const xy=parseCoord(v);if(!xy)continue;
+        if(isFinite(t))pts.push([t,xy[0],xy[1]]);
+        else{if(isFinite(c.s))pts.push([c.s,xy[0],xy[1]]);if(isFinite(c.e))pts.push([c.e,xy[0],xy[1]]);}
+      }else if(v&&typeof v==="object")walk(v,c);
+    }
+  };
+  walk(j,{s:NaN,e:NaN});
+  return pts.filter(p=>isFinite(p[0])).sort((a,b)=>a[0]-b[0]);
+}
+function matchTimeline(ms){
+  if(!TL.length||!isFinite(ms))return null;
+  let lo=0,hi=TL.length-1;while(lo<hi){const m=(lo+hi)>>1;if(TL[m][0]<ms)lo=m+1;else hi=m;}
+  const a=TL[lo-1],b=TL[lo];const W=60*60000,N=30*60000;
+  if(a&&b&&ms-a[0]<=W&&b[0]-ms<=W&&b[0]>a[0]){const f=(ms-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];}
+  const best=[a,b].filter(Boolean).sort((x,y)=>Math.abs(x[0]-ms)-Math.abs(y[0]-ms))[0];
+  return best&&Math.abs(best[0]-ms)<=N?[best[1],best[2]]:null;
+}
+async function kiLocate(p){
+  const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=p.src;});
+  const k=Math.min(1,1024/Math.max(img.naturalWidth,img.naturalHeight));const c=document.createElement("canvas");
+  c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+  const data=c.toDataURL("image/jpeg",.8).split(",")[1];
+  const t=photoMs(p);const near=P.filter(q=>q!==p&&q.caption&&Math.abs(photoMs(q)-t)<90*60000).slice(0,4).map(q=>q.caption);
+  const gpsHint=p.lat!=null?`Standort des Fotografen laut ${p.locSource==="timeline"?"Zeitachse":"GPS"}: ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}${p.geoHint?" ("+p.geoHint+")":""}.`:"Kein GPS-Standort bekannt.";
+  const prompt=`Du schreibst Bildunterschriften für das Fotoalbum "${S.title}" (${S.motto}). Gebiet: ${S.area||"unbekannt"}. Aufnahme: ${p.date?p.date.replace("T"," "):"unbekannt"}. ${gpsHint}${near.length?" Fotos kurz davor/danach: "+near.join("; ")+".":""}
+Im Mittelpunkt stehen die GEBÄUDE, Bauwerke und Orte. Personen sind nur Beiwerk: nicht erwähnen, nicht beschreiben.
+1. Bestimme das wichtigste Gebäude/Bauwerk im Bild (Namen; Schilder und Schriftzüge lesen), dazu Straße und Stadtteil.
+2. Ist das Foto von oben über die Stadt aufgenommen (Kirchturm, Kuppel, Aussichtsplattform, Dach): beschreibe NICHT den Standort, sondern die sichtbaren Stadtteile und markanten Bauwerke. Dann aussicht=true und titel z. B. "Blick über Neustadt bis zur HafenCity".
+3. Innenaufnahme: das Gebäude, in dem sie entstand.
+4. beschreibung: EIN lockerer, augenzwinkernder Satz über das Gebäude bzw. die Aussicht (Architektur, Geschichte, Kurioses), höchstens 110 Zeichen. Keine Nebensächlichkeiten wie Gegenstände, Essen, Getränke, Deko, Gerüste, Baustellen, Autos, Wetter. Nichts erfinden – im Zweifel allgemeiner bleiben.
+Antworte nur mit JSON: {"titel":"","strasse":"","viertel":"","beschreibung":"","aussicht":false,"sicher":"hoch|mittel|niedrig"}`;
+  const headers={"Content-Type":"application/json","anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"};
+  const key=(S.kiKey||"").trim()||(()=>{try{return localStorage.getItem("bl_api_key")||"";}catch(e){return"";}})();
+  if(key)headers["x-api-key"]=key;
+  const r=await fetch(S.kiUrl,{method:"POST",headers,body:JSON.stringify({model:"claude-sonnet-4-6",max_tokens:400,
+    messages:[{role:"user",content:[{type:"image",source:{type:"base64",media_type:"image/jpeg",data}},{type:"text",text:prompt}]}]})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const d=await r.json();const txt=(d.content||[]).map(x=>x.text||"").join("");
+  const m=txt.match(/\{[\s\S]*\}/);if(!m)throw new Error("keine Antwort");
+  const o=JSON.parse(m[0]);
+  const titel=o.titel||o.ort||"";
+  const caption=o.aussicht?titel:[titel,[o.strasse,o.viertel].filter(Boolean).join(", ")].filter(Boolean).join(" · ");
+  return {caption,desc:(o.beschreibung||"").trim(),sure:o.sicher||"mittel"};
+}
+let findRunning=false;const KIV=2;
+const kiTxt={wait:"KI erkennt Gebäude",ok:"KI-Text",weak:"KI unsicher – bitte prüfen",err:"KI nicht erreichbar"};
+async function runFind(){
+  if(!S.geo||findRunning)return;findRunning=true;
+  // 1. Zeitachse, 2. Nachbarfoto mit GPS (±15 min)
+  for(const p of P){
+    if(p.lat!=null||p.manualLoc)continue;
+    const ms=photoMs(p);let xy=matchTimeline(ms),src="timeline";
+    if(!xy){const q=P.filter(q=>q.lat!=null&&!q.locSource&&Math.abs(photoMs(q)-ms)<=15*60000).sort((a,b)=>Math.abs(photoMs(a)-ms)-Math.abs(photoMs(b)-ms))[0];if(q){xy=[q.lat,q.lon];src="near";}}
+    if(xy){p.lat=xy[0];p.lon=xy[1];p.locSource=src;p.geoStatus="wait";updateItem(p);}
+  }
+  save();runGeo();
+  while(geoRunning)await sleep(400);   // GPS-Orte zuerst, sie dienen der KI als Hinweis
+  // 3. KI: Gebäude erkennen & beschreiben (alle Fotos)
+  if(S.ki){
+    const todo=P.filter(p=>p.kiV!==KIV);
+    let i=0,fails=0;
+    for(const p of todo){
+      if(!S.ki||!S.geo)break;
+      $("geoProg").textContent=`KI erkennt Gebäude … ${++i} / ${todo.length}`;
+      p.kiStatus="wait";updateItem(p);
+      try{const r=await kiLocate(p);
+        if(r.caption){if(!p.caption||p.caption===p.captionAuto)p.caption=r.caption;p.captionAuto=r.caption;}
+        if(r.desc){if(!p.desc||p.desc===p.descAuto)p.desc=r.desc;p.descAuto=r.desc;}
+        p.kiStatus=r.caption?(r.sure==="niedrig"?"weak":"ok"):"weak";p.kiV=KIV;
+      }catch(e){p.kiStatus="err";fails++;}
+      updateItem(p);renderAlbum();save();
+      if(fails>=2&&fails===i){toast("KI nicht erreichbar – Worker-Adresse oder API-Key prüfen.");P.filter(q=>q.kiStatus==="wait").forEach(q=>q.kiStatus="err");break;}
+    }
+    if(todo.length)$("geoProg").textContent="Gebäude erkannt. Texte lassen sich unten ändern.";
+  }
+  findRunning=false;
+}
+
+/* ================= Fotoliste ================= */
+const statusTxt={ok:"Ort gefunden",wait:"Ort wird gesucht",err:"Ort nicht gefunden",nogps:"keine GPS-Daten",manual:"Ort von Hand",kiwait:"KI sucht Ort",ki:"Ort per KI erkannt",kiweak:"KI-Ort unsicher – bitte prüfen",kierr:"KI nicht erreichbar"};
+const srcTxt={timeline:"aus Zeitachse · ",near:"vom Nachbarfoto · "};
+function itemHtml(p){
+  const d=(p.date||"").slice(0,10),t=(p.date||"").slice(11,16);
+  return `<img src="${p.src}" alt="">
+  <div class="meta">
+    <div class="dt"><input type="date" value="${d}" data-k="d"><input type="time" value="${t}" data-k="t"></div>
+    <input type="text" value="${esc(p.caption)}" placeholder="Gebäude / Ort" data-k="c">
+    <textarea data-k="desc" placeholder="Beschreibung (locker, ein Satz)" style="min-height:52px;padding:7px 9px;font-size:.85rem">${esc(p.desc||"")}</textarea>
+    <div class="row">
+      <label class="chk"><input type="checkbox" data-k="s" ${p.showCaption?"checked":""}> Unterschrift</label>
+      <label class="chk"><input type="checkbox" data-k="f" ${p.full?"checked":""}> ganzes Foto</label>
+      <span class="tag ${S.coverId===p.id?"cover":""}" data-k="cover" style="cursor:pointer">${S.coverId===p.id?"Titelbild":"als Titelbild"}</span>
+      <span class="tag">${p.dateFromExif?"":"Datum geschätzt · "}${p.manualLoc&&p.geoStatus==="ok"?"Ort von Hand · ":""}${p.geoStatus==="ok"&&srcTxt[p.locSource]||""}${statusTxt[p.geoStatus]||""}${p.kiStatus?" · "+kiTxt[p.kiStatus]:""}${detTxt(p)}</span>
+      ${p.lat!=null?`<button class="btn ghost small" data-k="g">↻ Ort</button>`:""}
+    </div>
+    ${p.diag?`<div class="muted" style="font-size:.75rem">Diagnose: ${esc(p.diag)} · gespeichert ${p.w}×${p.h} px${Math.max(p.w,p.h)<1600?' – <b style="color:var(--accent)">zu klein für scharfen Druck</b>':""}</div>`:""}
+    ${p.lat==null?`<div class="dt" style="grid-template-columns:1fr auto"><input type="text" placeholder="Ort eingeben, z. B. Rathausmarkt" data-k="q"><button class="btn ghost small" data-k="find">Suchen</button></div>`:""}
+    <div class="row">
+      <button class="btn ghost small" data-k="x">Entfernen</button>
+    </div>
+  </div>`;
+}
+function renderList(){
+  $("count").textContent=`${P.length} von max. ${S.maxPhotos} Fotos`;
+  $("plist").innerHTML=P.map(p=>`<div class="pitem" data-id="${p.id}">${itemHtml(p)}</div>`).join("");
+}
+function updateItem(p){const el=document.querySelector(`.pitem[data-id="${p.id}"]`);if(el)el.innerHTML=itemHtml(p);}
+$("plist").addEventListener("input",e=>{
+  const it=e.target.closest(".pitem");if(!it)return;const p=P.find(x=>x.id===it.dataset.id);const k=e.target.dataset.k;
+  if(k==="c"){p.caption=e.target.value;renderAlbum();save();}
+  if(k==="desc"){p.desc=e.target.value;renderAlbum();save();}
+});
+$("plist").addEventListener("change",e=>{
+  const it=e.target.closest(".pitem");if(!it)return;const p=P.find(x=>x.id===it.dataset.id);const k=e.target.dataset.k;
+  if(k==="d"||k==="t"){const ins=it.querySelectorAll("input");const d=ins[0].value||p.date.slice(0,10);const t=ins[1].value||"12:00";p.date=`${d}T${t}:00`;p.dateFromExif=true;sortP();renderList();}
+  if(k==="s")p.showCaption=e.target.checked;
+  if(k==="f")p.full=e.target.checked;
+  renderAlbum();save();
+});
+$("plist").addEventListener("click",async e=>{
+  const k=e.target.dataset&&e.target.dataset.k;const it=e.target.closest(".pitem");if(!it||!k)return;
+  const p=P.find(x=>x.id===it.dataset.id);
+  if(k==="x"){P=P.filter(x=>x!==p);if(S.coverId===p.id)S.coverId=null;renderList();}
+  if(k==="cover"){S.coverId=p.id;renderList();}
+  if(k==="find"){
+    const q=it.querySelector('input[data-k="q"]').value.trim();if(!q){toast("Bitte einen Ort eingeben.");return;}
+    try{
+      const r=await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&accept-language=de&q=${encodeURIComponent(q+(S.area?", "+S.area:""))}`);
+      const j=r.ok?await r.json():[];
+      if(!j.length){toast("Ort nicht gefunden – anders schreiben?");return;}
+      p.lat=+j[0].lat;p.lon=+j[0].lon;p.geoStatus="wait";p.manualLoc=true;
+      if(!S.geo){S.geo=true;$("geo").checked=true;}
+      updateItem(p);runGeo();
+    }catch(e){toast("Ortssuche nicht erreichbar.");return;}
+  }
+  if(k==="g"){p.geoStatus="wait";delete geoCache[p.lat.toFixed(4)+","+p.lon.toFixed(4)];p.caption=p.caption===p.captionAuto?"":p.caption;updateItem(p);runGeo();}
+  renderAlbum();save();
+});
+
+/* ================= Seiten verteilen ================= */
+const fmtDay=k=>new Date(k+"T12:00:00").toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const fmtShort=k=>new Date(k+"T12:00:00").toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});
+function rangeLabel(keys){return keys.length===1?fmtDay(keys[0]):`${fmtShort(keys[0])} – ${fmtShort(keys[keys.length-1])}`;}
+
+function buildPages(){
+  const groups=[];
+  const cover=P.find(p=>p.id===S.coverId)||P[0];
+  for(const p of (P.length>1?P.filter(q=>q!==cover):P)){const k=(p.date||"").slice(0,10);const g=groups[groups.length-1];
+    if(g&&g.keys[g.keys.length-1]===k)g.photos.push(p);else groups.push({keys:[k],photos:[p]});}
+  const content=Math.max(1,S.pages-2);
+  // mehr Tage als Seiten: benachbarte, kleinste Tage zusammenlegen
+  while(groups.length>content){
+    let bi=0,bs=Infinity;
+    for(let i=0;i<groups.length-1;i++){const s=groups[i].photos.length+groups[i+1].photos.length;if(s<bs){bs=s;bi=i;}}
+    const a=groups[bi],b=groups[bi+1];groups.splice(bi,2,{keys:[...a.keys,...b.keys],photos:[...a.photos,...b.photos]});
+  }
+  // Seiten pro Tag nach Fotoanzahl verteilen
+  const alloc=groups.map(()=>1);let rest=content-groups.length;
+  while(rest>0){let bi=-1,br=0;groups.forEach((g,i)=>{const r=g.photos.length/alloc[i];if(alloc[i]<g.photos.length&&r>br){br=r;bi=i;}});if(bi<0)break;alloc[bi]++;rest--;}
+  const pages=[];const single=groups.length===1;
+  groups.forEach((g,gi)=>{
+    const n=g.photos.length,k=alloc[gi];let idx=0;
+    for(let j=0;j<k;j++){const cnt=Math.floor(n/k)+(j<n%k?1:0);
+      pages.push({type:"content",photos:g.photos.slice(idx,idx+cnt),first:j===0,label:rangeLabel(g.keys),showDate:!single});idx+=cnt;}
+  });
+  const allKeys=[...new Set(P.map(p=>(p.date||"").slice(0,10)))];
+  return {pages,single,allKeys,content};
+}
+
+/* ================= Seiten-Layout: beste Anordnung je Seite ================= */
+const showCap=p=>S.geo&&p.showCaption&&(p.caption||p.desc);
+const showDesc=p=>S.desc!==false&&!!p.desc;
+function perms(a){if(a.length<=1)return[a];const out=[];a.forEach((x,i)=>perms([...a.slice(0,i),...a.slice(i+1)]).forEach(r=>out.push([x,...r])));return out;}
+function comps(n,max){const out=[];const rec=(left,acc)=>{if(!left){out.push(acc);return;}for(let k=1;k<=Math.min(max,left);k++)rec(left-k,[...acc,k]);};rec(n,[]);return out;}
+// Textbedarf (cqw) einer Textspalte neben den Fotos
+function textNeed(items,TW){
+  const inner=TW-1.9,many=items.filter(showCap).length>1;let h=0;
+  for(const p of items){if(!showCap(p))continue;
+    if(many)h+=2.1;
+    h+=Math.max(1,Math.ceil((p.caption||"").length*1.28/inner))*2.9;
+    if(showDesc(p))h+=.7+Math.ceil(p.desc.length*1.02/inner)*2.75;
+    h+=1.6;}
+  return h+1;
+}
+function bestLayout(ps,W,H,pageNo){
+  const G=1.2,n=ps.length,loose=S.style!=="klassisch";let best=null;
+  const idx=ps.map((_,i)=>i);
+  const orders=n<=4?perms(idx):[idx];
+  let splits;
+  if(n<=10)splits=comps(n,4);
+  else{splits=[];for(let r=2;r<=6;r++){const a=[];for(let i=0;i<n;i+=r)a.push(Math.min(r,n-i));splits.push(a);}}
+  for(const ord of orders){
+    const moved=ord.reduce((s,v,i)=>s+Math.abs(v-i),0);
+    for(const sp of splits){
+      // Reihen, die Text daneben bekommen könnten
+      let i0=0;const groups=sp.map(k=>{const it=ord.slice(i0,i0+k).map(j=>ps[j]);i0+=k;return it;});
+      const elig=groups.map(it=>loose&&it.length<=2&&it.some(showCap));
+      const m=elig.filter(Boolean).length;const masks=m>4?[(1<<m)-1]:[...Array(1<<m).keys()];
+      for(const mask of masks){
+        let e=0,sumImg=0,sumCap=0,sideNo=0;const rows=[];
+        for(let gi=0;gi<groups.length;gi++){const items=groups[gi],k=items.length;
+          const side=elig[gi]&&!!(mask&(1<<e++));
+          const a=items.reduce((t,p)=>t+p.w/p.h,0);
+          const TW=side?(k===1?31:27):0;
+          const off=loose&&k===2?3.2:0;                 // versetzte Fotopaare
+          const aw=W-(side?TW+G*1.6:0)-G*(k-1);
+          const imgH=aw/a;
+          const cap=side?0:items.some(p=>showCap(p)&&showDesc(p))?7.6:items.some(showCap)?3:0;
+          const textLeft=side?((sideNo++ + pageNo)%2===1):false; // abwechselnd links/rechts
+          rows.push({items,imgH,cap,side,TW,off,textLeft,need:side?textNeed(items,TW):0});sumImg+=imgH;sumCap+=cap;}
+        const avail=H-sumCap-G*(rows.length-1);if(avail<=4)continue;
+        let s=avail/sumImg,t=1,crop=0,waste;
+        if(s<1){t=Math.min(1,s/(1-.25));crop=1-s/t;waste=1-t;}
+        else{const f=Math.min(s,1.35);crop=1-1/f;waste=(avail-sumImg*f)/H;s=f;}
+        let over=0;for(const r of rows)if(r.side){const rh=r.imgH*s;if(rh<r.need)over+=(r.need-rh)/H;}
+        if(over>0)continue;   // Text muss vollständig passen
+        const sideBonus=rows.filter(r=>r.side).length*.04;
+        const score=2.2*waste+crop+.015*moved+3*over-sideBonus;
+        if(!best||score<best.score)best={score,rows,s,t};
+      }
+    }
+  }
+  return best;
+}
+function layoutAll(){
+  document.querySelectorAll(".page .ph[data-ids]").forEach(ph=>{
+    const ids=ph.dataset.ids?ph.dataset.ids.split(","):[];const ps=ids.map(id=>P.find(p=>p.id===id)).filter(Boolean);
+    if(!ps.length){ph.innerHTML="";return;}
+    const cq=ph.closest(".page").clientWidth/100;if(!cq)return;
+    const W=ph.clientWidth/cq,H=ph.clientHeight/cq;const L=bestLayout(ps,W,H,+(ph.dataset.no||0));if(!L)return;
+    const shrink=L.t;
+    const loose=S.style!=="klassisch",pno=+(ph.dataset.no||0);
+    ph.innerHTML=L.rows.map((r,ri)=>{
+      const h=r.imgH*L.s;
+      const jus=loose&&L.rows.length>1?`justify-content:${(ri+pno)%2?"flex-end":"flex-start"};align-self:stretch`:"";
+      const figsHtml=r.items.map((p,j)=>{const w=(p.w/p.h)*r.imgH*shrink;
+        const fc=r.cap>3?"fd":"";
+        const st=r.off?`height:${(h-r.off).toFixed(2)}cqw;margin-top:${(j%2===(r.textLeft?0:1)?r.off:0).toFixed(2)}cqw`:`height:${(h+r.cap).toFixed(2)}cqw`;
+        return `<figure class="${isWide(p)?"wf":""}" style="width:${w.toFixed(2)}cqw;${st}"><img src="${p.src}" data-id="${p.id}" alt="">${r.cap?`<figcaption class="${fc}">${showCap(p)?`<b>${esc(p.caption||"")}</b>${fc&&showDesc(p)?`<span>${esc(p.desc)}</span>`:""}`:""}</figcaption>`:""}</figure>`;}).join("");
+      if(!r.side)return `<div class="prow" style="${jus}">${figsHtml}</div>`;
+      const many=r.items.filter(showCap).length>1;
+      const txt=`<div class="ptext ${r.textLeft?"tl":"tr"}" style="width:${r.TW}cqw;height:${h.toFixed(2)}cqw">${r.items.filter(showCap).map((p,j)=>`<div class="pt">${many?`<i>${j?"rechts":"links"}</i>`:""}<b>${esc(p.caption||"")}</b>${showDesc(p)?`<span>${esc(p.desc)}</span>`:""}</div>`).join("")}</div>`;
+      return `<div class="prow side" style="${jus}">${r.textLeft?txt+figsHtml:figsHtml+txt}</div>`;
+    }).join("");
+  });
+}
+
+/* ================= Album zeichnen ================= */
+function figs(list,lay){
+  const narrow=list.filter(p=>!isWide(p));const lone=lay==="lw"&&narrow.length%2===1?narrow[narrow.length-1]:null;
+  return list.map(p=>`<figure class="${lay==="lw"&&(isWide(p)||p===lone)?"wf":""}"><img src="${p.src}" data-id="${p.id}" alt="">${S.geo&&p.showCaption&&p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:""}</figure>`).join("");}
+const isWide=p=>p.w/p.h>1.7;
+function layoutClass(list){const n=list.length;
+  if(n>=2&&n<=4&&list.some(isWide)) return "lw";
+  if(n===2){const land=list.every(p=>p.w>=p.h);return land?"l2":"l2 wide";}
+  return n<=6?"l"+n:"lmany";}
+
+function renderAlbum(){
+  const {pages,single,allKeys,content}=buildPages();
+  const cover=P.find(p=>p.id===S.coverId)||P[0];
+  const html=[];let no=1;
+  const dateTxt=P.length?(single?fmtDay(allKeys[0]):rangeLabel(allKeys.sort())):"";
+  html.push(wrapPage(no++,"Intro",`<div class="page cover ${cover?"":"nophoto"}">
+    ${cover?`<img class="bg" src="${cover.src}" alt=""><div class="shade"></div>`:""}
+    <div class="ct"><div class="bar"></div><h2>${esc(S.title)}</h2>${S.motto?`<div class="motto">${esc(S.motto)}</div>`:""}</div>
+    ${dateTxt?`<div class="cdate">${esc(dateTxt)}</div>`:""}</div>`));
+  for(const pg of pages){
+    const head=pg.showDate?(pg.first?`<div class="dhead"><small>${pg.label.includes("–")?"Zeitraum":"Datum"}</small>${esc(pg.label)}</div>`:`<div class="dcont">${esc(pg.label)} · Fortsetzung</div>`):"";
+    html.push(wrapPage(no,"Seite "+no,`<div class="page"><div class="in">${head}<div class="ph" data-no="${no}" data-ids="${pg.photos.map(p=>p.id).join(",")}"></div></div><div class="pno">${no}</div></div>`));no++;
+  }
+  if(!P.length){html.push(wrapPage(no,"Seite "+no,`<div class="page"><div class="in" style="justify-content:center;text-align:center;color:#9aa3af">Hier erscheinen die Fotoseiten.</div></div>`));no++;}
+  const today=new Date().toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});
+  html.push(wrapPage(no,"Abspann",`<div class="page endp"><div class="in">
+    <div class="lbl">Abspann</div><h3>${esc(S.title)}</h3>
+    ${S.credits.trim()?`<div><div class="lbl">Fotos &amp; Bearbeitung</div><div class="names">${esc(S.credits.trim())}</div></div>`:""}
+    <div class="small">${P.length} Fotos · ${no} Seiten · erstellt am ${today}${S.geo?"<br>Ortsangaben: © OpenStreetMap-Mitwirkende · Wikipedia":""}<br>Ein friesh-stack Projekt</div>
+  </div></div>`));
+  $("album").innerHTML=html.join("");
+  $("album").className=albumCls();
+  requestAnimationFrame(()=>{layoutAll();fitCrops();});
+  try{renderTexts();}catch(e){}
+  // Hinweise
+  const info=[];const used=no;
+  if(P.length&&used<S.pages) info.push(`Für ${S.pages} Seiten fehlen Fotos: aktuell ${used} Seiten belegt. Mehr Fotos laden oder Seitenzahl senken.`);
+  if(allKeys.length>content) info.push(`${allKeys.length} Aufnahmetage, aber nur ${content} Fotoseiten: einige Tage teilen sich eine Seite.`);
+  const crowded=pages.filter(p=>p.photos.length>6).length;
+  if(crowded) info.push(`${crowded} Seite(n) mit mehr als 6 Fotos – Seitenzahl erhöhen für größere Bilder.`);
+  $("albumInfo").hidden=!info.length;$("albumInfo").innerHTML=info.join("<br>");
+}
+const albumCls=()=>`album c-${S.color} f-${S.frame||"ohne"}`;
+const wrapPage=(n,l,inner)=>`<div class="pagewrap"><div class="pnum-ui">${l}</div>${inner}</div>`;
+
+/* ================= Personen schützen ================= */
+const TV="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
+let detP=null,detRunning=false;
+function detTxt(p){
+  if(!S.protect) return "";
+  if(p.detect==="ok") return p.heads&&p.heads.length?` · ${p.heads.length} Person${p.heads.length>1?"en":""} geschützt`:" · keine Person";
+  if(p.detect==="wait") return " · Personen werden gesucht";
+  return " · Personenerkennung nicht verfügbar";
+}
+function loadDetectors(){
+  if(detP) return detP;
+  detP=(async()=>{
+    const v=await import(TV+"/vision_bundle.mjs");
+    const fs=await v.FilesetResolver.forVisionTasks(TV+"/wasm");
+    const face=await v.FaceDetector.createFromOptions(fs,{baseOptions:{modelAssetPath:"https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite"},runningMode:"IMAGE",minDetectionConfidence:.55});
+    const obj=await v.ObjectDetector.createFromOptions(fs,{baseOptions:{modelAssetPath:"https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/1/efficientdet_lite0.tflite"},runningMode:"IMAGE",scoreThreshold:.4,categoryAllowlist:["person"],maxResults:10});
+    return {face,obj};
+  })();
+  return detP;
+}
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function iou(a,b){const w=Math.min(a[2],b[2])-Math.max(a[0],b[0]),h=Math.min(a[3],b[3])-Math.max(a[1],b[1]);if(w<=0||h<=0)return 0;const i=w*h;return i/((a[2]-a[0])*(a[3]-a[1])+(b[2]-b[0])*(b[3]-b[1])-i);}
+async function detectHeads(p,D){
+  const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=p.src;});
+  const W=img.naturalWidth,H=img.naturalHeight,boxes=[];
+  // Personen (ganzer Körper) -> Kopfbereich oben
+  for(const d of D.obj.detect(img).detections){
+    const b=d.boundingBox,x0=b.originX/W,y0=b.originY/H,w=b.width/W,h=b.height/H;
+    const central=h>=.28||w*h>=.05||Math.abs(x0+w/2-.5)<.25&&h>=.18;
+    if(!central) continue;
+    boxes.push([clamp(x0+w*.12,0,1),clamp(y0-h*.03,0,1),clamp(x0+w*.88,0,1),clamp(y0+h*.24,0,1)]);
+  }
+  // Gesichter: ganzes Bild + überlappende Kacheln (auch kleinere Gesichter finden)
+  const tiles=[[0,0,1]];for(const tx of [0,.25,.5])for(const ty of [0,.25,.5])tiles.push([tx,ty,.5]);
+  const c=document.createElement("canvas"),g=c.getContext("2d");
+  for(const [tx,ty,ts] of tiles){
+    let src=img;
+    if(ts<1){c.width=Math.round(W*ts);c.height=Math.round(H*ts);g.drawImage(img,tx*W,ty*H,W*ts,H*ts,0,0,c.width,c.height);src=c;}
+    for(const d of D.face.detect(src).detections){
+      const b=d.boundingBox,cw=src.width,ch=src.height;
+      const x0=tx+b.originX/cw*ts,y0=ty+b.originY/ch*ts,w=b.width/cw*ts,h=b.height/ch*ts;
+      if(w<.025) continue;
+      boxes.push([clamp(x0-w*.3,0,1),clamp(y0-h*.6,0,1),clamp(x0+w*1.3,0,1),clamp(y0+h*1.3,0,1)]);
+    }
+  }
+  const out=[];for(const b of boxes){if(!out.some(o=>iou(o,b)>.3))out.push(b);}
+  return out;
+}
+async function runDetect(){
+  if(!S.protect||detRunning) return;
+  const todo=P.filter(p=>p.detect==="wait");if(!todo.length) return;
+  detRunning=true;
+  let D=null;
+  try{D=await loadDetectors();}catch(e){detP=null;todo.forEach(p=>{p.detect="fail";updateItem(p);});toast("Personenerkennung konnte nicht geladen werden – Köpfe werden über einen Ausschnitt im oberen Bilddrittel geschützt.");detRunning=false;fitCrops();return;}
+  for(const p of todo){
+    try{p.heads=await detectHeads(p,D);p.detect="ok";}catch(e){p.detect="fail";}
+    updateItem(p);fitCrops();save();
+    await sleep(10);
+  }
+  detRunning=false;
+}
+// Ausschnitt so legen, dass alle geschützten Köpfe sichtbar sind – sonst ganzes Foto zeigen
+function fitCrops(){
+  document.querySelectorAll(".page figure img[data-id]").forEach(img=>{
+    const p=P.find(x=>x.id===img.dataset.id);if(!p)return;
+    const r=img.getBoundingClientRect();if(!r.width||!r.height)return;
+    const Rc=r.width/r.height,Ri=p.w/p.h;let fit="cover",pos="50% 50%";
+    if(p.full) fit="contain";
+    else if(S.protect&&p.heads&&p.heads.length){
+      const u=p.heads.reduce((a,b)=>[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.max(a[2],b[2]),Math.max(a[3],b[3])]);
+      if(Ri>Rc){ // Bild breiter als Rahmen: seitlich beschnitten
+        const fw=Rc/Ri,bw=u[2]-u[0];
+        if(bw>fw+.001) fit="contain";
+        else{const left=clamp((u[0]+u[2])/2-fw/2,0,1-fw);pos=`${(1-fw)>0?left/(1-fw)*100:50}% 50%`;}
+      }else{ // Bild höher als Rahmen: oben/unten beschnitten
+        const fh=Ri/Rc,bh=u[3]-u[1];
+        if(bh>fh+.001) fit="contain";
+        else{const top=clamp(u[1]-(fh-bh)*.2,0,1-fh);pos=`50% ${(1-fh)>0?top/(1-fh)*100:50}%`;}
+      }
+    }else if(S.protect&&Ri<Rc) pos="50% 25%"; // ohne Erkennung: Hochformat oben halten
+    img.style.objectFit=fit;img.style.objectPosition=pos;
+  });
+}
+addEventListener("resize",()=>requestAnimationFrame(()=>{layoutAll();fitCrops();}));
+addEventListener("beforeprint",()=>{layoutAll();fitCrops();});
+
+/* ================= Einstellungen ================= */
+function bindSettings(){
+  $("title").value=S.title;$("motto").value=S.motto;$("pages").value=S.pages;$("maxPhotos").value=S.maxPhotos;$("geo").checked=S.geo;$("protect").checked=S.protect;$("credits").value=S.credits;$("area").value=S.area;
+  $("descSw").checked=S.desc!==false;
+  $("descSw").addEventListener("change",e=>{S.desc=e.target.checked;renderAlbum();save();});
+  $("ki").checked=S.ki;$("kiUrl").value=S.kiUrl;$("kiKey").value=S.kiKey||"";
+  $("ki").addEventListener("change",e=>{S.ki=e.target.checked;save();if(S.ki)runFind();});
+  $("kiUrl").addEventListener("change",e=>{S.kiUrl=e.target.value.trim()||DEF.kiUrl;e.target.value=S.kiUrl;save();});
+  $("kiKey").addEventListener("change",e=>{S.kiKey=e.target.value.trim();save();});
+  $("tlInfo").textContent=TL.length?`${TL.length} Punkte geladen`:"";
+  $("pickTl").onclick=()=>$("fileTl").click();
+  $("fileTl").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;
+    try{$("tlInfo").textContent="lese …";TL=parseTimeline(JSON.parse(await f.text()));dbPut("timeline",TL);
+      $("tlInfo").textContent=`${TL.length} Punkte geladen`;
+      P.forEach(p=>{if(p.geoStatus==="kiweak"||p.geoStatus==="kierr"){p.geoStatus="nogps";}});
+      if(!TL.length)toast("In der Datei wurden keine Standorte gefunden.");else{toast("Zeitachse geladen – Fotos werden zugeordnet.");runFind();}
+    }catch(err){$("tlInfo").textContent="";toast("Datei konnte nicht gelesen werden.");}};
+  $("area").addEventListener("input",e=>{S.area=e.target.value;save();});
+  ["title","motto","credits"].forEach(id=>$(id).addEventListener("input",e=>{S[id]=e.target.value;renderAlbum();save();}));
+  $("pages").addEventListener("change",e=>{S.pages=Math.max(3,Math.min(120,+e.target.value||26));e.target.value=S.pages;renderAlbum();save();});
+  $("maxPhotos").addEventListener("change",e=>{S.maxPhotos=Math.max(1,Math.min(300,+e.target.value||60));e.target.value=S.maxPhotos;
+    if(P.length>S.maxPhotos)toast(`Es sind schon ${P.length} Fotos geladen – überzählige bitte entfernen.`);renderList();save();});
+  const segSet=()=>$("color").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v===S.color));segSet();
+  $("color").addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.v;if(!v)return;S.color=v;segSet();$("album").className=albumCls();save();});
+  const stSet=()=>$("style").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v===(S.style||"locker")));stSet();
+  $("style").addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.v;if(!v)return;S.style=v;stSet();renderAlbum();save();});
+  const frSet=()=>$("frame").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.v===S.frame));frSet();
+  $("frame").addEventListener("click",e=>{const v=e.target.dataset&&e.target.dataset.v;if(!v)return;S.frame=v;frSet();$("album").className=albumCls();requestAnimationFrame(()=>{layoutAll();fitCrops();});save();});
+  $("protect").addEventListener("change",e=>{S.protect=e.target.checked;fitCrops();save();if(S.protect)runDetect();});
+  $("geo").addEventListener("change",e=>{S.geo=e.target.checked;renderAlbum();save();if(S.geo){runGeo();runFind();}else $("geoProg").textContent="Ortsrecherche und Bildunterschriften sind ausgeschaltet.";});
+}
+const drop=$("drop"),fi=$("file");
+drop.onclick=()=>fi.click();
+fi.onchange=()=>{addFiles(fi.files);fi.value="";};
+const fi3=$("file3");$("pickZip").onclick=()=>fi3.click();fi3.onchange=()=>{addFiles(fi3.files);fi3.value="";};
+const fi2=$("file2");$("pickDocs").onclick=()=>fi2.click();fi2.onchange=()=>{addFiles(fi2.files);fi2.value="";};
+["dragenter","dragover"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("over");}));
+["dragleave","drop"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove("over");}));
+drop.addEventListener("drop",e=>addFiles(e.dataTransfer.files));
+$("clear").onclick=()=>{if(!P.length)return;if(confirmClear()){P=[];S.coverId=null;renderList();renderAlbum();save();}};
+let clearArmed=0;function confirmClear(){if(Date.now()-clearArmed<3000)return true;clearArmed=Date.now();toast("Nochmal tippen, um alle Fotos zu entfernen.");return false;}
+$("regeo").onclick=()=>{if(!S.geo){toast("Erst die Ortsrecherche einschalten.");return;}P.forEach(p=>{if(p.lat!=null)p.geoStatus="wait";p.kiV=0;});renderList();runGeo();runFind();};
+$("print").onclick=()=>window.print();
+/* ================= Texte für CEWE ================= */
+function textEntries(){
+  const {pages}=buildPages();const out=[];const cover=P.find(p=>p.id===S.coverId)||P[0];
+  if(cover)out.push({p:cover,page:1,label:"Seite 1 · Titelbild"});
+  pages.forEach((pg,i)=>pg.photos.forEach((p,j)=>out.push({p,page:i+2,label:`Seite ${i+2} · Foto ${j+1}${pg.photos.length>1?" von "+pg.photos.length:""}`})));
+  return out;
+}
+const entryText=e=>[e.p.caption,e.p.desc].filter(Boolean).join("\n");
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true;}catch(e){}
+  const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
+  let ok=false;try{ok=document.execCommand("copy");}catch(e){}ta.remove();return ok;
+}
+function renderTexts(){
+  const E=textEntries();
+  $("tlist").innerHTML=E.length?E.map((e,i)=>`<div class="titem"><img src="${e.p.src}" alt=""><div>
+    <div class="pg">${esc(e.label)}</div>
+    <div class="tt">${esc(e.p.caption||"– noch kein Titel –")}</div>
+    ${e.p.desc?`<div class="td">${esc(e.p.desc)}</div>`:""}
+    <div class="row"><button class="btn small" data-ci="${i}" data-w="both">Kopieren</button>
+      ${e.p.caption?`<button class="btn ghost small" data-ci="${i}" data-w="t">Nur Titel</button>`:""}
+      ${e.p.desc?`<button class="btn ghost small" data-ci="${i}" data-w="d">Nur Beschreibung</button>`:""}</div>
+  </div></div>`).join(""):`<p class="muted">Noch keine Fotos geladen.</p>`;
+}
+$("tlist").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-ci]");if(!b)return;const en=textEntries()[+b.dataset.ci];if(!en)return;
+  const t=b.dataset.w==="t"?en.p.caption:b.dataset.w==="d"?en.p.desc:entryText(en);
+  toast(await copyText(t||"")?"Kopiert – jetzt in CEWE einfügen.":"Kopieren nicht möglich – Text bitte markieren.");
+});
+$("copyAll").onclick=async()=>{
+  const t=textEntries().map(e=>`${e.label}\n${entryText(e)}`).join("\n\n");
+  toast(await copyText(t)?"Alle Texte kopiert.":"Kopieren nicht möglich.");
+};
+let textUrl=null;
+$("textFile").onclick=async()=>{
+  const E=textEntries();if(!E.length){toast("Erst Fotos laden.");return;}
+  const thumbs=[];for(const e of E){try{const img=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=e.p.src;});
+    const k=360/Math.max(img.naturalWidth,img.naturalHeight),c=document.createElement("canvas");c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);
+    c.getContext("2d").drawImage(img,0,0,c.width,c.height);thumbs.push(c.toDataURL("image/jpeg",.8));}catch(err){thumbs.push("");}}
+  const rows=E.map((e,i)=>`<div class="it"><img src="${thumbs[i]}" alt=""><div><div class="pg">${esc(e.label)}</div><div class="tt">${esc(e.p.caption||"")}</div><div class="td">${esc(e.p.desc||"")}</div><button onclick="cp(this)">Kopieren</button></div></div>`).join("");
+  const html=`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(S.title)} – Texte für CEWE</title>
+<style>body{font:16px/1.5 Inter,system-ui,sans-serif;max-width:900px;margin:0 auto;padding:20px;color:#111827;background:#FAF9F7}h1{font-family:Georgia,serif;margin:0 0 4px}p.m{color:#6b7280;margin:0 0 18px}
+.it{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;padding:14px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;margin-bottom:12px}
+.it img{width:180px;height:180px;object-fit:cover;border-radius:10px}.pg{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.05em}
+.tt{font-family:Georgia,serif;font-weight:700;font-size:18px;margin:2px 0 6px;user-select:all}.td{user-select:all}
+button{margin-top:10px;border:0;border-radius:10px;padding:8px 14px;background:#FF6A3D;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+@media(max-width:560px){.it{grid-template-columns:96px minmax(0,1fr)}.it img{width:96px;height:96px}}</style></head><body>
+<h1>${esc(S.title)}</h1><p class="m">${esc(S.motto)} · ${E.length} Fotos · Texte zum Kopieren in den CEWE Fotoshop</p>${rows}
+<script>function cp(b){const d=b.parentNode;const t=[d.querySelector('.tt').innerText,d.querySelector('.td').innerText].filter(Boolean).join('\\n');
+navigator.clipboard.writeText(t).then(()=>{b.textContent='Kopiert ✓';setTimeout(()=>b.textContent='Kopieren',1500)}).catch(()=>{const r=document.createRange();r.selectNodeContents(d);const s=getSelection();s.removeAllRanges();s.addRange(r);});}<\/script></body></html>`;
+  const blob=new Blob([html],{type:"text/html"});if(textUrl)URL.revokeObjectURL(textUrl);textUrl=URL.createObjectURL(blob);
+  const name=((S.title||"Fotoalbum").replace(/[^\p{L}\p{N} ._-]+/gu,"").trim()||"Fotoalbum")+" - Texte fuer CEWE.html";
+  const L=$("textFileLink");L.hidden=false;
+  L.innerHTML=`<a class="btn" href="${textUrl}" download="${esc(name)}" style="text-decoration:none">⬇ Textliste speichern (${(blob.size/1024).toFixed(0)} KB)</a>`;
+  const file=new File([blob],name,{type:"text/html"});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){const sb=document.createElement("button");sb.className="btn ghost";sb.textContent="Teilen …";sb.onclick=()=>navigator.share({files:[file],title:name}).catch(()=>{});L.appendChild(sb);}
+};
+
+/* ================= PDF-Export in Druckauflösung ================= */
+function loadScript(src,test){return new Promise((res,rej)=>{if(test())return res();const sc=document.createElement("script");sc.src=src;sc.onload=()=>test()?res():rej();sc.onerror=rej;document.head.appendChild(sc);});}
+let pdfBusy=false,pdfUrl=null;
+function smallPhotos(){return P.filter(p=>Math.max(p.w,p.h)<1600);}
+$("pdf").onclick=async()=>{
+  if(pdfBusy)return;if(!P.length){toast("Erst Fotos laden.");return;}
+  pdfBusy=true;const btn=$("pdf"),prog=$("pdfProg");btn.disabled=true;btn.style.opacity=.6;
+  try{
+    prog.textContent="Werkzeuge werden geladen …";
+    await loadScript("https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js",()=>!!window.htmlToImage);
+    await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js",()=>!!(window.jspdf&&window.jspdf.jsPDF));
+    $("pdfLinks").hidden=true;$("pdfLinks").innerHTML="";if(pdfUrl){URL.revokeObjectURL(pdfUrl);pdfUrl=null;}
+    layoutAll();fitCrops();try{await document.fonts.ready;}catch(e){}
+    const pages=[...document.querySelectorAll("#album .page")];
+    const dpi=+$("dpi").value,px=Math.round(210/25.4*dpi);
+    let fontCSS="";try{prog.textContent="Schriften werden eingebettet …";fontCSS=await htmlToImage.getFontEmbedCSS(pages[0]);}catch(e){fontCSS="";}
+    const pdf=new window.jspdf.jsPDF({unit:"mm",format:[210,210],orientation:"portrait",compress:true});
+    for(let i=0;i<pages.length;i++){
+      prog.textContent=`Seite ${i+1} von ${pages.length} wird gerendert (${px} × ${px} Pixel) …`;
+      await sleep(30);
+      const el=pages[i];
+      const canvas=await htmlToImage.toCanvas(el,{pixelRatio:px/el.clientWidth,canvasWidth:el.clientWidth,canvasHeight:el.clientHeight,
+        backgroundColor:"#FFFDF8",fontEmbedCSS:fontCSS||undefined,skipFonts:!fontCSS,style:{borderRadius:"0",boxShadow:"none",margin:"0"}});
+      const data=canvas.toDataURL("image/jpeg",.93);canvas.width=canvas.height=0;
+      if(i)pdf.addPage([210,210],"portrait");
+      pdf.addImage(data,"JPEG",0,0,210,210,undefined,"FAST");
+    }
+    prog.textContent="PDF wird gespeichert …";
+    const blob=pdf.output("blob");
+    const name=((S.title||"Fotoalbum").replace(/[^\p{L}\p{N} ._-]+/gu,"").trim()||"Fotoalbum")+" - Fotoalbum 21x21.pdf";
+    pdfUrl=URL.createObjectURL(blob);const mb=(blob.size/1048576).toFixed(1);
+    const L=$("pdfLinks");L.hidden=false;
+    L.innerHTML=`<a class="btn" href="${pdfUrl}" download="${esc(name)}" style="text-decoration:none">⬇ PDF speichern (${mb} MB)</a>`;
+    const file=new File([blob],name,{type:"application/pdf"});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){
+      const sb=document.createElement("button");sb.className="btn ghost";sb.textContent="Teilen / in Drive speichern …";
+      sb.onclick=()=>navigator.share({files:[file],title:name}).catch(()=>{});L.appendChild(sb);
+    }
+    const sm=smallPhotos().length;
+    prog.textContent=`Fertig: „${name}“ · ${pages.length} Seiten · ${mb} MB · ${dpi} dpi.`+(sm?` Hinweis: ${sm} Foto${sm>1?"s sind":" ist"} nur in geringer Auflösung geladen und wirk${sm>1?"en":"t"} im Druck weicher.`:"");
+  }catch(e){console.error(e);prog.textContent="PDF konnte nicht erstellt werden – Internetverbindung prüfen und erneut versuchen.";}
+  btn.disabled=false;btn.style.opacity=1;pdfBusy=false;
+};
+
+(async()=>{
+  const s=await dbGet("settings");if(s)S={...DEF,...s};
+  const ph=await dbGet("photos");if(Array.isArray(ph))P=ph;
+  const g=await dbGet("geo");if(g)geoCache=g;
+  P.forEach(p=>{if(!p.detect)p.detect="wait";});
+  const tl=await dbGet("timeline");if(Array.isArray(tl))TL=tl;
+  bindSettings();renderList();renderAlbum();await dedupeExisting();runGeo();runDetect();runFind();
+})();
+</script>
+</body>
+</html>
