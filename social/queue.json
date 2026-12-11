@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:19:43.680Z",
+  "updated": "2026-12-11T16:40:17.389Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1497,8 +1497,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_schneehammer.mp4",
       "title": "",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-schneehammer-x",
@@ -1512,8 +1512,8 @@
       "link": "https://ostseebad-mönchgut.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_schneehammer.mp4",
       "title": "",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-dez_bernstein-youtube",
@@ -2240,7 +2240,10 @@
       "text": "Advent auf Mönchgut: ein Segelschiff aus Lichterketten, ein leuchtend angestrahlter Baum, Weihnachtsmarkt im Schnee und Abendsonne über dem Wasser. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt #Lichterglanz #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-11T16:38:35.905Z",
+      "resultUrl": "https://youtube.com/shorts/cShUWkMJioY",
+      "error": ""
     },
     {
       "id": "short-advent_moenchgut-instagram",
@@ -2253,7 +2256,10 @@
       "text": "Advent auf Mönchgut: ein Segelschiff aus Lichterketten, ein leuchtend angestrahlter Baum, Weihnachtsmarkt im Schnee und Abendsonne über dem Wasser. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt #Lichterglanz #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-11T16:40:17.388Z",
+      "resultUrl": "https://www.instagram.com/reel/Dg0LZW_Aa4o/",
+      "error": ""
     },
     {
       "id": "short-advent_moenchgut-facebook",
