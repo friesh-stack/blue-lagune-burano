@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:37:10.162Z",
+  "updated": "2026-12-11T03:19:43.680Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3009,7 +3009,10 @@
       "text": "Ein Wintertag am Strand vor Sassnitz Richtung Kreidefelsen: weiße Kreide, Feuersteine, Treibholz und die tiefstehende Wintersonne über der Ostsee. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sassnitz #Kreidefelsen #Kreideküste #Jasmund #Ostsee #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_kreidekueste.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-11T03:19:43.679Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2351659068925054",
+      "error": ""
     },
     {
       "id": "short-kreidekueste-tiktok",
@@ -3022,7 +3025,8 @@
       "text": "Ein Wintertag am Strand vor Sassnitz Richtung Kreidefelsen: weiße Kreide, Feuersteine, Treibholz und die tiefstehende Wintersonne über der Ostsee. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sassnitz #Kreidefelsen #Kreideküste #Jasmund #Ostsee #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_kreidekueste.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-kreidekueste-x",
@@ -3036,7 +3040,8 @@
       "hashtags": "#Rügen #Sassnitz #Kreidefelsen #Kreideküste",
       "videoUrl": "https://myburano.com/social/videos/2026-12_kreidekueste.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-kreidekueste-youtube"
+      "linkFromId": "short-kreidekueste-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-eisschollen-youtube",
