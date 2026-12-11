@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:40:17.389Z",
+  "updated": "2026-12-11T20:45:58.583Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2272,7 +2272,10 @@
       "text": "Advent auf Mönchgut: ein Segelschiff aus Lichterketten, ein leuchtend angestrahlter Baum, Weihnachtsmarkt im Schnee und Abendsonne über dem Wasser. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt #Lichterglanz #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-11T20:45:58.582Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1494255202812929",
+      "error": ""
     },
     {
       "id": "short-advent_moenchgut-tiktok",
@@ -2285,7 +2288,8 @@
       "text": "Advent auf Mönchgut: ein Segelschiff aus Lichterketten, ein leuchtend angestrahlter Baum, Weihnachtsmarkt im Schnee und Abendsonne über dem Wasser. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt #Lichterglanz #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-advent_moenchgut-x",
@@ -2299,7 +2303,8 @@
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-advent_moenchgut-youtube"
+      "linkFromId": "short-advent_moenchgut-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-sellin_lichter-youtube",
