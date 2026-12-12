@@ -1,8 +1,33 @@
 {
-  "stand": null,
-  "saison": "herbst",
-  "titel": "",
-  "untertitel": "",
+  "stand": "2026-12-12T10:00:00+01:00",
+  "saison": "winter",
+  "titel": "Silvester auf Mönchgut: bitte Rücksicht auf die Reetdächer",
+  "untertitel": "Wichtige Hinweise der Gemeinde für den Jahreswechsel und neue Kurabgabe ab 2027",
   "tipp": null,
-  "meldungen": []
+  "meldungen": [
+    {
+      "kategorie": "Silvester",
+      "datum": "2026-12-31",
+      "titel": "Kein Feuerwerk in der Nähe von Reet- und Fachwerkhäusern",
+      "text": "In der Nähe von Reet- und Fachwerkhäusern ist Feuerwerk gesetzlich verboten. In Groß Zicker, Gager, Middelhagen/Kleinhagen, Alt Reddevitz, Lobbe, Mariendorf und Klein Zicker bitten Bürgermeister und Gemeindewehrführer, wegen der vielen Reetdächer ganz auf Raketen und Böller zu verzichten.",
+      "quelle": "Gemeinde Ostseebad Mönchgut",
+      "url": "https://www.ostseebad-moenchgut.de/"
+    },
+    {
+      "kategorie": "Sicherheit",
+      "datum": "2026-12-12",
+      "titel": "Abstand zur Steilküste halten",
+      "text": "Die Gemeinde erinnert daran, dass der Aufenthalt an den Abbruchkanten der Steilküste und das Klettern dort gefährlich sind. Bitte bleiben Sie auf den Wegen – auch beim Neujahrsspaziergang.",
+      "quelle": "Gemeinde Ostseebad Mönchgut",
+      "url": "https://www.ostseebad-moenchgut.de/"
+    },
+    {
+      "kategorie": "Kurabgabe",
+      "datum": "2027-01-01",
+      "titel": "Gemeinsame Kurabgabe ab 1. Januar 2027",
+      "text": "Ab 2027 gilt in Baabe, Göhren, Mönchgut, Sellin und Lancken-Granitz eine einheitliche Kurabgabe: 3,47 € in der Hauptsaison und 2,60 € in der Nebensaison pro Tag, für alle ab 7 Jahren. Kinder bis 6 Jahre sind frei, die Hundeabgabe entfällt.",
+      "quelle": "Kurverwaltung Mönchgut",
+      "url": "https://www.ostseebad-moenchgut.de/"
+    }
+  ]
 }
