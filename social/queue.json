@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:36:36.858Z",
+  "updated": "2026-12-13T02:46:51.660Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3240,7 +3240,10 @@
       "text": "Stille Wintertage: der Südstrand Thiessow von oben, Eis auf dem Bodden, Kopfweiden im Abendlicht – und ein Buntspecht am Futterknödel und ein Hund, der sich über den ersten Schnee freut. Ruhe finden in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Thiessow #Winter #Buntspecht #Bodden #Mönchgut #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_stille_wintertage.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-13T02:46:51.660Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2566883573840424",
+      "error": ""
     },
     {
       "id": "short-stille_wintertage-tiktok",
@@ -3253,7 +3256,8 @@
       "text": "Stille Wintertage: der Südstrand Thiessow von oben, Eis auf dem Bodden, Kopfweiden im Abendlicht – und ein Buntspecht am Futterknödel und ein Hund, der sich über den ersten Schnee freut. Ruhe finden in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Thiessow #Winter #Buntspecht #Bodden #Mönchgut #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_stille_wintertage.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-stille_wintertage-x",
@@ -3267,7 +3271,8 @@
       "hashtags": "#Rügen #Thiessow #Winter #Buntspecht",
       "videoUrl": "https://myburano.com/social/videos/2026-12_stille_wintertage.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-stille_wintertage-youtube"
+      "linkFromId": "short-stille_wintertage-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-wellen_duenen-youtube",
