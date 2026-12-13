@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:46:51.660Z",
+  "updated": "2026-12-13T16:37:01.898Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1526,7 +1526,10 @@
       "text": "Nach Sturm und Sandaufspülung in Göhren und im Ostseebad Mönchgut liegt oft Bernstein am Strand. Sammler suchen ihn mit UV-Lampen, denn unter UV-Licht leuchtet er. Wichtig: Weißer Phosphor sieht ähnlich aus – Funde nie in die Hosentasche, sondern in eine Blechdose!\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Bernstein #Ostsee #Göhren #Mönchgut #Sturm #Strand #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_bernstein.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-13T16:36:00.474Z",
+      "resultUrl": "https://youtube.com/shorts/qmvHXWQ48K0",
+      "error": ""
     },
     {
       "id": "short-dez_bernstein-instagram",
@@ -1539,7 +1542,10 @@
       "text": "Nach Sturm und Sandaufspülung in Göhren und im Ostseebad Mönchgut liegt oft Bernstein am Strand. Sammler suchen ihn mit UV-Lampen, denn unter UV-Licht leuchtet er. Wichtig: Weißer Phosphor sieht ähnlich aus – Funde nie in die Hosentasche, sondern in eine Blechdose!\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Bernstein #Ostsee #Göhren #Mönchgut #Sturm #Strand #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_bernstein.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-13T16:37:01.897Z",
+      "resultUrl": "https://www.instagram.com/reel/Dg5UnDFy-r2/",
+      "error": ""
     },
     {
       "id": "short-dez_bernstein-facebook",
@@ -2288,8 +2294,8 @@
       "text": "Advent auf Mönchgut: ein Segelschiff aus Lichterketten, ein leuchtend angestrahlter Baum, Weihnachtsmarkt im Schnee und Abendsonne über dem Wasser. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt #Lichterglanz #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent_moenchgut-x",
@@ -2302,9 +2308,9 @@
       "text": "Advent auf Mönchgut 🎄 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Mönchgut #Advent #Weihnachtsmarkt",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_moenchgut.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-advent_moenchgut-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-sellin_lichter-youtube",
