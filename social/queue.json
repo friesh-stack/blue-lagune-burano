@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:26:48.295Z",
+  "updated": "2026-12-14T07:44:10.294Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3267,8 +3267,8 @@
       "text": "Stille Wintertage: der Südstrand Thiessow von oben, Eis auf dem Bodden, Kopfweiden im Abendlicht – und ein Buntspecht am Futterknödel und ein Hund, der sich über den ersten Schnee freut. Ruhe finden in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Thiessow #Winter #Buntspecht #Bodden #Mönchgut #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_stille_wintertage.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-stille_wintertage-x",
@@ -3281,9 +3281,9 @@
       "text": "Stille Wintertage auf Rügen 🐦 👉 duenenvilla.de",
       "hashtags": "#Rügen #Thiessow #Winter #Buntspecht",
       "videoUrl": "https://myburano.com/social/videos/2026-12_stille_wintertage.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-stille_wintertage-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-wellen_duenen-youtube",
