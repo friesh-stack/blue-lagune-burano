@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:41:03.309Z",
+  "updated": "2026-12-15T04:58:08.406Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1574,8 +1574,8 @@
       "text": "Nach Sturm und Sandaufspülung in Göhren und im Ostseebad Mönchgut liegt oft Bernstein am Strand. Sammler suchen ihn mit UV-Lampen, denn unter UV-Licht leuchtet er. Wichtig: Weißer Phosphor sieht ähnlich aus – Funde nie in die Hosentasche, sondern in eine Blechdose!\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Bernstein #Ostsee #Göhren #Mönchgut #Sturm #Strand #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_bernstein.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-dez_bernstein-x",
@@ -1588,9 +1588,9 @@
       "text": "Sturm, Sand & Bernstein – Schatzsuche auf Rügen 🟠 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Bernstein #Ostsee #Göhren",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_bernstein.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-dez_bernstein-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-dez_eiswinter-youtube",
@@ -3328,7 +3328,10 @@
       "text": "Ostsee im Winter: Brandung an der Steinbuhne, Wellen im Abendlicht und verschneite Dünen am Strandaufgang. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Ostsee #Wellen #Dünen #Winter #Brandung #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_wellen_duenen.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-15T04:58:08.405Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1809362146805615",
+      "error": ""
     },
     {
       "id": "short-wellen_duenen-tiktok",
@@ -3341,7 +3344,8 @@
       "text": "Ostsee im Winter: Brandung an der Steinbuhne, Wellen im Abendlicht und verschneite Dünen am Strandaufgang. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Ostsee #Wellen #Dünen #Winter #Brandung #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_wellen_duenen.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-wellen_duenen-x",
@@ -3355,7 +3359,8 @@
       "hashtags": "#Rügen #Ostsee #Wellen #Dünen",
       "videoUrl": "https://myburano.com/social/videos/2026-12_wellen_duenen.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-wellen_duenen-youtube"
+      "linkFromId": "short-wellen_duenen-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-abendrot_lagerfeuer-youtube",
