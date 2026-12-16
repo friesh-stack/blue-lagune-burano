@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:39:45.933Z",
+  "updated": "2026-12-16T21:41:44.287Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3416,7 +3416,10 @@
       "text": "Winterabend an der Ostsee: Abendrot über Bodden und Schilf, Wellen im letzten Licht und zum Schluss ein Lagerfeuer am Strand. So klingt der Tag auf Rügen aus – Ihr Zuhause dafür: die Dünenvilla & Strandvilla in Thiessow, duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Abendrot #Sonnenuntergang #Lagerfeuer #Ostsee #Thiessow #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_abendrot_lagerfeuer.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-16T21:41:44.286Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1970795133885441",
+      "error": ""
     },
     {
       "id": "short-abendrot_lagerfeuer-tiktok",
@@ -3429,7 +3432,8 @@
       "text": "Winterabend an der Ostsee: Abendrot über Bodden und Schilf, Wellen im letzten Licht und zum Schluss ein Lagerfeuer am Strand. So klingt der Tag auf Rügen aus – Ihr Zuhause dafür: die Dünenvilla & Strandvilla in Thiessow, duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Abendrot #Sonnenuntergang #Lagerfeuer #Ostsee #Thiessow #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_abendrot_lagerfeuer.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-abendrot_lagerfeuer-x",
@@ -3443,7 +3447,8 @@
       "hashtags": "#Rügen #Abendrot #Sonnenuntergang #Lagerfeuer",
       "videoUrl": "https://myburano.com/social/videos/2026-12_abendrot_lagerfeuer.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-abendrot_lagerfeuer-youtube"
+      "linkFromId": "short-abendrot_lagerfeuer-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-zukunft_arbeit-youtube",
