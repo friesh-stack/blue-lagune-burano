@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:40:34.906Z",
+  "updated": "2026-12-16T01:03:31.811Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2360,7 +2360,10 @@
       "text": "Advent im Ostseebad Sellin: Lichterbögen über der Straße, leuchtende Weihnachtsbäume am Weg zur Seebrücke und die Seebrücke im Lichterglanz. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sellin #Advent #Seebrücke #Weihnachtsbeleuchtung #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sellin_lichter.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-16T01:03:31.810Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1947736373063500",
+      "error": ""
     },
     {
       "id": "short-sellin_lichter-tiktok",
@@ -2373,7 +2376,8 @@
       "text": "Advent im Ostseebad Sellin: Lichterbögen über der Straße, leuchtende Weihnachtsbäume am Weg zur Seebrücke und die Seebrücke im Lichterglanz. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Sellin #Advent #Seebrücke #Weihnachtsbeleuchtung #Ostsee #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sellin_lichter.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-sellin_lichter-x",
@@ -2387,7 +2391,8 @@
       "hashtags": "#Rügen #Sellin #Advent #Seebrücke",
       "videoUrl": "https://myburano.com/social/videos/2026-12_sellin_lichter.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-sellin_lichter-youtube"
+      "linkFromId": "short-sellin_lichter-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-hafen_thiessow-youtube",
