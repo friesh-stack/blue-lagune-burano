@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:09:20.849Z",
+  "updated": "2026-12-18T06:29:24.160Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3443,8 +3443,8 @@
       "text": "Winterabend an der Ostsee: Abendrot über Bodden und Schilf, Wellen im letzten Licht und zum Schluss ein Lagerfeuer am Strand. So klingt der Tag auf Rügen aus – Ihr Zuhause dafür: die Dünenvilla & Strandvilla in Thiessow, duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Abendrot #Sonnenuntergang #Lagerfeuer #Ostsee #Thiessow #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_abendrot_lagerfeuer.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-abendrot_lagerfeuer-x",
@@ -3457,9 +3457,9 @@
       "text": "Abendrot & Lagerfeuer an der Ostsee 🔥 👉 duenenvilla.de",
       "hashtags": "#Rügen #Abendrot #Sonnenuntergang #Lagerfeuer",
       "videoUrl": "https://myburano.com/social/videos/2026-12_abendrot_lagerfeuer.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-abendrot_lagerfeuer-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-zukunft_arbeit-youtube",
