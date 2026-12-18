@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:37:09.963Z",
+  "updated": "2026-12-18T18:48:51.277Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3837,7 +3837,10 @@
       "text": "Eiswinter in Göhren: Gischt und Frost haben die Seebrücke Göhren in einen Eispanzer verwandelt – Geländer, Laternen und Poller voller Eiszapfen. Aufgenommen im Februar 2021. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Göhren #Seebrücke #Eis #Eiswinter #Ostsee #Winter #Eiszapfen #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_seebruecke_eis.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-18T18:48:51.276Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1760630098915509",
+      "error": ""
     },
     {
       "id": "short-seebruecke_eis-tiktok",
@@ -3850,7 +3853,8 @@
       "text": "Eiswinter in Göhren: Gischt und Frost haben die Seebrücke Göhren in einen Eispanzer verwandelt – Geländer, Laternen und Poller voller Eiszapfen. Aufgenommen im Februar 2021. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Göhren #Seebrücke #Eis #Eiswinter #Ostsee #Winter #Eiszapfen #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_seebruecke_eis.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-seebruecke_eis-x",
@@ -3864,7 +3868,8 @@
       "hashtags": "#Rügen #Göhren #Seebrücke #Eis #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_seebruecke_eis.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-seebruecke_eis-youtube"
+      "linkFromId": "short-seebruecke_eis-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-eiswelten_zicker-youtube",
