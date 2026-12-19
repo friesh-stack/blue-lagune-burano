@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:39:38.943Z",
+  "updated": "2026-12-19T18:18:24.742Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3130,7 +3130,10 @@
       "text": "Wenn die Ostsee friert: Eisschollen türmen sich am Strand, Schwäne ziehen zwischen dem Treibeis und die Sonne glitzert auf dem Eis. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Eis #Eisschollen #Ostsee #Winter #Schwäne #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eisschollen.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-19T18:18:24.741Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/3801722426645235",
+      "error": ""
     },
     {
       "id": "short-eisschollen-tiktok",
@@ -3143,7 +3146,8 @@
       "text": "Wenn die Ostsee friert: Eisschollen türmen sich am Strand, Schwäne ziehen zwischen dem Treibeis und die Sonne glitzert auf dem Eis. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Eis #Eisschollen #Ostsee #Winter #Schwäne #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eisschollen.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-eisschollen-x",
@@ -3157,7 +3161,8 @@
       "hashtags": "#Rügen #Eis #Eisschollen #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eisschollen.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-eisschollen-youtube"
+      "linkFromId": "short-eisschollen-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-sturm_roland-youtube",
