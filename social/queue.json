@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:36:26.437Z",
+  "updated": "2026-12-20T17:13:24.794Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1635,7 +1635,10 @@
       "text": "Wenn der Sturm die Gischt ans Ufer peitscht und strenger Frost kommt, werden die Büsche am Strand zu Eisskulpturen. Dazu der Kutter im Hafeneis, der Rasende Roland im Schnee und Sonnenaufgang über dem Meer – Winter auf Rügen.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Winter #Eis #Ostsee #RasenderRoland #Mönchgut #Schnee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_eiswinter.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-20T17:13:24.793Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1142846048570332",
+      "error": ""
     },
     {
       "id": "short-dez_eiswinter-tiktok",
@@ -1648,7 +1651,8 @@
       "text": "Wenn der Sturm die Gischt ans Ufer peitscht und strenger Frost kommt, werden die Büsche am Strand zu Eisskulpturen. Dazu der Kutter im Hafeneis, der Rasende Roland im Schnee und Sonnenaufgang über dem Meer – Winter auf Rügen.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Winter #Eis #Ostsee #RasenderRoland #Mönchgut #Schnee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_eiswinter.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-dez_eiswinter-x",
@@ -1662,7 +1666,8 @@
       "hashtags": "#Rügen #Winter #Eis #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_eiswinter.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-dez_eiswinter-youtube"
+      "linkFromId": "short-dez_eiswinter-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-heiligabend-youtube",
