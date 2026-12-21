@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:13:24.794Z",
+  "updated": "2026-12-21T08:46:20.328Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3157,8 +3157,8 @@
       "text": "Wenn die Ostsee friert: Eisschollen türmen sich am Strand, Schwäne ziehen zwischen dem Treibeis und die Sonne glitzert auf dem Eis. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Eis #Eisschollen #Ostsee #Winter #Schwäne #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eisschollen.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-eisschollen-x",
@@ -3171,9 +3171,9 @@
       "text": "Eisschollen am Strand 🧊 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Eis #Eisschollen #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eisschollen.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-eisschollen-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-sturm_roland-youtube",
