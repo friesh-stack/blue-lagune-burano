@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:36:22.189Z",
+  "updated": "2026-12-21T18:53:18.492Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -3936,7 +3936,10 @@
       "text": "Eiswelten auf Mönchgut: Pfannkucheneis und Eisschollen an der Küste bei Klein und Groß Zicker, der Blick von oben über Gager und den Bodden im Schnee. Aufgenommen im Februar 2021. Winter auf Mönchgut erleben – in der Dünenvilla & Strandvilla in Thiessow, ganz in der Nähe: duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Mönchgut #KleinZicker #GroßZicker #Gager #Eis #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eiswelten_zicker.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-21T18:53:18.492Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1205763681901926",
+      "error": ""
     },
     {
       "id": "short-eiswelten_zicker-tiktok",
@@ -3949,7 +3952,8 @@
       "text": "Eiswelten auf Mönchgut: Pfannkucheneis und Eisschollen an der Küste bei Klein und Groß Zicker, der Blick von oben über Gager und den Bodden im Schnee. Aufgenommen im Februar 2021. Winter auf Mönchgut erleben – in der Dünenvilla & Strandvilla in Thiessow, ganz in der Nähe: duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Mönchgut #KleinZicker #GroßZicker #Gager #Eis #Winter #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eiswelten_zicker.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-eiswelten_zicker-x",
@@ -3963,7 +3967,8 @@
       "hashtags": "#Rügen #Mönchgut #Eis #Winter",
       "videoUrl": "https://myburano.com/social/videos/2026-12_eiswelten_zicker.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-eiswelten_zicker-youtube"
+      "linkFromId": "short-eiswelten_zicker-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-advent_stille_strassen-youtube",
