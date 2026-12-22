@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:40:16.217Z",
+  "updated": "2026-12-22T21:55:17.987Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2448,7 +2448,10 @@
       "text": "Der Hafen Thiessow im Winter: Kutter im Eis, Laternen im Abendlicht und die gefrorene Küste von Mönchgut. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Thiessow #Mönchgut #Hafen #Eis #Winter #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_hafen_thiessow.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-22T21:55:17.986Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/2585278335289993",
+      "error": ""
     },
     {
       "id": "short-hafen_thiessow-tiktok",
@@ -2461,7 +2464,8 @@
       "text": "Der Hafen Thiessow im Winter: Kutter im Eis, Laternen im Abendlicht und die gefrorene Küste von Mönchgut. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Thiessow #Mönchgut #Hafen #Eis #Winter #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_hafen_thiessow.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-hafen_thiessow-x",
@@ -2475,7 +2479,8 @@
       "hashtags": "#Rügen #Thiessow #Mönchgut #Hafen",
       "videoUrl": "https://myburano.com/social/videos/2026-12_hafen_thiessow.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-hafen_thiessow-youtube"
+      "linkFromId": "short-hafen_thiessow-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-feuerwerk_binz_goehren-youtube",
