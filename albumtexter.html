@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albumtexter – Fototexte per KI und Sprache</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+/* friesh-Apps: modern, technisch, hilfreich */
+:root{--brand:#111827;--brand-2:#F5F5F4;--accent:#FF6A3D;--bg:#F5F5F4;--ink:#111827;--muted:#6B7280;--card:#fff;--line:#E5E7EB;--r:14px;--sh:0 6px 24px rgba(17,24,39,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0F17;--ink:#F5F5F4;--muted:#9CA3AF;--card:#141a25;--line:#263042;--sh:0 6px 24px rgba(0,0,0,.4)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+header{display:flex;gap:12px;align-items:center;padding:16px 14px 4px;max-width:980px;margin:0 auto}
+.logo{width:42px;height:42px;border-radius:12px;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 20px "Playfair Display",serif;flex:none}
+header h1{font-size:26px}header p{margin:0;color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px;margin:14px 0}
+.card h2{font-size:20px;margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.st{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font:600 13px Inter}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select option{color:#111827}
+textarea{resize:vertical;min-height:60px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:12px;padding:11px 16px;min-height:44px;font:600 15px Inter;cursor:pointer;background:var(--accent);color:#fff;text-decoration:none}
+.btn.gh{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:6px 10px;min-height:36px;font-size:13px;border-radius:9px}
+.btn:disabled{opacity:.5}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.muted{color:var(--muted);font-size:14px}
+.drop{border:2px dashed var(--line);border-radius:var(--r);padding:22px;text-align:center;cursor:pointer}
+.drop.over{border-color:var(--accent)}
+.prog{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.list{display:grid;gap:10px;margin-top:12px}
+.it{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.it.speaking{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.it img{width:120px;height:120px;object-fit:cover;border-radius:10px;cursor:zoom-in}
+.it .nr{font-size:12px;color:var(--muted)}
+.it .ti{font:700 17px "Playfair Display",serif;padding:4px 6px;border:1px solid transparent}
+.it .tx{font-size:15px;min-height:52px;padding:6px}
+.it .ti:hover,.it .tx:hover{border-color:var(--line)}
+.it .row{margin-top:6px}
+.tag{font-size:12px;padding:2px 8px;border-radius:20px;border:1px solid var(--line);color:var(--muted)}
+.mic{width:84px;height:84px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:34px;cursor:pointer;flex:none;box-shadow:0 6px 18px rgba(255,106,61,.35)}
+.mic.on{animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,106,61,.6)}70%{box-shadow:0 0 0 18px rgba(255,106,61,0)}100%{box-shadow:0 0 0 0 rgba(255,106,61,0)}}
+.voice{display:flex;gap:14px;align-items:center}
+.bubble{background:rgba(255,106,61,.1);border-radius:12px;padding:10px 12px;font-size:15px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{border:1px solid var(--line);border-radius:20px;padding:6px 10px;font-size:13px;background:transparent;color:var(--ink);cursor:pointer}
+pre.out{white-space:pre-wrap;max-height:320px;overflow:auto;background:rgba(127,127,127,.08);border-radius:10px;padding:12px;font:14px/1.5 ui-monospace,Menlo,monospace}
+details summary{cursor:pointer;font-weight:600}
+table.vg{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+table.vg td,table.vg th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.show{position:fixed;inset:0;background:#000;z-index:40;display:none;flex-direction:column}
+.show.on{display:flex}
+.show img{flex:1;min-height:0;object-fit:contain;width:100%}
+.show .cap{color:#fff;padding:14px 18px 22px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.show .cap b{font:700 22px "Playfair Display",serif;display:block}
+.show .ctl{position:absolute;top:10px;right:10px;display:flex;gap:8px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--brand);color:#fff;padding:10px 16px;border-radius:12px;opacity:0;transition:.25s;pointer-events:none;z-index:60;max-width:92vw}
+.toast.on{opacity:1}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 14px 40px}
+footer a{color:var(--muted)}
+@media(max-width:560px){.it{grid-template-columns:84px minmax(0,1fr)}.it img{width:84px;height:84px}.mic{width:70px;height:70px}}
+</style>
+</head>
+<body>
+<header><div class="logo">A</div><div><h1>Albumtexter</h1><p>Fotos rein, KI schreibt die Texte, du redest mit – fertig für CEWE, Pixum, Saal & Co.</p></div></header>
+<div class="wrap">
+
+<section class="card">
+  <h2><span class="st">1</span> Album</h2>
+  <div class="g2">
+    <div><label for="title">Titel</label><input id="title" placeholder="z. B. 10.000 Schritte"></div>
+    <div><label for="motto">Thema / Motto</label><input id="motto" placeholder="z. B. Unterwegs im Stadtzentrum von Hamburg"></div>
+    <div><label for="area">Ort / Gebiet</label><input id="area" placeholder="z. B. Hamburg"></div>
+    <div><label for="route">Route (hilft der KI beim Zuordnen)</label><input id="route" placeholder="z. B. Bundesbank → Deichstraße → St. Nikolai"></div>
+    <div><label for="tone">Tonfall</label><select id="tone"><option value="locker">Locker & augenzwinkernd</option><option value="sachlich">Sachlich & informativ</option><option value="poetisch">Poetisch</option><option value="kinder">Für Kinder</option></select></div>
+    <div><label for="len">Textlänge</label><select id="len"><option value="kurz">Kurz (1 Satz)</option><option value="mittel">Mittel (2 Sätze)</option><option value="lang">Lang (kleiner Absatz)</option></select></div>
+  </div>
+  <label for="focus">Worauf soll die KI achten?</label>
+  <input id="focus" value="Gebäude, Bauwerke und Orte stehen im Mittelpunkt. Personen nur Beiwerk, nicht erwähnen. Keine Nebensachen wie Essen, Deko, Gerüste. Bei Aussichtsfotos die sichtbaren Stadtteile beschreiben.">
+</section>
+
+<section class="card">
+  <h2><span class="st">2</span> Fotos</h2>
+  <div class="drop" id="drop"><b>Fotos auswählen</b><br><span class="muted">oder hierher ziehen · Reihenfolge nach Aufnahmezeit, sonst Dateiname</span><input id="file" type="file" accept="image/*" multiple hidden></div>
+  <div class="row" style="margin-top:10px;justify-content:space-between">
+    <span class="muted" id="count">0 Fotos</span>
+    <span class="row"><button class="btn" id="genAll">✨ Texte schreiben lassen</button><button class="btn gh sm" id="clear">Alle entfernen</button></span>
+  </div>
+  <div class="prog"><i id="bar"></i></div>
+  <div class="muted" id="status" style="margin-top:6px"></div>
+  <div class="list" id="list"></div>
+</section>
+
+<section class="card">
+  <h2><span class="st">3</span> Per Sprache gestalten</h2>
+  <div class="voice">
+    <button class="mic" id="mic" aria-label="Sprechen">🎤</button>
+    <div style="flex:1">
+      <textarea id="cmd" placeholder="Sag oder tippe, was sich ändern soll – z. B. „Mach Foto 3 witziger“, „Foto 12 ist die Ellerntorsbrücke“, „Schieb die Turmfotos nach hinten“"></textarea>
+      <div class="row" style="margin-top:6px"><button class="btn" id="send">Ausführen</button><label class="row muted" style="margin:0;gap:6px"><input type="checkbox" id="speakBack" checked style="width:auto"> Antwort vorlesen</label></div>
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="bubble" id="answer" hidden></div>
+</section>
+
+<section class="card">
+  <h2><span class="st">4</span> KI-Sprecher</h2>
+  <p class="muted" style="margin-top:0">Liest das Album vor – als Diashow mit Foto und Text. Gut zum Gegenlesen oder als Vorlage für ein Video.</p>
+  <div class="g2">
+    <div><label for="voiceSel">Stimme</label><select id="voiceSel"></select></div>
+    <div><label for="rate">Tempo</label><select id="rate"><option value="0.85">Gemütlich</option><option value="1" selected>Normal</option><option value="1.15">Flott</option></select></div>
+  </div>
+  <div class="row" style="margin-top:12px"><button class="btn" id="play">▶ Diashow mit Sprecher</button><button class="btn gh" id="readAll">🔊 Nur vorlesen</button><button class="btn gh" id="stopRead">■ Stopp</button></div>
+</section>
+
+<section class="card">
+  <h2><span class="st">5</span> Ausgeben</h2>
+  <div class="g2">
+    <div><label for="fmt">Format</label>
+      <select id="fmt">
+        <option value="fotobuch">Fotobuch (CEWE, Pixum, Saal …) – nummerierte Liste</option>
+        <option value="html">Liste mit Vorschaubildern (zum Kopieren am PC)</option>
+        <option value="kalender">Fotokalender – 12 Monate</option>
+        <option value="insta">Instagram / Facebook – Posts mit Hashtags</option>
+        <option value="sprecher">Sprechertext für Video / Diashow</option>
+        <option value="csv">Tabelle (CSV für Excel)</option>
+        <option value="json">JSON (für Fotoalbum 21 und andere Apps)</option>
+      </select></div>
+  </div>
+  <div class="row" style="margin-top:12px"><button class="btn" id="copy">Kopieren</button><button class="btn gh" id="save">Als Datei speichern</button><span id="dl" class="row"></span></div>
+  <pre class="out" id="out"></pre>
+</section>
+
+<section class="card">
+  <h2>Direkt zum Fotobuch-Anbieter?</h2>
+  <p class="muted" style="margin-top:0">Stand der Recherche Dezember 2026:</p>
+  <table class="vg">
+    <tr><th>Anbieter</th><th>Schnittstelle</th><th>So kommen die Texte hinein</th></tr>
+    <tr><td>CEWE</td><td>keine offene API</td><td>Texte kopieren und in der CEWE-Software einfügen. Fertig gestaltete PDFs nur über „CEWE PDF to Book“ mit InDesign.</td></tr>
+    <tr><td>Pixum</td><td>keine offene API</td><td>Kopieren und einfügen.</td></tr>
+    <tr><td>Saal Digital</td><td>keine API, aber PDF/JPG-Upload</td><td>Fertige Seiten als PDF oder JPG im Online-Shop hochladen – z. B. aus der App „Fotoalbum 21“.</td></tr>
+    <tr><td>Peecho / Prodigi</td><td>offene Druck-API</td><td>Album als PDF automatisch drucken und versenden lassen – für ein eigenes Bestellsystem.</td></tr>
+  </table>
+</section>
+</div>
+
+<div class="show" id="show"><img id="showImg" alt=""><div class="cap"><b id="showT"></b><span id="showX"></span></div>
+<div class="ctl"><button class="btn sm gh" style="color:#fff;border-color:#fff" id="prev">◀</button><button class="btn sm gh" style="color:#fff;border-color:#fff" id="next">▶</button><button class="btn sm" id="closeShow">Schließen</button></div></div>
+<div class="toast" id="toast"></div>
+<footer>Ein friesh-stack Projekt · <a href="fotoalbum21.html">Fotoalbum 21×21</a> · <a href="https://myburano.com">Burano</a><br>KI über blue-lagune-proxy · Fotos bleiben auf deinem Gerät</footer>
+
+<script>
+{
+const WORKER="https://blue-lagune-proxy.friesh.workers.dev/v1/messages",MODEL="claude-sonnet-4-6";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid=()=>Math.random().toString(36).slice(2,10);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),2600);}
+let S={title:"",motto:"",area:"",route:"",tone:"locker",len:"kurz",focus:""},P=[];
+
+/* ---------- Speicher (IndexedDB) ---------- */
+function db(){return new Promise((res,rej)=>{const r=indexedDB.open("albumtexter",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
+async function get(k){try{const d=await db();return await new Promise(r=>{const q=d.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>r(q.result);q.onerror=()=>r(null);});}catch(e){return null;}}
+async function put(k,v){try{const d=await db();d.transaction("kv","readwrite").objectStore("kv").put(v,k);}catch(e){}}
+let svT;const save=()=>{clearTimeout(svT);svT=setTimeout(()=>{put("s",S);put("p",P);},300);};
+
+/* ---------- Fotos ---------- */
+async function readDate(file){
+  try{const v=new DataView(await file.slice(0,131072).arrayBuffer());if(v.getUint16(0)!==0xFFD8)return null;let o=2;
+    while(o<v.byteLength-4){const m=v.getUint16(o),len=v.getUint16(o+2);
+      if(m===0xFFE1&&v.getUint32(o+4)===0x45786966){const t=o+10,le=v.getUint16(t)===0x4949,u16=p=>v.getUint16(p,le),u32=p=>v.getUint32(p,le);
+        const ifd=(p,cb)=>{const n=u16(p);for(let i=0;i<n;i++){const e=p+2+i*12;cb(u16(e),u32(e+4),e+8);}};
+        let ex=0,dt=null;const str=(off,c)=>{let s="";for(let i=0;i<c-1;i++)s+=String.fromCharCode(v.getUint8(t+off+i));return s;};
+        ifd(t+u32(t+4),(tag,c,vp)=>{if(tag===0x8769)ex=u32(vp);if(tag===0x0132)dt=str(u32(vp),c);});
+        if(ex)ifd(t+ex,(tag,c,vp)=>{if(tag===0x9003)dt=str(u32(vp),c);});
+        return dt&&/^\d{4}:\d\d:\d\d/.test(dt)?dt.slice(0,10).replace(/:/g,"-")+"T"+dt.slice(11,19):null;}
+      if((m&0xFF00)!==0xFF00)break;o+=2+len;}
+  }catch(e){}return null;
+}
+async function shrink(file,max){
+  let b;try{b=await createImageBitmap(file,{imageOrientation:"from-image"});}catch(e){b=await new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=URL.createObjectURL(file);});}
+  const k=Math.min(1,max/Math.max(b.width,b.height)),c=document.createElement("canvas");c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);
+  c.getContext("2d").drawImage(b,0,0,c.width,c.height);return c;
+}
+function dhash(c){const s=document.createElement("canvas");s.width=9;s.height=8;const g=s.getContext("2d");g.imageSmoothingQuality="high";g.drawImage(c,0,0,9,8);
+  const d=g.getImageData(0,0,9,8).data;let b="";for(let y=0;y<8;y++)for(let x=0;x<8;x++){const i=(y*9+x)*4,j=i+4;b+=(d[i]+d[i+1]+d[i+2])>(d[j]+d[j+1]+d[j+2])?"1":"0";}return b;}
+const ham=(a,b)=>{let n=0;for(let i=0;i<64;i++)if(a[i]!==b[i])n++;return n;};
+async function addFiles(files){
+  files=[...files].filter(f=>/^image\//.test(f.type)||/\.(jpe?g|png|webp)$/i.test(f.name));let n=0,dup=0;
+  for(const f of files){$("status").textContent=`Lade ${++n} / ${files.length} …`;$("bar").style.width=(n/files.length*100)+"%";
+    try{const c=await shrink(f,1024),h=dhash(c);if(P.some(p=>p.h&&ham(p.h,h)<=5)){dup++;continue;}
+      P.push({id:uid(),name:f.name,date:await readDate(f),src:c.toDataURL("image/jpeg",.82),h,titel:"",text:"",st:"neu"});}catch(e){toast(f.name+" ließ sich nicht lesen.");}}
+  P.sort((a,b)=>(a.date&&b.date)?a.date.localeCompare(b.date):a.name.localeCompare(b.name,undefined,{numeric:true}));
+  $("status").textContent=dup?`${dup} doppelte Fotos übersprungen.`:"";$("bar").style.width="0";render();save();
+}
+
+/* ---------- Liste ---------- */
+function render(){
+  $("count").textContent=`${P.length} Fotos`+(P.length?` · KI-Texte ca. ${(P.filter(p=>!p.titel).length*0.005).toFixed(2).replace(".",",")} $`:"");
+  $("list").innerHTML=P.map((p,i)=>`<div class="it" data-id="${p.id}"><img src="${p.src}" alt="" data-k="zoom">
+  <div><div class="nr">Nr. ${i+1} · ${esc(p.name)} ${p.st==="ki"?'<span class="tag">KI-Text</span>':p.st==="lädt"?'<span class="tag">schreibt …</span>':p.st==="fehler"?'<span class="tag">KI nicht erreichbar</span>':""}</div>
+  <div class="ti" contenteditable="true" data-k="titel" data-ph="Titel">${esc(p.titel)}</div>
+  <div class="tx" contenteditable="true" data-k="text">${esc(p.text)}</div>
+  <div class="row"><button class="btn sm" data-k="copy">Kopieren</button><button class="btn sm gh" data-k="say">🔊</button><button class="btn sm gh" data-k="dict">🎤 Diktieren</button><button class="btn sm gh" data-k="regen">✨ Neu</button><button class="btn sm gh" data-k="up" aria-label="nach oben">↑</button><button class="btn sm gh" data-k="down" aria-label="nach unten">↓</button><button class="btn sm gh" data-k="del" aria-label="entfernen">✕</button></div></div></div>`).join("")||'<p class="muted">Noch keine Fotos. Lade die Fotos deines Albums – die Texte schreibt dann die KI.</p>';
+  renderOut();
+}
+$("list").addEventListener("input",e=>{const it=e.target.closest(".it"),k=e.target.dataset.k;if(!it||!k)return;const p=P.find(x=>x.id===it.dataset.id);p[k]=e.target.innerText.trim();p.st="hand";save();renderOut();});
+$("list").addEventListener("click",async e=>{const b=e.target.closest("[data-k]");const it=e.target.closest(".it");if(!b||!it)return;const i=P.findIndex(x=>x.id===it.dataset.id),p=P[i],k=b.dataset.k;
+  if(k==="copy")copy([p.titel,p.text].filter(Boolean).join("\n"));
+  if(k==="say")speakList([i]);
+  if(k==="dict")dictate(t=>{p.text=(p.text?p.text+" ":"")+t;p.st="hand";render();save();});
+  if(k==="regen"){await gen(p);render();save();}
+  if(k==="up"&&i>0){[P[i-1],P[i]]=[P[i],P[i-1]];render();save();}
+  if(k==="down"&&i<P.length-1){[P[i+1],P[i]]=[P[i],P[i+1]];render();save();}
+  if(k==="del"){P.splice(i,1);render();save();}
+  if(k==="zoom")openShow(i,false);
+});
+
+/* ---------- KI ---------- */
+async function claude(content,max=500){
+  const h={"Content-Type":"application/json","anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"};
+  try{const k=localStorage.getItem("bl_api_key");if(k)h["x-api-key"]=k;}catch(e){}
+  const r=await fetch(WORKER,{method:"POST",headers:h,body:JSON.stringify({model:MODEL,max_tokens:max,messages:[{role:"user",content}]})});
+  if(!r.ok)throw new Error("HTTP "+r.status);const d=await r.json();return (d.content||[]).map(x=>x.text||"").join("");
+}
+const toneTxt={locker:"locker, augenzwinkernd, mit einem Schmunzeln",sachlich:"sachlich und informativ",poetisch:"poetisch und bildhaft",kinder:"einfach und fröhlich, für Kinder"};
+const lenTxt={kurz:"genau ein Satz, höchstens 110 Zeichen",mittel:"zwei Sätze, höchstens 220 Zeichen",lang:"drei bis vier Sätze, höchstens 400 Zeichen"};
+async function gen(p){
+  p.st="lädt";render();
+  const i=P.indexOf(p),nb=[P[i-1],P[i+1]].filter(x=>x&&x.titel).map(x=>x.titel);
+  const prompt=`Du schreibst Bildtexte für das Fotoalbum „${S.title}“ (${S.motto}). Gebiet: ${S.area||"unbekannt"}.${S.route?" Route: "+S.route+".":""} Foto ${i+1} von ${P.length}.${nb.length?" Nachbarfotos: "+nb.join("; ")+".":""}
+${S.focus}
+Bestimme Gebäude, Bauwerk oder Ort (Schilder und Schriftzüge lesen) und schreibe einen Titel (mit Straße oder Stadtteil, wenn sicher) und einen Text: ${lenTxt[S.len]}, Tonfall ${toneTxt[S.tone]}. Nichts erfinden – im Zweifel allgemeiner bleiben.
+Antworte nur mit JSON: {"titel":"","text":"","sicher":"hoch|mittel|niedrig"}`;
+  try{const t=await claude([{type:"image",source:{type:"base64",media_type:"image/jpeg",data:p.src.split(",")[1]}},{type:"text",text:prompt}],400);
+    const o=JSON.parse(t.match(/\{[\s\S]*\}/)[0]);p.titel=o.titel||p.titel;p.text=o.text||p.text;p.st="ki";p.sure=o.sicher;}
+  catch(e){p.st="fehler";throw e;}
+}
+$("genAll").onclick=async()=>{
+  const todo=P.filter(p=>!p.titel&&!p.text);if(!todo.length){toast(P.length?"Alle Fotos haben schon Texte. „✨ Neu“ pro Foto schreibt neu.":"Erst Fotos laden.");return;}
+  $("genAll").disabled=true;let n=0,f=0;
+  for(const p of todo){$("status").textContent=`KI schreibt Text ${++n} / ${todo.length} …`;$("bar").style.width=(n/todo.length*100)+"%";
+    try{await gen(p);}catch(e){if(++f>=2&&f===n){toast("KI nicht erreichbar – Internet oder Worker prüfen.");break;}}render();save();}
+  $("genAll").disabled=false;$("bar").style.width="0";$("status").textContent=`Fertig. Texte lassen sich direkt antippen und ändern.`;
+};
+
+/* ---------- Sprache: Spracherkennung ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function dictate(cb,btn){
+  if(!SR){toast("Spracheingabe gibt es in diesem Browser nicht – bitte Chrome nutzen oder die Mikrofon-Taste der Tastatur.");return;}
+  const r=new SR();r.lang="de-DE";r.interimResults=false;r.maxAlternatives=1;
+  if(btn)btn.classList.add("on");
+  r.onresult=e=>cb(e.results[0][0].transcript);r.onerror=e=>toast(e.error==="not-allowed"?"Mikrofon nicht erlaubt.":"Nicht verstanden – nochmal.");
+  r.onend=()=>btn&&btn.classList.remove("on");r.start();
+}
+$("mic").onclick=()=>dictate(t=>{$("cmd").value=t;runCmd();},$("mic"));
+$("send").onclick=()=>runCmd();
+const EX=["Mach alle Texte witziger","Foto 3 ist die Ellerntorsbrücke","Kürze alle Texte auf einen Satz","Sortiere die Turmfotos ans Ende","Schreib die Texte für Kinder um","Lies mir Foto 5 vor"];
+$("chips").innerHTML=EX.map(x=>`<button class="chip">${esc(x)}</button>`).join("");
+$("chips").onclick=e=>{const c=e.target.closest(".chip");if(c){$("cmd").value=c.textContent;runCmd();}};
+
+/* Sprach-Regie: Claude bekommt die Liste und die Anweisung, liefert Änderungen */
+async function runCmd(){
+  const cmd=$("cmd").value.trim();if(!cmd)return;if(!P.length){toast("Erst Fotos laden.");return;}
+  const m=cmd.match(/lies.*?(?:foto|bild|nummer|nr\.?)\s*(\d+)/i);if(m){speakList([+m[1]-1]);return;}
+  if(/lies.*(alles|album|alle)/i.test(cmd)){speakList(P.map((_,i)=>i));return;}
+  const ans=$("answer");ans.hidden=false;ans.textContent="Denke nach …";$("send").disabled=true;
+  const liste=P.map((p,i)=>({nr:i+1,titel:p.titel,text:p.text}));
+  const prompt=`Du bist der Gestaltungsassistent für das Fotoalbum „${S.title}“ (${S.motto}). Hier die aktuelle Liste der Fotos mit Titel und Text:
+${JSON.stringify(liste)}
+Anweisung des Nutzers (gesprochen, kann ungenau sein): „${cmd}“
+Führe sie aus. Ändere nur, was verlangt ist. Tonfall sonst: ${toneTxt[S.tone]}. Erfinde keine Fakten. Personen nicht erwähnen.
+Antworte nur mit JSON: {"aenderungen":[{"nr":1,"titel":"…","text":"…"}],"reihenfolge":[optional: alle Nummern in neuer Reihenfolge],"antwort":"ein kurzer gesprochener Satz, was du getan hast"}`;
+  try{const t=await claude([{type:"text",text:prompt}],4000);const o=JSON.parse(t.match(/\{[\s\S]*\}/)[0]);
+    const snap=P.slice();
+    (o.aenderungen||[]).forEach(a=>{const p=snap[a.nr-1];if(!p)return;if(a.titel!=null)p.titel=a.titel;if(a.text!=null)p.text=a.text;p.st="ki";});
+    if(Array.isArray(o.reihenfolge)&&o.reihenfolge.length===snap.length&&new Set(o.reihenfolge).size===snap.length)P=o.reihenfolge.map(n=>snap[n-1]).filter(Boolean);
+    render();save();ans.textContent=o.antwort||"Erledigt.";if($("speakBack").checked)say(ans.textContent);$("cmd").value="";
+  }catch(e){ans.textContent="Das hat nicht geklappt – KI nicht erreichbar oder Antwort unverständlich. Bitte nochmal versuchen.";}
+  $("send").disabled=false;
+}
+
+/* ---------- KI-Sprecher (Sprachausgabe) ---------- */
+const syn=window.speechSynthesis;let voices=[];
+function loadVoices(){if(!syn)return;voices=syn.getVoices().filter(v=>/^de/i.test(v.lang));const sel=$("voiceSel");const cur=sel.value;
+  sel.innerHTML=voices.length?voices.map((v,i)=>`<option value="${i}">${esc(v.name)}</option>`).join(""):'<option value="">Standardstimme</option>';if(cur)sel.value=cur;}
+if(syn){loadVoices();syn.onvoiceschanged=loadVoices;}
+function say(t,onend){if(!syn){toast("Sprachausgabe nicht verfügbar.");return;}const u=new SpeechSynthesisUtterance(t);u.lang="de-DE";const v=voices[+$("voiceSel").value];if(v)u.voice=v;u.rate=+$("rate").value;if(onend)u.onend=onend;syn.speak(u);}
+let reading=false;
+function speakList(idx,withShow){
+  if(!syn){toast("Sprachausgabe nicht verfügbar.");return;}syn.cancel();reading=true;let k=0;
+  const step=()=>{document.querySelectorAll(".it.speaking").forEach(e=>e.classList.remove("speaking"));if(!reading||k>=idx.length){reading=false;if(withShow)closeShow();return;}
+    const i=idx[k++],p=P[i];if(!p)return step();const el=document.querySelector(`.it[data-id="${p.id}"]`);if(el){el.classList.add("speaking");if(!withShow)el.scrollIntoView({block:"center",behavior:"smooth"});}
+    if(withShow)showAt(i);say([p.titel,p.text].filter(Boolean).join(". ")||"Ohne Text.",()=>setTimeout(step,withShow?700:250));};
+  step();
+}
+$("readAll").onclick=()=>P.length?speakList(P.map((_,i)=>i)):toast("Erst Fotos laden.");
+$("play").onclick=()=>{if(!P.length)return toast("Erst Fotos laden.");openShow(0,true);};
+$("stopRead").onclick=()=>{reading=false;syn&&syn.cancel();document.querySelectorAll(".it.speaking").forEach(e=>e.classList.remove("speaking"));};
+let showI=0;
+function showAt(i){showI=i;const p=P[i];$("showImg").src=p.src;$("showT").textContent=p.titel;$("showX").textContent=p.text;}
+function openShow(i,auto){$("show").classList.add("on");showAt(i);if(auto)speakList(P.map((_,j)=>j).slice(i),true);}
+function closeShow(){$("show").classList.remove("on");reading=false;syn&&syn.cancel();}
+$("closeShow").onclick=closeShow;$("prev").onclick=()=>showAt(Math.max(0,showI-1));$("next").onclick=()=>showAt(Math.min(P.length-1,showI+1));
+addEventListener("keydown",e=>{if(!$("show").classList.contains("on"))return;if(e.key==="Escape")closeShow();if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click();});
+
+/* ---------- Ausgabe ---------- */
+const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+function tags(){const w=[S.area,S.title].filter(Boolean).join(" ").split(/[^\p{L}\d]+/u).filter(x=>x.length>2&&!/^\d+$/.test(x));return [...new Set(w)].map(x=>"#"+x).concat(["#Fotobuch","#Städtetrip"]).join(" ");}
+function build(f){
+  const T=[S.title,S.motto].filter(Boolean).join(" – ");
+  if(f==="fotobuch")return (T?T+"\n\n":"")+P.map((p,i)=>`${i+1}. ${p.titel}\n${p.text}`).join("\n\n");
+  if(f==="kalender"){const pick=P.length<=13?P:Array.from({length:13},(_,i)=>P[Math.round(i*(P.length-1)/12)]);
+    return pick.map((p,i)=>`${i===0?"Titelblatt":MON[i-1]}: ${p.titel}\n${p.text}`).join("\n\n");}
+  if(f==="insta")return P.map((p,i)=>`Post ${i+1}\n📍 ${p.titel}\n${p.text}\n${tags()}`).join("\n\n———\n\n");
+  if(f==="sprecher")return (T?T+".\n\n":"")+P.map(p=>`${p.titel}. ${p.text}`).join("\n\n");
+  if(f==="csv"){const q=s=>'"'+String(s||"").replace(/"/g,'""')+'"';return "\uFEFFNr;Datei;Titel;Text\n"+P.map((p,i)=>[i+1,q(p.name),q(p.titel),q(p.text)].join(";")).join("\n");}
+  if(f==="json")return JSON.stringify({album:S.title,motto:S.motto,fotos:P.map((p,i)=>({nr:i+1,datei:p.name,titel:p.titel,text:p.text}))},null,2);
+  if(f==="html")return htmlList();
+}
+function htmlList(){
+  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(S.title||"Album")} – Texte</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:18px;background:#F5F5F4;color:#111827}h1{font-family:Georgia,serif}
+.it{display:grid;grid-template-columns:150px 1fr;gap:14px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:12px;margin-bottom:10px}
+img{width:150px;height:150px;object-fit:cover;border-radius:10px}.t{font:700 18px Georgia,serif}.n{font-size:12px;color:#6b7280}
+button{margin:8px 6px 0 0;border:0;border-radius:10px;padding:8px 14px;background:#FF6A3D;color:#fff;font-weight:600;cursor:pointer}
+@media(max-width:560px){.it{grid-template-columns:90px 1fr}img{width:90px;height:90px}}</style></head><body>
+<h1>${esc(S.title)}</h1><p>${esc(S.motto)} · ${P.length} Fotos</p>
+${P.map((p,i)=>{const s=p.src.startsWith("data:")?p.src:"";return `<div class="it"><img src="${s}" alt=""><div><div class="n">Nr. ${i+1} · ${esc(p.name)}</div><div class="t">${esc(p.titel)}</div><div>${esc(p.text)}</div><button data-c="${esc(p.titel+"\n"+p.text)}">Kopieren</button><button data-c="${esc(p.titel)}">Titel</button><button data-c="${esc(p.text)}">Text</button></div></div>`;}).join("")}
+<script>document.onclick=e=>{const b=e.target.closest("button");if(b)navigator.clipboard.writeText(b.dataset.c).then(()=>{b.textContent="✓";setTimeout(()=>b.textContent="Kopieren",1200)});};<\/script></body></html>`;
+}
+function renderOut(){const f=$("fmt").value;$("out").textContent=f==="html"?"Liste mit Vorschaubildern – „Als Datei speichern“ tippen und die Datei am PC im Browser öffnen.":(P.length?build(f):"");}
+$("fmt").onchange=renderOut;
+async function copy(t){try{await navigator.clipboard.writeText(t);toast("Kopiert.");}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Kopiert.");}catch(x){toast("Kopieren nicht möglich.");}a.remove();}}
+$("copy").onclick=()=>{if(!P.length)return toast("Erst Fotos laden.");copy(build($("fmt").value));};
+let url=null;
+$("save").onclick=()=>{
+  if(!P.length)return toast("Erst Fotos laden.");const f=$("fmt").value;
+  const ext={csv:"csv",json:"json",html:"html"}[f]||"txt",type={csv:"text/csv",json:"application/json",html:"text/html"}[f]||"text/plain";
+  const blob=new Blob([build(f)],{type:type+";charset=utf-8"});if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(blob);
+  const name=((S.title||"Album").replace(/[^\p{L}\p{N} ._-]+/gu,"").trim()||"Album")+" - "+$("fmt").selectedOptions[0].text.split(" –")[0].split(" (")[0].replace(/[^\p{L}\p{N} ]+/gu,"").trim()+"."+ext;
+  $("dl").innerHTML=`<a class="btn sm" href="${url}" download="${esc(name)}">⬇ ${esc(name)}</a>`;
+  const file=new File([blob],name,{type});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){const b=document.createElement("button");b.className="btn sm gh";b.textContent="Teilen …";b.onclick=()=>navigator.share({files:[file]}).catch(()=>{});$("dl").appendChild(b);}
+};
+
+/* ---------- Einstellungen & Start ---------- */
+["title","motto","area","route","tone","len","focus"].forEach(k=>$(k).addEventListener("input",e=>{S[k]=e.target.value;save();renderOut();}));
+const drop=$("drop"),fi=$("file");drop.onclick=()=>fi.click();fi.onchange=()=>{addFiles(fi.files);fi.value="";};
+["dragenter","dragover"].forEach(v=>drop.addEventListener(v,e=>{e.preventDefault();drop.classList.add("over");}));
+["dragleave","drop"].forEach(v=>drop.addEventListener(v,e=>{e.preventDefault();drop.classList.remove("over");}));
+drop.addEventListener("drop",e=>addFiles(e.dataTransfer.files));
+let arm=0;$("clear").onclick=()=>{if(!P.length)return;if(Date.now()-arm>3000){arm=Date.now();toast("Nochmal tippen, um alle Fotos zu entfernen.");return;}P=[];render();save();};
+(async()=>{const s=await get("s");if(s)S={...S,...s};const p=await get("p");if(Array.isArray(p))P=p;
+  ["title","motto","area","route","tone","len"].forEach(k=>{if(S[k])$(k).value=S[k];});if(S.focus)$("focus").value=S.focus;else S.focus=$("focus").value;render();})();
+}
+</script>
+</body>
+</html>
