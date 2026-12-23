@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:40:37.578Z",
+  "updated": "2026-12-23T17:13:18.955Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4024,7 +4024,10 @@
       "text": "Advent im Ostseebad Göhren: Lichtersterne an der Straße, ein leuchtender Pavillon, Weihnachtsbäume auf der Promenade – und eine Blaumeise im Garten. Ganz stille Straßen im Dezember 2020. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Advent #Weihnachtsbeleuchtung #Ostsee #Göhren #Weihnachten #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_stille_strassen.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-23T17:13:18.954Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1328410812804964",
+      "error": ""
     },
     {
       "id": "short-advent_stille_strassen-tiktok",
@@ -4037,7 +4040,8 @@
       "text": "Advent im Ostseebad Göhren: Lichtersterne an der Straße, ein leuchtender Pavillon, Weihnachtsbäume auf der Promenade – und eine Blaumeise im Garten. Ganz stille Straßen im Dezember 2020. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Advent #Weihnachtsbeleuchtung #Ostsee #Göhren #Weihnachten #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_stille_strassen.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-advent_stille_strassen-x",
@@ -4051,7 +4055,8 @@
       "hashtags": "#Rügen #Advent #Ostsee #Weihnachten",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_stille_strassen.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-advent_stille_strassen-youtube"
+      "linkFromId": "short-advent_stille_strassen-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-weihnachtszeit_binz-youtube",
