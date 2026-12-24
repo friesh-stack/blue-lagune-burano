@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:40:34.170Z",
+  "updated": "2026-12-24T18:40:52.490Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1712,7 +1712,10 @@
       "text": "Frohe Weihnachten von der Ostsee ⭐ Ein Stern am Strand, Lichter in Sellin – und Kasper und der Weihnachtsmann sagen Hallo. 🎵 „Gottverlassen in Sellin“\nWeihnachten am Meer 👉 duenenvilla.de",
       "hashtags": "#Rügen #Weihnachten #Heiligabend #Ostsee #Mönchgut #FroheWeihnachten #Sellin",
       "videoUrl": "https://myburano.com/social/videos/2026-12_heiligabend.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-24T18:40:52.489Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1956766392153811",
+      "error": ""
     },
     {
       "id": "short-heiligabend-tiktok",
@@ -1725,7 +1728,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_heiligabend.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-heiligabend-x",
@@ -1739,7 +1743,8 @@
       "link": "https://duenenvilla.de",
       "videoUrl": "https://myburano.com/social/videos/2026-12_heiligabend.mp4",
       "title": "",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-dez_silvester-youtube",
