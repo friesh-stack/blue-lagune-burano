@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:40:52.490Z",
+  "updated": "2026-12-25T05:46:59.061Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4051,8 +4051,8 @@
       "text": "Advent im Ostseebad Göhren: Lichtersterne an der Straße, ein leuchtender Pavillon, Weihnachtsbäume auf der Promenade – und eine Blaumeise im Garten. Ganz stille Straßen im Dezember 2020. Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Advent #Weihnachtsbeleuchtung #Ostsee #Göhren #Weihnachten #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_stille_strassen.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-advent_stille_strassen-x",
@@ -4065,9 +4065,9 @@
       "text": "Lichter in stillen Straßen ✨ Advent in Göhren 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Advent #Ostsee #Weihnachten",
       "videoUrl": "https://myburano.com/social/videos/2026-12_advent_stille_strassen.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-advent_stille_strassen-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-weihnachtszeit_binz-youtube",
