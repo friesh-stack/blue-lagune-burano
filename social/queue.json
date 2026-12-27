@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:39:14.269Z",
+  "updated": "2026-12-27T20:35:54.985Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1789,7 +1789,10 @@
       "text": "Silvester an der Ostsee: Höhenfeuerwerk an der Seebrücke Binz schon am frühen Abend, um Mitternacht über Binz und der Seebrücke Sellin, in Göhren lädt die Kurverwaltung mit Buden und Punsch ein. Ruhig und fast knallerfrei feiern – ideal mit Hund – im Ostseebad Mönchgut: Thiessow, Klein Zicker, Middelhagen.\n\nFerienwohnungen in Thiessow direkt beim Gastgeber: duenenvilla.de",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz #Sellin #Göhren #Thiessow #MitHund",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_silvester.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-27T20:35:54.984Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/4766720646892566",
+      "error": ""
     },
     {
       "id": "short-dez_silvester-tiktok",
@@ -1802,7 +1805,8 @@
       "text": "Silvester an der Ostsee: Höhenfeuerwerk an der Seebrücke Binz schon am frühen Abend, um Mitternacht über Binz und der Seebrücke Sellin, in Göhren lädt die Kurverwaltung mit Buden und Punsch ein. Ruhig und fast knallerfrei feiern – ideal mit Hund – im Ostseebad Mönchgut: Thiessow, Klein Zicker, Middelhagen.\n\nFerienwohnungen in Thiessow direkt beim Gastgeber: duenenvilla.de",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz #Sellin #Göhren #Thiessow #MitHund",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_silvester.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-dez_silvester-x",
@@ -1816,7 +1820,8 @@
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_silvester.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-dez_silvester-youtube"
+      "linkFromId": "short-dez_silvester-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-film57_zeltplatz-youtube",
