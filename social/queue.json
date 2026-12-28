@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:38:05.960Z",
+  "updated": "2026-12-28T18:55:54.005Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2965,7 +2965,10 @@
       "text": "Zwischen den Jahren auf Rügen: Wintersonne am Wasser, die Lichter von Sellin und Feuerwerk über der Ostsee. Keine Hektik – nur Ruhe und warme Lichter. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #ZwischenDenJahren #Sellin #Feuerwerk #Ostsee #Winter #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_zwischen_den_jahren.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-28T18:55:54.004Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1960357738282843",
+      "error": ""
     },
     {
       "id": "short-zwischen_den_jahren-tiktok",
@@ -2978,7 +2981,8 @@
       "text": "Zwischen den Jahren auf Rügen: Wintersonne am Wasser, die Lichter von Sellin und Feuerwerk über der Ostsee. Keine Hektik – nur Ruhe und warme Lichter. Musik: „Die Ostsee schläft“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #ZwischenDenJahren #Sellin #Feuerwerk #Ostsee #Winter #Winterurlaub #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_zwischen_den_jahren.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-zwischen_den_jahren-x",
@@ -2992,7 +2996,8 @@
       "hashtags": "#Rügen #ZwischenDenJahren #Sellin #Feuerwerk",
       "videoUrl": "https://myburano.com/social/videos/2026-12_zwischen_den_jahren.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-zwischen_den_jahren-youtube"
+      "linkFromId": "short-zwischen_den_jahren-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-thiessow_luft-youtube",
