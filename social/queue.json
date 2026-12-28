@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:35:54.985Z",
+  "updated": "2026-12-28T07:59:30.201Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4150,8 +4150,8 @@
       "text": "Weihnachtszeit im Ostseebad Binz: das rot leuchtende Kurhaus, der Lichterkranz am Pavillon, der Weihnachtsbaum auf dem Platz, die Promenade bei Nacht und die Seebrücke – zum Schluss ein Lichterstern am Strand. Musik: „Ankerplatz Rügen“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Binz #Weihnachten #Kurhaus #Seebrücke #Lichterglanz #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_weihnachtszeit_binz.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-weihnachtszeit_binz-x",
@@ -4164,9 +4164,9 @@
       "text": "Lichterglanz in Binz ✨ 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Binz #Weihnachten #Kurhaus",
       "videoUrl": "https://myburano.com/social/videos/2026-12_weihnachtszeit_binz.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-weihnachtszeit_binz-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-moenchgut_um_1900-youtube",
