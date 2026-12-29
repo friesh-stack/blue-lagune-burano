@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:55:54.005Z",
+  "updated": "2026-12-29T10:46:58.533Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -1805,8 +1805,8 @@
       "text": "Silvester an der Ostsee: Höhenfeuerwerk an der Seebrücke Binz schon am frühen Abend, um Mitternacht über Binz und der Seebrücke Sellin, in Göhren lädt die Kurverwaltung mit Buden und Punsch ein. Ruhig und fast knallerfrei feiern – ideal mit Hund – im Ostseebad Mönchgut: Thiessow, Klein Zicker, Middelhagen.\n\nFerienwohnungen in Thiessow direkt beim Gastgeber: duenenvilla.de",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz #Sellin #Göhren #Thiessow #MitHund",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_silvester.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-dez_silvester-x",
@@ -1819,9 +1819,9 @@
       "text": "Silvester auf Rügen 🎆 Feuerwerk oder ganz ruhig mit Hund 👉 duenenvilla.de",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz",
       "videoUrl": "https://myburano.com/social/videos/2026-12_dez_silvester.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-dez_silvester-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-film57_zeltplatz-youtube",
