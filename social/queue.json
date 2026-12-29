@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:40:33.577Z",
+  "updated": "2026-12-29T18:46:22.847Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4222,7 +4222,10 @@
       "text": "Mönchgut um 1900 auf alten Postkarten: Fischerhütten, Schiffer von der Ostsee, eine Mönchguter Familie und die typischen Mönchguter Trachten. Die Fischerdörfer auf Mönchgut haben eine lange Geschichte – erleben Sie sie bei einem Urlaub in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Mönchgut #Geschichte #AltePostkarten #Tracht #Fischer #Thiessow #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_um_1900.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-29T18:46:22.846Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1165493916397613",
+      "error": ""
     },
     {
       "id": "short-moenchgut_um_1900-tiktok",
@@ -4235,7 +4238,8 @@
       "text": "Mönchgut um 1900 auf alten Postkarten: Fischerhütten, Schiffer von der Ostsee, eine Mönchguter Familie und die typischen Mönchguter Trachten. Die Fischerdörfer auf Mönchgut haben eine lange Geschichte – erleben Sie sie bei einem Urlaub in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Mönchgut #Geschichte #AltePostkarten #Tracht #Fischer #Thiessow #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_um_1900.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-moenchgut_um_1900-x",
@@ -4249,7 +4253,8 @@
       "hashtags": "#Rügen #Mönchgut #Geschichte #AltePostkarten",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_um_1900.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-moenchgut_um_1900-youtube"
+      "linkFromId": "short-moenchgut_um_1900-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-thiessow_postkarten-youtube",
