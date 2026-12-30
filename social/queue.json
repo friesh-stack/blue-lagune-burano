@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:37:34.561Z",
+  "updated": "2026-12-30T22:00:54.429Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4299,7 +4299,10 @@
       "text": "Thiessow auf alten Postkarten: Badestrand mit Strandkörben, Südstrand mit Lotsenberg, Fischerboote am Strand, Brandung, die Strandpromenade und ein altes Fischerhäuschen in Klein Zicker. Heute wohnen Sie hier in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Thiessow #AltePostkarten #Geschichte #Mönchgut #KleinZicker #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_thiessow_postkarten.mp4",
-      "status": "freigegeben"
+      "status": "gepostet",
+      "postedAt": "2026-12-30T22:00:54.428Z",
+      "resultUrl": "https://www.facebook.com/103858452996336/videos/1041844288363303",
+      "error": ""
     },
     {
       "id": "short-thiessow_postkarten-tiktok",
@@ -4312,7 +4315,8 @@
       "text": "Thiessow auf alten Postkarten: Badestrand mit Strandkörben, Südstrand mit Lotsenberg, Fischerboote am Strand, Brandung, die Strandpromenade und ein altes Fischerhäuschen in Klein Zicker. Heute wohnen Sie hier in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Thiessow #AltePostkarten #Geschichte #Mönchgut #KleinZicker #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_thiessow_postkarten.mp4",
-      "status": "freigegeben"
+      "status": "freigegeben",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     },
     {
       "id": "short-thiessow_postkarten-x",
@@ -4326,7 +4330,8 @@
       "hashtags": "#Rügen #Thiessow #AltePostkarten #Geschichte",
       "videoUrl": "https://myburano.com/social/videos/2026-12_thiessow_postkarten.mp4",
       "status": "freigegeben",
-      "linkFromId": "short-thiessow_postkarten-youtube"
+      "linkFromId": "short-thiessow_postkarten-youtube",
+      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
     }
   ]
 }
