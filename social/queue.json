@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:00:54.429Z",
+  "updated": "2026-12-31T10:36:37.582Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4238,8 +4238,8 @@
       "text": "Mönchgut um 1900 auf alten Postkarten: Fischerhütten, Schiffer von der Ostsee, eine Mönchguter Familie und die typischen Mönchguter Trachten. Die Fischerdörfer auf Mönchgut haben eine lange Geschichte – erleben Sie sie bei einem Urlaub in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Die Ostsee schläft“",
       "hashtags": "#Rügen #Mönchgut #Geschichte #AltePostkarten #Tracht #Fischer #Thiessow #Ostsee",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_um_1900.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-moenchgut_um_1900-x",
@@ -4252,9 +4252,9 @@
       "text": "Mönchgut um 1900 ⚓ alte Postkarten 👉 duenenvilla.de",
       "hashtags": "#Rügen #Mönchgut #Geschichte #AltePostkarten",
       "videoUrl": "https://myburano.com/social/videos/2026-12_moenchgut_um_1900.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-moenchgut_um_1900-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-thiessow_postkarten-youtube",
