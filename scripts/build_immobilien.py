@@ -16,7 +16,7 @@ FARBE = {'ferien': '#FFD166', 'zweit': '#00B4D8', 'erst': '#FF6B6B'}
 
 T = {}
 T['de'] = dict(
- pfad='', locale='de_DE', titel='Haus kaufen auf Burano, Mazzorbo und Torcello | MyBurano',
+ pfad='', locale='de_DE', titel='Haus kaufen auf Burano, Mazzorbo und Torcello | MY Burano',
  desc='Haus oder Wohnung auf Burano, Mazzorbo oder Torcello kaufen: als Ferienwohnung, Zweitwohnsitz oder Erstwohnsitz. Mit Büro, Architekten und Handwerkern vor Ort.',
  buero='Büro auf Burano: Terra Nova 112', nav=[('suche','Suchauftrag'),('nutzung','Nutzung'),('service','Leistungen'),('inseln','Inseln'),('fragen','Fragen'),('kontakt','Kontakt')],
  h1='Ihr Haus auf Burano, Mazzorbo oder Torcello', intro='Sagen Sie uns, was Sie suchen und wofür. Unser Büro auf Burano sucht mit, prüft die Unterlagen und begleitet Kauf, Umbau und Betreuung.',
@@ -52,7 +52,7 @@ T['de'] = dict(
  links=[('burano/','Ferien auf Burano buchen'),('shop/','Burano Shop'),('https://myvenezia.com','Unterkünfte in der Lagune'),('https://friesh-stack.github.io/venezia/','Geschichte der Lagune'),('https://ostseebad-mönchgut.de','Ferien auf Rügen'),('datenschutz.html#impressum','Impressum'),('datenschutz.html','Datenschutz')], sig='Ein friesh-stack Projekt', sprache='Sprache', menue='Hauptmenü')
 
 T['it'] = dict(
- pfad='it/', locale='it_IT', titel='Case in vendita a Burano, Mazzorbo e Torcello | MyBurano',
+ pfad='it/', locale='it_IT', titel='Case in vendita a Burano, Mazzorbo e Torcello | MY Burano',
  desc='Comprare casa a Burano, Mazzorbo o Torcello: come casa vacanze, seconda casa o prima casa. Con ufficio, architetti e artigiani sul posto.',
  buero='Ufficio a Burano: Terra Nova 112', nav=[('suche','Richiesta'),('nutzung','Utilizzo'),('service','Servizi'),('inseln','Isole'),('fragen','Domande'),('kontakt','Contatti')],
  h1='La vostra casa a Burano, Mazzorbo o Torcello', intro='Diteci che cosa cercate e per quale uso. Il nostro ufficio a Burano cerca con voi, controlla i documenti e vi segue in acquisto, lavori e gestione.',
@@ -88,7 +88,7 @@ T['it'] = dict(
  links=[('burano/','Prenotare una vacanza a Burano'),('shop/','Burano Shop'),('https://myvenezia.com','Alloggi in laguna'),('https://friesh-stack.github.io/venezia/','Storia della laguna'),('datenschutz.html#impressum','Note legali (in tedesco)'),('datenschutz.html','Privacy (in tedesco)')], sig='Un progetto friesh-stack', sprache='Lingua', menue='Menu principale')
 
 T['en'] = dict(
- pfad='en/', locale='en_GB', titel='Buy a house on Burano, Mazzorbo or Torcello | MyBurano',
+ pfad='en/', locale='en_GB', titel='Buy a house on Burano, Mazzorbo or Torcello | MY Burano',
  desc='Buy a house or flat on Burano, Mazzorbo or Torcello as a holiday home, second home or main residence. With an office, architects and tradespeople on the island.',
  buero='Office on Burano: Terra Nova 112', nav=[('suche','Your search'),('nutzung','Use'),('service','Services'),('inseln','Islands'),('fragen','Questions'),('kontakt','Contact')],
  h1='Your house on Burano, Mazzorbo or Torcello', intro='Tell us what you are looking for and how you will use it. Our office on Burano searches with you, checks the paperwork and sees you through purchase, renovation and upkeep.',
@@ -125,24 +125,24 @@ T['en'] = dict(
 
 # Deutsche Unterseiten: Datei, Zweck, Menüname, Titel, Beschreibung, H1, Bild, Bildtext, Einleitung, Abschnitte
 U = [
- ('ferienwohnung-burano-kaufen.html','ferien','Ferienwohnung kaufen','Ferienwohnung auf Burano kaufen und vermieten | MyBurano','Ferienwohnung auf Burano kaufen: welche Papiere Sie zum Vermieten brauchen, was sich ändern kann und wie wir Reinigung, Gästeservice und Frühstück übernehmen.','Ferienwohnung auf Burano kaufen','burano-kanal-boote','Kanal auf Burano mit Booten','Eine Ferienwohnung auf Burano können Sie selbst nutzen und in der übrigen Zeit an Gäste vermieten. Das ist weiterhin möglich, braucht aber mehr Vorbereitung als früher.',
+ ('ferienwohnung-burano-kaufen.html','ferien','Ferienwohnung kaufen','Ferienwohnung auf Burano kaufen und vermieten | MY Burano','Ferienwohnung auf Burano kaufen: welche Papiere Sie zum Vermieten brauchen, was sich ändern kann und wie wir Reinigung, Gästeservice und Frühstück übernehmen.','Ferienwohnung auf Burano kaufen','burano-kanal-boote','Kanal auf Burano mit Booten','Eine Ferienwohnung auf Burano können Sie selbst nutzen und in der übrigen Zeit an Gäste vermieten. Das ist weiterhin möglich, braucht aber mehr Vorbereitung als früher.',
   [('Welche Papiere brauchen Sie?','Die Wohnung wird als touristische Vermietung angemeldet, bevor die ersten Gäste kommen. Dazu gehört die nationale Kennnummer CIN. Sie muss am Haus und in jeder Anzeige stehen. Gäste werden gemeldet, und die Ortstaxe wird abgeführt. Im Haus sind Gas- und CO-Melder sowie Feuerlöscher Pflicht.'),
    ('Was kann sich ändern?','Ein nationales Gesetz erlaubt der Stadt Venedig, die Vermietung stärker zu begrenzen, etwa ab 120 Tagen im Jahr. Nach Presseberichten war bis November 2026 keine solche Regelung beschlossen. Planen Sie deshalb so, dass sich das Haus auch mit weniger Gästetagen für Sie lohnt. Vor dem Kauf fragen wir den aktuellen Stand ab.'),
    ('Worauf achten wir beim Haus?','Auf einen gültigen Grundriss im Kataster, auf die Abwasserlösung und darauf, ob das Haus bei Hochwasser geschützt ist. Ein Architekt von hier schaut sich das vor dem Notartermin an.'),
    ('Wer kümmert sich um die Gäste?','Wir organisieren Reinigungs- und Servicekräfte und bringen auf Wunsch Frühstück ins Haus. Wie das aussieht, zeigt unsere eigene Ferienwohnung Blue Lagune auf Burano.')]),
- ('zweitwohnsitz-burano.html','zweit','Zweitwohnsitz','Zweitwohnsitz auf Burano: Haus in der Lagune kaufen | MyBurano','Zweitwohnsitz auf Burano, Mazzorbo oder Torcello: Kaufsteuern, laufende Kosten und wie wir Ihr Haus betreuen, wenn Sie nicht da sind.','Ein Zweitwohnsitz auf Burano','burano-hausfassaden','Hausfassaden auf Burano mit Wäscheleine','Ein eigenes Haus in der Lagune, in das Sie fahren, wann Sie möchten. Sie behalten Ihren Hauptwohnsitz, wir kümmern uns vor Ort.',
+ ('zweitwohnsitz-burano.html','zweit','Zweitwohnsitz','Zweitwohnsitz auf Burano: Haus in der Lagune kaufen | MY Burano','Zweitwohnsitz auf Burano, Mazzorbo oder Torcello: Kaufsteuern, laufende Kosten und wie wir Ihr Haus betreuen, wenn Sie nicht da sind.','Ein Zweitwohnsitz auf Burano','burano-hausfassaden','Hausfassaden auf Burano mit Wäscheleine','Ein eigenes Haus in der Lagune, in das Sie fahren, wann Sie möchten. Sie behalten Ihren Hauptwohnsitz, wir kümmern uns vor Ort.',
   [('Mit welchen Steuern rechnen Sie?','Beim Kauf von privat beträgt die Registersteuer in der Regel 9 Prozent. Grundlage ist meist der Katasterwert, der oft unter dem Kaufpreis liegt. Für Zweitwohnungen fällt außerdem jedes Jahr die Gemeindesteuer IMU an.'),
    ('Was passiert, wenn Sie nicht da sind?','Salzluft und Feuchtigkeit setzen Häusern in der Lagune zu. Regelmäßiges Lüften und Nachsehen hilft. Wir organisieren Kontrolle, Reinigung und kleine Reparaturen.'),
    ('Können Sie später vermieten?','Oft ja, wenn das Haus die Voraussetzungen erfüllt. Sagen Sie uns gleich im Suchauftrag, ob das für Sie infrage kommt. Dann achten wir von Anfang an darauf.')]),
- ('erstwohnsitz-burano.html','erst','Erstwohnsitz','Auf Burano wohnen: Erstwohnsitz in der Lagune | MyBurano','Nach Burano ziehen: Steuervorteil für die erste Wohnung, Anmeldung in der Gemeinde Venedig und Hilfe bei Kauf und Umbau.','Ganz auf Burano wohnen','burano-kanal-fondamenta','Uferweg und Kanal auf Burano','Abends, wenn die Tagesgäste abgereist sind, gehört die Insel den Bewohnern. Wenn Sie dazugehören möchten, begleiten wir Sie beim Kauf und beim Ankommen.',
+ ('erstwohnsitz-burano.html','erst','Erstwohnsitz','Auf Burano wohnen: Erstwohnsitz in der Lagune | MY Burano','Nach Burano ziehen: Steuervorteil für die erste Wohnung, Anmeldung in der Gemeinde Venedig und Hilfe bei Kauf und Umbau.','Ganz auf Burano wohnen','burano-kanal-fondamenta','Uferweg und Kanal auf Burano','Abends, wenn die Tagesgäste abgereist sind, gehört die Insel den Bewohnern. Wenn Sie dazugehören möchten, begleiten wir Sie beim Kauf und beim Ankommen.',
   [('Wie viel Kaufsteuer sparen Sie?','Mit dem Vorteil für die erste Wohnung sinkt die Registersteuer beim Kauf von privat von 9 auf 2 Prozent. Dafür gelten Bedingungen. Sie müssen zum Beispiel innerhalb von 18 Monaten in der Gemeinde Venedig gemeldet sein und dürfen dort keine andere Wohnung besitzen. Ob es bei Ihnen passt, prüft der Notar.'),
    ('Welche Schritte kommen auf Sie zu?','Sie brauchen eine italienische Steuernummer, ein Konto für die Zahlung und nach dem Einzug die Anmeldung bei der Gemeinde. Wir sagen Ihnen, in welcher Reihenfolge das sinnvoll ist.'),
    ('Wie lebt es sich auf der Insel?','Burano ist autofrei. Einkäufe und Umzüge laufen über Boot und Handkarren, nach Venedig fährt der Vaporetto. Kommen Sie am besten auch einmal im Winter zu Besuch, bevor Sie sich entscheiden.')]),
- ('immobilien-mazzorbo.html','','Mazzorbo','Haus kaufen auf Mazzorbo, Lagune von Venedig | MyBurano','Haus oder Wohnung auf Mazzorbo kaufen: die grüne Insel neben Burano. Suchauftrag, Architekten und Handwerker vor Ort.','Haus kaufen auf Mazzorbo','burano-uferplatz-lagune','Uferplatz auf Burano mit Blick auf die Lagune','Mazzorbo liegt direkt neben Burano, eine lange Holzbrücke verbindet die Inseln. Hier gibt es Gärten, einen Weinberg und mehr Abstand zwischen den Häusern.',
+ ('immobilien-mazzorbo.html','','Mazzorbo','Haus kaufen auf Mazzorbo, Lagune von Venedig | MY Burano','Haus oder Wohnung auf Mazzorbo kaufen: die grüne Insel neben Burano. Suchauftrag, Architekten und Handwerker vor Ort.','Haus kaufen auf Mazzorbo','burano-uferplatz-lagune','Uferplatz auf Burano mit Blick auf die Lagune','Mazzorbo liegt direkt neben Burano, eine lange Holzbrücke verbindet die Inseln. Hier gibt es Gärten, einen Weinberg und mehr Abstand zwischen den Häusern.',
   [('Für wen passt Mazzorbo?','Für alle, die Ruhe und Grün suchen und trotzdem zu Fuß auf Burano einkaufen oder essen möchten.'),
    ('Worauf achten wir?','Auf Grundstücksgrenzen, Zugang zum Wasser und die Frage, was im Garten gebaut werden darf. Das klären Architekt und Gemeinde vor dem Kauf.'),
    ('Wie finden wir Ihr Haus?','Das Angebot ist klein. Mit Ihrem Suchauftrag fragen wir gezielt nach und melden uns, sobald etwas passt.')]),
- ('immobilien-torcello.html','','Torcello','Haus kaufen auf Torcello, Lagune von Venedig | MyBurano','Immobilien auf Torcello: seltene Häuser auf der stillen Insel der Lagune. Mit Suchauftrag und Begleitung durch unser Büro auf Burano.','Haus kaufen auf Torcello','burano-kanal-zur-lagune','Kanal auf Burano, der in die Lagune führt','Torcello gehört zu den ältesten Siedlungen der Lagune. Heute leben dort nur wenige Menschen, zwischen Kathedrale, Kanälen und Wiesen.',
+ ('immobilien-torcello.html','','Torcello','Haus kaufen auf Torcello, Lagune von Venedig | MY Burano','Immobilien auf Torcello: seltene Häuser auf der stillen Insel der Lagune. Mit Suchauftrag und Begleitung durch unser Büro auf Burano.','Haus kaufen auf Torcello','burano-kanal-zur-lagune','Kanal auf Burano, der in die Lagune führt','Torcello gehört zu den ältesten Siedlungen der Lagune. Heute leben dort nur wenige Menschen, zwischen Kathedrale, Kanälen und Wiesen.',
   [('Für wen passt Torcello?','Für Menschen, die Stille suchen und denen kurze Wege nicht so wichtig sind. Geschäfte und Nachbarschaft finden Sie eine kurze Bootsfahrt entfernt auf Burano.'),
    ('Worauf achten wir?','Auf Denkmal- und Landschaftsschutz, auf Anschlüsse und darauf, wie Baumaterial zum Haus kommt. Das beeinflusst Kosten und Dauer eines Umbaus stark.'),
    ('Wie finden wir Ihr Haus?','Häuser auf Torcello werden selten angeboten. Ein Suchauftrag mit klaren Angaben ist hier der beste Weg.')]),
@@ -150,7 +150,7 @@ U = [
 MEHR = {'ferien':U[0][0],'zweit':U[1][0],'erst':U[2][0]}
 
 def ld(o): return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace('</','<\\/') + '</script>'
-FIRMA = {'@context':'https://schema.org','@type':'LocalBusiness','@id':B+'#firma','name':'MyBurano','url':B,'image':B+'fotos/vorschau.jpg','telephone':TEL,
+FIRMA = {'@context':'https://schema.org','@type':'LocalBusiness','@id':B+'#firma','name':'MY Burano','url':B,'image':B+'fotos/vorschau.jpg','telephone':TEL,
  'address':{'@type':'PostalAddress','streetAddress':'Terra Nova 112','postalCode':'30142','addressLocality':'Burano, Venezia','addressCountry':'IT'},'areaServed':['Burano','Mazzorbo','Torcello'],'knowsLanguage':['de','it','en']}
 
 def kopf(l, r, url, titel, desc, alt, extra=''):
@@ -165,7 +165,7 @@ def kopf(l, r, url, titel, desc, alt, extra=''):
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
-{alt}<meta property="og:type" content="website"><meta property="og:site_name" content="MyBurano"><meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{B}fotos/vorschau.jpg"><meta property="og:locale" content="{t['locale']}"><meta name="twitter:card" content="summary_large_image">
+{alt}<meta property="og:type" content="website"><meta property="og:site_name" content="MY Burano"><meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{B}fotos/vorschau.jpg"><meta property="og:locale" content="{t['locale']}"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#01111F">
 <link rel="icon" href="{r}icon-192.png">
 <link rel="preload" href="{r}fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
@@ -179,14 +179,14 @@ def leiste(l, r, heim):
     spr = ''.join(f'<a href="{start(x,r)}" hreflang="{x}"{" aria-current=true" if x==l else ""}>{n}</a>' for x,n in (('de','Deutsch'),('it','Italiano'),('en','English')))
     nav = ''.join(f'<a href="{heim}#{i}">{e(n)}</a>' for i,n in seite.N[l]['nav'])
     return f'''<div class="oben"><div class="w"><span>{e(t['buero'])} · <a href="tel:{TEL}">{TELA}</a></span><span class="spr" role="navigation" aria-label="{t['sprache']}">{spr}</span></div></div>
-<header class="kopf"><div class="w"><a class="logo" href="{heim or '#'}">My<b>Burano</b></a><nav aria-label="{t['menue']}">{nav}</nav></div></header>
+<header class="kopf"><div class="w"><a class="logo" href="{heim or '#'}">MY <b>Burano</b></a><nav aria-label="{t['menue']}">{nav}</nav></div></header>
 '''
 def fuss(l, r):
     t = T[l]
     li = list(t['links'])
     if l == 'de': li = [(u[0], u[2]) for u in U] + li
     a = ''.join(f'<a href="{h if h.startswith("http") else r+h}">{e(n)}</a>' for h,n in li)
-    return f'<footer><div class="w"><div class="l">{a}</div><p>MyBurano, Terra Nova 112, 30142 Burano (VE). {e(t["sig"])}.</p></div></footer>\n'
+    return f'<footer><div class="w"><div class="l">{a}</div><p>MY Burano, Terra Nova 112, 30142 Burano (VE). {e(t["sig"])}.</p></div></footer>\n'
 
 def chips(name, werte, typ='checkbox'):
     o = ''
@@ -209,12 +209,12 @@ def startseite(l):
 def unterseite(u):
     d, zweck, menue, titel, desc, h1, bild, balt, ein, abs_ = u
     t = T['de']; url = B + d
-    brot = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'MyBurano','item':B},{'@type':'ListItem','position':2,'name':menue,'item':url}]}
+    brot = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'MY Burano','item':B},{'@type':'ListItem','position':2,'name':menue,'item':url}]}
     ziel = f'index.html?zweck={zweck}#suche' if zweck else 'index.html#suche'
     text = ''.join(f'<h2>{e(a)}</h2><p>{e(b)}</p>' for a,b in abs_)
     ferien = '<p style="margin-top:12px"><a href="burano/">Ferienwohnung Blue Lagune ansehen</a></p>' if zweck == 'ferien' else ''
     h = kopf('de', '', url, titel, desc, '', ld(brot)+'\n') + leiste('de', '', 'index.html') + f'''<main><div class="w">
-<p class="brot"><a href="index.html">MyBurano</a> / {e(menue)}</p>
+<p class="brot"><a href="index.html">MY Burano</a> / {e(menue)}</p>
 <div class="unter"><div class="text"><h1>{e(h1)}</h1><p class="lead" style="font-size:19px">{e(ein)}</p>{text}{ferien}<p class="stand">{e(t['stand'])}</p></div>
 <aside><img src="fotos/{bild}.jpg" alt="{e(balt)}"><a class="btn" href="{ziel}">{e(t['start'])}</a><a class="btn leer" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></aside></div>
 </div></main>

@@ -112,7 +112,7 @@ def baue(l, t, r, url, kopf, ld_teile, hilf, WA, TEL, TELA):
     js['hinweise'] = dict(js['hinweise'], achtel=n['achteli'])
     W1 = '<svg class="welle{k}" viewBox="0 0 2400 64" preserveAspectRatio="none" aria-hidden="true"><path fill="{c}" d="M0 34' + ''.join(f'q75 {-30 if i%2==0 else 30} 150 0' for i in range(16)) + 'V64H0z"/></svg>'
     def s(i): return t[i]
-    return kopf + ld_teile + f'''<header class="kopf"><div class="w"><a class="logo" href="#">My<b>Burano</b></a><nav aria-label="{t['menue']}">{nav}</nav><span class="spr" role="navigation" aria-label="{t['sprache']}">{spr}</span></div></header>
+    return kopf + ld_teile + f'''<header class="kopf"><div class="w"><a class="logo" href="#">MY <b>Burano</b></a><nav aria-label="{t['menue']}">{nav}</nav><span class="spr" role="navigation" aria-label="{t['sprache']}">{spr}</span></div></header>
 <main>
 <section class="auftakt">{dia}<div class="w"><h1>{e(n['h1a'])} <em>{e(n['h1b'])}</em></h1><p>{e(n['sub'])}</p><div class="btns"><a class="btn" href="#suche">{e(n['b1'])}</a><a class="btn glas" href="#achtel">{e(n['b2'])}</a></div></div>
 {W1.replace('{k}',' b').replace('{c}','#00B4D8')}{W1.replace('{k}','').replace('{c}','#8fd8f2')}</section>

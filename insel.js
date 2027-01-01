@@ -1,4 +1,4 @@
-// Startseite MyBurano: Diashow, Fotos groß, Karte, Achtel-Rechner, Suchauftrag.
+// Startseite MY Burano: Diashow, Fotos groß, Karte, Achtel-Rechner, Suchauftrag.
 // Der Suchauftrag öffnet nur WhatsApp mit fertigem Text. Es wird nichts gespeichert.
 {
 const $ = id => document.getElementById(id);
