@@ -3,7 +3,7 @@
 {
 const $ = id => document.getElementById(id);
 const T = JSON.parse($('texte').textContent);
-const R = document.currentScript.getAttribute('src').replace('insel.js', '');
+const R = document.currentScript.src.replace(/insel\.js.*$/, '');
 const ruhig = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const WA = 'https://wa.me/393774128760?text=';
 
