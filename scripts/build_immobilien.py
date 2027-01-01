@@ -3,6 +3,7 @@
 Texte unten ändern, dann:  python3 scripts/build_immobilien.py
 Kontakt-E-Mail: Umgebungsvariable MYBURANO_MAIL setzen. Ohne sie erscheint kein E-Mail-Knopf."""
 import json, html, os, pathlib, datetime
+import startseite as seite
 W = pathlib.Path(__file__).resolve().parent.parent
 B = 'https://myburano.com/'
 HEUTE = datetime.date.today().isoformat()
@@ -175,7 +176,7 @@ def start(l, r): return r + T[l]['pfad'] + 'index.html'
 def leiste(l, r, heim):
     t = T[l]
     spr = ''.join(f'<a href="{start(x,r)}" hreflang="{x}"{" aria-current=true" if x==l else ""}>{n}</a>' for x,n in (('de','Deutsch'),('it','Italiano'),('en','English')))
-    nav = ''.join(f'<a href="{heim}#{i}">{e(n)}</a>' for i,n in t['nav'])
+    nav = ''.join(f'<a href="{heim}#{i}">{e(n)}</a>' for i,n in seite.N[l]['nav'])
     return f'''<div class="oben"><div class="w"><span>{e(t['buero'])} · <a href="tel:{TEL}">{TELA}</a></span><span class="spr" role="navigation" aria-label="{t['sprache']}">{spr}</span></div></div>
 <header class="kopf"><div class="w"><a class="logo" href="{heim or '#'}">My<b>Burano</b></a><nav aria-label="{t['menue']}">{nav}</nav></div></header>
 '''
@@ -196,65 +197,11 @@ def wahl(i, t):
     return f'<label for="{i}">{e(t["f"][i])}<select id="{i}"><option value="">{e(t["egal"])}</option>' + ''.join(f'<option>{e(x)}</option>' for x in t[i]) + '</select></label>'
 
 def startseite(l):
-    t = T[l]; r = '../' if t['pfad'] else ''; f = t['f']; url = B + t['pfad']
+    t = T[l]; r = '../' if t['pfad'] else ''; url = B + t['pfad']
     alt = ''.join(f'<link rel="alternate" hreflang="{x}" href="{B}{T[x]["pfad"]}">\n' for x in T) + f'<link rel="alternate" hreflang="x-default" href="{B}en/">\n'
     faq = {'@context':'https://schema.org','@type':'FAQPage','inLanguage':l,'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in t['faq']]}
-    h = kopf(l, r, url, t['titel'], t['desc'], alt, ld(FIRMA)+ld(faq)+'\n') + leiste(l, r, '')
-    ziele = ''.join(f'<a href="#suche" data-zweck="{k}" style="--c:{FARBE[k]}"><strong>{e(a)}</strong><span>{e(b)}</span></a>' for k,(a,b) in t['ziel'].items())
-    nutz = ''
-    for k,(p,li) in t['nutz'].items():
-        m = f'<a class="mehr" href="{MEHR[k]}">{t["mehr"]}: {e(t["ziel"][k][0])}</a>' if t['mehr'] else ''
-        nutz += f'<article style="--c:{FARBE[k]}"><h3>{e(t["ziel"][k][0])}</h3><div><p>{e(p)}</p><ul class="haken">' + ''.join(f'<li>{e(x)}</li>' for x in li) + f'</ul>{m}</div></article>\n'
-    hand = ''.join(f'<li><h3>{e(a)}</h3><p>{e(b)}</p></li>' for a,b in t['hand'])
-    ins = ''
-    for n,p in t['inseln']:
-        m = f'<a class="mehr" href="immobilien-{n.lower()}.html">{t["mehr"]}: {n}</a>' if t['mehr'] and n!='Burano' else ''
-        ins += f'<div><h3>{n}</h3><p>{e(p)}</p>{m}</div>'
-    fot = ''.join(f'<img src="{r}fotos/{d}.jpg" alt="{e(a)}" width="{w}" height="{hh}" loading="lazy">' for (d,w,hh),a in zip((('burano-uferplatz-lagune',1200,676),('burano-kanal-zur-lagune',577,640),('burano-hausfassaden',656,720)), t['bilder']))
-    fq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q,a in t['faq'])
-    em = f'<a class="btn leer" id="em" data-an="{e(MAIL)}" href="mailto:{e(MAIL)}">{e(t["em"])}</a>' if MAIL else ''
-    h += f'''<main>
-<div class="hero"><img src="{r}fotos/burano-bunte-haeuser.jpg" alt="{e(t['bild1'])}" width="1400" height="788" fetchpriority="high"><div class="w">
-<h1>{e(t['h1'])}</h1><p>{e(t['intro'])}</p>
-<h2>{e(t['frage'])}</h2><div class="ziele">{ziele}</div>
-</div></div>
-
-<section id="suche" class="suche"><form id="auftrag" class="w" novalidate>
-<div class="kopfz"><h2>{e(t['s_h'])}</h2><p class="lead">{e(t['s_p'])}</p></div>
-<div>
-<fieldset><legend>{e(f['zweck'])}</legend><div class="chips">{chips('zweck',t['zweck'],'radio')}</div><p class="info" id="hinweis" aria-live="polite"></p></fieldset>
-<fieldset><legend>{e(f['insel'])}</legend><div class="chips">{chips('insel',t['insel'])}</div></fieldset>
-<fieldset><legend>{e(f['objekt'])}</legend><div class="chips">{chips('art',t['art'])}{chips('zustand',t['zustand'])}</div></fieldset>
-<fieldset><div class="feld">{wahl('groesse',t)}{wahl('budget',t)}{wahl('zeit',t)}</div></fieldset>
-<fieldset><legend>{e(f['wunsch'])}</legend><div class="chips">{chips('wunsch',t['wunsch'])}</div></fieldset>
-<fieldset><legend>{e(f['hilfe'])}</legend><div class="chips">{chips('hilfe',t['hilfe'])}</div></fieldset>
-<fieldset><label class="voll" for="notiz">{e(f['notiz'])}<textarea id="notiz" maxlength="1200"></textarea></label></fieldset>
-<fieldset><div class="feld"><label for="name">{e(f['name'])}<input type="text" id="name" autocomplete="name"></label><label for="tel">{e(f['tel'])}<input type="tel" id="tel" autocomplete="tel"></label><label for="mail">{e(f['mail'])}<input type="email" id="mail" autocomplete="email"></label></div></fieldset>
-</div>
-<div class="zettel"><h3>{e(t['z_h'])}</h3><dl id="liste"></dl>
-<a class="btn gold" id="wa" href="{WA}" target="_blank" rel="noopener">{e(t['wa'])}</a>{em}
-<p class="fehler" id="fehler" role="alert"></p>
-<small>{e(t['klein'])} <a href="{r}datenschutz.html" style="color:#fff">{e(t['ds'])}</a></small></div>
-</form></section>
-
-<section id="nutzung" class="weiss"><div class="w"><h2>{e(t['n_h'])}</h2><p class="lead">{e(t['n_p'])}</p><div class="nutz">
-{nutz}</div></div></section>
-
-<section id="service" class="hand"><div class="w"><h2>{e(t['h_h'])}</h2><p class="lead">{e(t['h_p'])}</p>
-<div class="g"><img src="{r}fotos/burano-haus-zum-renovieren.jpg" alt="{e(t['bild2'])}" width="507" height="720" loading="lazy"><ol>{hand}</ol></div></div></section>
-
-<section id="inseln"><div class="w"><h2>{e(t['i_h'])}</h2><div class="inseln">{ins}</div><div class="fotos">{fot}</div></div></section>
-
-<section id="fragen" class="weiss"><div class="w"><h2>{e(t['q_h'])}</h2><div class="faq">{fq}</div><p class="stand">{e(t['stand'])}</p></div></section>
-
-<section id="kontakt" class="kontakt"><div class="w"><div><h2>{e(t['k_h'])}</h2><p class="lead">{e(t['k_p'])}</p><div class="btns"><a class="btn" href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a class="btn leer" href="tel:{TEL}">{e(t['anruf'])}</a></div></div>
-<address><strong>MyBurano</strong><br>Terra Nova 112<br>30142 Burano (VE)<br>{TELA}{'<br>'+e(MAIL) if MAIL else ''}</address></div></section>
-</main>
-''' + fuss(l, r) + f'''<script type="application/json" id="texte">{json.dumps(t['js'],ensure_ascii=False)}</script>
-<script src="{r}suchauftrag.js"></script>
-</body>
-</html>
-'''
+    k = kopf(l, r, url, t['titel'], t['desc'], alt, ld(FIRMA)+ld(faq)+'\n').replace('immo.css', 'insel.css')
+    h = seite.baue(l, t, r, url, k, '', (chips, lambda i,t: wahl(i,t).replace('<label ','<label class="t" '), fuss), WA, TEL, TELA)
     z = W / t['pfad']; z.mkdir(exist_ok=True); (z/'index.html').write_text(h, encoding='utf-8')
     return url
 

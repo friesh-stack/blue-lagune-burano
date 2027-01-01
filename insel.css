@@ -1,0 +1,187 @@
+/* Startseite MyBurano: Farben, Wasser, Häuser */
+@font-face{font-family:Outfit;src:url(fonts/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-500i.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
+:root{--aqua:#00B4D8;--lagune:#0077B6;--koralle:#FF6B6B;--gold:#FFD166;--mint:#06D6A0;--sand:#FFF8F0;--nacht:#01111F;--gelb:#f6b21b;--rot:#d6382f;--blau:#1f6fd1;--gruen:#1f9d63;--rosa:#ef6fa0;--tuerkis:#22b5b0;--lila:#8a5cc4;--orange:#f0812e}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--nacht);color:#fff;font:400 18px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,7.4vw,92px)}
+p{margin:0}a{color:inherit}img{display:block}
+.w{width:min(1240px,100% - 36px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border-radius:99px;border:0;background:var(--gold);color:var(--nacht);font:600 18px Outfit,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:scale(1.04)}
+.btn.glas{background:rgba(1,17,31,.35);color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Kopf */
+.kopf{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+.kopf.fest{background:rgba(1,17,31,.94)}
+.kopf .w{display:flex;align-items:center;gap:18px;min-height:64px}
+.logo{font:600 30px/1 Cormorant,Georgia,serif;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.logo b{color:var(--gold);font-weight:600}
+.kopf nav{margin-left:auto;display:flex}
+.kopf nav a{padding:12px;text-decoration:none;font-size:16.5px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.spr{display:flex}.spr a{padding:10px 7px;text-decoration:none;font-size:15px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.spr a[aria-current]{color:var(--gold);font-weight:600}
+
+/* Auftakt */
+.auftakt{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:grid;align-items:end}
+.dia{position:absolute;inset:0;opacity:0;transition:opacity 1.6s}
+.dia.an{opacity:1}
+.dia img{width:100%;height:100%;object-fit:cover}
+.dia.an img{animation:zoom 9s ease-out both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.auftakt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,17,31,.34),transparent 26%,transparent 40%,rgba(1,17,31,.72))}
+.auftakt .w{position:relative;z-index:2;padding-bottom:clamp(96px,15vh,150px)}
+.auftakt h1{font-size:clamp(54px,10.5vw,138px);line-height:.92;text-shadow:0 2px 30px rgba(1,17,31,.55)}
+.auftakt h1 em{display:block;color:var(--gold)}
+.auftakt p{margin:20px 0 26px;font-size:clamp(18px,2vw,23px);text-shadow:0 1px 14px rgba(1,17,31,.9)}
+.welle{position:absolute;left:0;bottom:-1px;width:200%;height:64px;z-index:3;animation:treib 14s linear infinite}
+.welle.b{animation-duration:22s;animation-direction:reverse;opacity:.55;bottom:8px}
+@keyframes treib{to{transform:translateX(-50%)}}
+
+/* Häuserzeile */
+.zeile{position:relative;background:linear-gradient(#8fd8f2,#d6f3fb 46%,#fff1cf 60%);color:var(--nacht);overflow:hidden;padding-top:clamp(56px,8vw,100px)}
+.zeile h2{text-align:center}
+.zeile .sub{text-align:center;margin-top:12px;font-size:20px}
+.gasse{position:relative;display:flex;align-items:flex-end;justify-content:center;margin-top:36px;z-index:2}
+.haus{position:relative;flex:1 1 0;max-width:210px;height:var(--h);background:linear-gradient(90deg,rgba(0,0,0,.13),transparent 14%),var(--c);text-decoration:none;color:#fff;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+a.haus:hover,a.haus:focus-visible{transform:translateY(-12px)}
+.haus::before{content:"";position:absolute;left:-5px;right:-5px;top:-20px;height:22px;background:repeating-linear-gradient(90deg,#b4552f 0 11px,#98431f 11px 14px);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%)}
+.fen{position:absolute;top:calc(var(--h)*.11);left:12%;right:12%;display:flex;justify-content:space-between}
+.fen.u{top:calc(var(--h)*.4)}
+.fen i{width:36%;aspect-ratio:1/1.25;background:linear-gradient(#17314a,#3c6788);border:3px solid #fff;position:relative}
+.fen i::before,.fen i::after{content:"";position:absolute;top:-3px;bottom:-3px;width:34%;background:var(--l,#1c6b45)}
+.fen i::before{right:100%;margin-right:3px}.fen i::after{left:100%;margin-left:3px}
+.fen i{width:24%;margin-inline:6%}
+.tuer{position:absolute;bottom:0;left:50%;width:34%;height:27%;transform:translateX(-50%);background:linear-gradient(90deg,#5d3517 49%,#3d220d 49% 51%,#5d3517 51%);border:4px solid #fff;border-bottom:0;transform-origin:left}
+.schild{position:absolute;left:50%;bottom:31%;transform:translateX(-50%);z-index:2;background:#fff;color:var(--nacht);font-weight:600;font-size:clamp(13px,1.45vw,18px);line-height:1.15;padding:7px 11px;border-radius:8px;text-align:center;box-shadow:0 4px 14px rgba(1,17,31,.3);max-width:calc(100% - 8px);width:max-content}
+.kai{position:relative;height:16px;background:#d9cdb8;border-bottom:7px solid #a4937a;z-index:3}
+.wasser{position:relative;height:clamp(110px,17vw,190px);background:linear-gradient(#1487b8,#014a73);overflow:hidden}
+.wasser .gasse{margin:0;transform:scaleY(-1);transform-origin:top;position:absolute;top:0;left:0;right:0;bottom:auto;opacity:.5;filter:blur(1.5px);translate:0 100%;animation:spiegel 5s ease-in-out infinite alternate}
+@keyframes spiegel{from{transform:scaleY(-1) skewX(-1.4deg)}to{transform:scaleY(-.97) skewX(1.4deg)}}
+.wasser::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.13) 0 2px,transparent 2px 13px);animation:glanz 4s ease-in-out infinite alternate}
+@keyframes glanz{to{transform:translateY(9px)}}
+.boot{position:absolute;z-index:4;bottom:26%;width:clamp(84px,11vw,140px);animation:fahrt 30s linear infinite}
+@keyframes fahrt{from{left:-16%}to{left:108%}}
+
+/* Farbwand */
+.wand{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(130px,21vw,320px);gap:0;position:relative;grid-auto-flow:dense}
+.wand button,.wand div{border:0;padding:0;position:relative;overflow:hidden;cursor:zoom-in;background:var(--c,#123);color:#fff}
+.wand img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.wand button:hover img{transform:scale(1.07)}
+.wand .ho{grid-row:span 2}.wand .br{grid-column:span 2}
+.wand div{display:grid;place-items:center;cursor:default;text-align:center;padding:10px}
+.wand div span{font:italic 600 clamp(28px,4.6vw,66px)/1 Cormorant,Georgia,serif}
+.gross{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
+.gross::backdrop{background:rgba(1,17,31,.93)}
+.gross img{max-width:96vw;max-height:86vh;border-radius:8px}
+.gross button{display:block;margin:10px auto 0}
+
+/* Wasser, Fähren, Strand */
+.meer{position:relative;background:linear-gradient(transparent 45%,rgba(0,100,155,.95)),url(fotos/q-lagune-abend.jpg) 50% 60%/cover;padding-top:clamp(230px,38vw,470px);padding-bottom:54px;overflow:hidden}
+.meer h2{text-shadow:0 2px 26px rgba(1,17,31,.7)}
+.faehren{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:12px;margin-top:30px}
+.faehren div{border-radius:20px;padding:20px 22px;background:var(--c);color:var(--nacht)}
+.faehren strong{display:block;margin-bottom:8px;font:600 clamp(44px,5.4vw,72px)/.95 Cormorant,Georgia,serif}
+.faehren small{font-size:20px;font-family:Outfit}
+.faehren b{font-size:20px;font-weight:600}
+.faehren span{display:block;font-size:16px;line-height:1.35}
+.karte{height:clamp(400px,58vw,640px);background:#a9d3de;z-index:1}
+.leaflet-container{font:15px Outfit,sans-serif}
+.pin{background:none;border:0}
+.pin span{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;background:var(--c);color:#fff;font-weight:600;font-size:15px;padding:6px 11px;border-radius:9px;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.pin span.d{color:var(--nacht)}
+.pin span::after{content:"";position:absolute;left:50%;top:100%;margin-left:-7px;border:7px solid transparent;border-top-color:#fff}
+
+/* Achtel */
+.achtel{background:var(--rot);color:#fff;padding-block:clamp(64px,9vw,120px);position:relative;overflow:hidden}
+.achtel .g{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.achtel h2 em{color:var(--gold)}
+.achtel .sub{font-size:21px;margin-top:18px;max-width:34ch}
+.acht{display:grid;grid-template-columns:repeat(8,1fr);align-items:end;height:clamp(150px,20vw,230px);margin-top:34px;border-bottom:8px solid #7e1a14}
+.acht i{height:var(--h);background:var(--c);position:relative;opacity:.42;border-top:9px solid #7e2f17}
+.acht i::after{content:"";position:absolute;left:28%;right:28%;top:22%;height:24%;background:#17314a;border:2px solid #fff}
+.acht i.du{opacity:1;transform:scale(1.13);transform-origin:bottom;z-index:2;box-shadow:0 0 50px rgba(255,209,102,.9)}
+.acht i.du::after{background:#ffe9a8}
+.acht u{position:absolute;bottom:calc(100% + 18px);left:50%;transform:translateX(-50%);background:var(--gold);color:var(--nacht);font-style:normal;font-weight:600;text-decoration:none;white-space:nowrap;border-radius:8px;padding:5px 11px;font-size:16px}
+.rech{background:#fff;color:var(--nacht);border-radius:26px;padding:clamp(24px,3vw,40px)}
+.rech label{font-weight:500;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rech input{width:100%;height:44px;accent-color:var(--rot)}
+.rech output{display:block;font:600 clamp(56px,7vw,92px)/1 Cormorant,Georgia,serif;color:var(--rot);white-space:nowrap}
+.rech .f{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 22px;text-align:center}
+.rech .f div{background:var(--sand);border-radius:14px;padding:12px 6px;font-size:15px;line-height:1.3}
+.rech .f b{display:block;margin-bottom:5px;font:600 36px/1 Cormorant,Georgia,serif}
+.rech .btn{width:100%;background:var(--rot);color:#fff}
+.rech small{display:block;margin-top:14px;font-size:14.5px;color:#4b5b68}
+
+/* Leistungen */
+.hand{background:var(--sand);color:var(--nacht);padding-top:clamp(64px,9vw,110px)}
+.fliesen{display:grid;grid-template-columns:repeat(6,1fr);margin-top:38px}
+.fliesen div{background:var(--c);color:var(--t,#fff);padding:26px 18px;min-height:clamp(200px,23vw,310px);display:flex;flex-direction:column;justify-content:space-between}
+.fliesen svg{width:54px;height:54px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fliesen h3{font-size:clamp(27px,2.7vw,38px)}
+.fliesen p{font-size:16px;line-height:1.3;margin-top:6px}
+
+/* Suchauftrag */
+.suche{position:relative;background:url(fotos/q-blau-orange.jpg) 60% 40%/cover;padding-block:clamp(54px,8vw,110px)}
+.box{background:#fff;color:var(--nacht);border-radius:28px;max-width:720px;padding:clamp(24px,4vw,46px);box-shadow:0 20px 70px rgba(1,17,31,.35)}
+.box h2{font-size:clamp(38px,5vw,58px)}
+.punkte{display:flex;gap:6px;margin:20px 0 26px}
+.punkte i{flex:1;height:10px;border-radius:5px;background:#e6ded2;transition:background .3s}
+fieldset{border:0;margin:0;padding:0}
+.js .st{display:none}.js .st.an{display:block;animation:rein .35s}
+@keyframes rein{from{opacity:0;transform:translateX(24px)}}
+legend{padding:0;font-weight:600;font-size:23px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chips label{position:relative}
+.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:52px;padding:10px 20px;border-radius:99px;border:2px solid #d5c9b6;line-height:1.2}
+.chips input:checked+span{background:var(--lagune);border-color:var(--lagune);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.info{background:#e2f5fa;border-radius:14px;padding:14px 18px;font-size:16.5px}.info:empty{display:none}
+.box label.t{display:block;font-weight:500;margin-bottom:16px}
+.box select,.box textarea,.box input[type=text],.box input[type=tel],.box input[type=email]{width:100%;min-height:54px;margin-top:6px;padding:12px 15px;font:400 17px Outfit,sans-serif;color:var(--nacht);background:#fff;border:2px solid #d5c9b6;border-radius:14px}
+.nav2{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.nav2 .z{background:transparent;padding-inline:8px}
+.fehler{color:#b3261e;font-weight:500;margin-top:12px}.fehler:empty{display:none}
+.liste{font-size:16.5px;color:#3c4b57;margin-bottom:14px;overflow-wrap:anywhere}
+.klein{font-size:15px;color:#4b5b68;margin-top:14px}
+
+/* Gut zu wissen, Kontakt */
+.wissen{background:var(--sand);color:var(--nacht);padding-block:54px}
+.wissen h2{font-size:clamp(34px,4vw,50px);margin-bottom:18px}
+details{border-top:2px solid #eadfce}
+summary{cursor:pointer;padding:16px 0;font-weight:500;font-size:19px}
+details p{padding-bottom:18px;max-width:70ch;color:#3c4b57}
+.stand{font-size:15px;color:#4b5b68;margin-top:16px;max-width:75ch}
+.ende{position:relative;min-height:86vh;display:grid;align-items:end;background:linear-gradient(transparent 20%,rgba(1,17,31,.88)),url(fotos/q-spiegelung.jpg) 50% 40%/cover;padding-block:120px 60px}
+.ende p{font-size:20px;margin:16px 0 26px;text-shadow:0 1px 12px var(--nacht)}
+.ende h2{text-shadow:0 2px 26px rgba(1,17,31,.7)}
+footer{background:var(--nacht);padding-block:30px 40px;font-size:15.5px;color:#c8d8e1}
+footer .l{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:14px}footer .l a{padding-block:7px;color:#fff}
+
+@media(min-width:641px){.wand .mad{grid-row:auto}.wand .pia{grid-column:span 2}}
+@media(max-width:900px){
+  .spr{margin-left:auto}.kopf .w{flex-wrap:wrap;gap:0}.kopf nav{order:3;width:100%;margin:0 -12px;overflow-x:auto;scrollbar-width:none}.kopf nav a{flex:none;padding:8px 12px 12px}html{scroll-padding-top:104px}
+  .fliesen{grid-template-columns:repeat(3,1fr)}
+  .faehren{grid-template-columns:1fr 1fr 1fr}.faehren div:first-child{grid-column:1/-1}
+  .achtel .g{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+  .gasse{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x proximity;padding-top:36px;margin-top:10px;scrollbar-width:none}
+  .haus{flex:0 0 36vw;max-width:none;scroll-snap-align:center}
+  .schild{font-size:16px}
+  .meer{background-image:linear-gradient(transparent 10%,rgba(0,80,130,.55) 40%,rgba(0,100,155,.95)),url(fotos/q-lagune-abend.jpg);background-position:42% 50%}
+  .auftakt::after{background:linear-gradient(180deg,rgba(1,17,31,.5),transparent 24%,rgba(1,17,31,.12) 36%,rgba(1,17,31,.8))}
+  .wasser .gasse{overflow:hidden;padding:0}
+  .wand{grid-template-columns:1fr 1fr;grid-auto-rows:46vw}
+  .fliesen{grid-template-columns:1fr 1fr}.fliesen div{min-height:190px;padding:20px 16px}
+  .faehren{gap:8px}.faehren div{padding:14px 12px}.faehren small{font-size:16px}.faehren b{font-size:17px}.faehren strong{font-size:40px}.faehren span{font-size:15px}
+  .faehren div:first-child strong{font-size:64px}
+  .ende{background-image:linear-gradient(transparent 30%,rgba(1,17,31,.88)),url(fotos/h-spiegelung.jpg)}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.boot{left:12%}}
