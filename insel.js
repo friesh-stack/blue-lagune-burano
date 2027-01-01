@@ -30,19 +30,41 @@ document.querySelectorAll('.wand button').forEach(b => b.addEventListener('click
 }));
 gross.addEventListener('click', () => gross.close());
 
-// Karte lädt, sobald man in ihre Nähe scrollt
-const karte = $('karte');
+// Inselkarten: Burano, Mazzorbo, Torcello, Umgebung. Lädt erst, wenn man in die Nähe scrollt.
+const karte = $('karte'), liste = $('oliste');
+const rt = [...document.querySelectorAll('.reiter button')], fk = [...document.querySelectorAll('.filt button')];
+let ins = 0, m, gr;
+const eng = innerWidth < 641;
+const zeigen = () => {
+  const an = new Set(fk.filter(b => b.getAttribute('aria-pressed') === 'true').map(b => b.dataset.k));
+  const P = T.orte.filter(o => o[0] === ins && an.has(o[1]));
+  liste.textContent = '';
+  if (gr) gr.clearLayers();
+  for (const [, k, z, la, lo, n] of P) {
+    const li = document.createElement('li'), b = document.createElement('button'), s = document.createElement('span');
+    b.type = 'button'; s.textContent = z; b.append(s, ' ' + n); li.append(b); liste.append(li);
+    if (!gr) continue;
+    const mk = L.marker([la, lo], { icon: L.divIcon({ className: 'ort k-' + k, html: '<i>' + z + '</i>', iconSize: eng ? [28, 28] : [38, 38] }), title: n, alt: n }).addTo(gr);
+    mk.bindPopup(document.createTextNode(n).textContent.replace(/[<>&]/g, ''), { closeButton: false, offset: [0, -12] });
+    b.addEventListener('click', () => { m.setView([la, lo], ins === 3 ? 12 : 18); mk.openPopup(); });
+  }
+};
+const einpassen = () => {
+  const A = T.orte.filter(o => o[0] === ins).map(o => [o[3], o[4]]);
+  m.fitBounds(A, { padding: eng ? [18, 18] : [34, 34], maxZoom: 17 });
+};
+rt.forEach(b => b.addEventListener('click', () => {
+  ins = +b.dataset.i; rt.forEach(x => x.setAttribute('aria-selected', x === b)); zeigen(); if (m) einpassen();
+}));
+fk.forEach(b => b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); zeigen(); }));
+zeigen();
 const laden = () => {
   const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = R + 'karte/leaflet.css'; document.head.append(c);
   const s = document.createElement('script'); s.src = R + 'karte/leaflet.js'; document.body.append(s);
   s.onload = () => {
-    const m = L.map(karte, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false }).setView([45.471, 12.41], innerWidth < 700 ? 11 : 12);
+    m = L.map(karte, { scrollWheelZoom: false, zoomSnap: .25 }).setView([45.4855, 12.4170], 16);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(m);
-    const P = [[45.4854, 12.4168, 'Burano', '#d6382f'], [45.4862, 12.4045, 'Mazzorbo', '#1f9d63'], [45.4985, 12.4183, 'Torcello', '#1f6fd1'], [45.4585, 12.3525, 'Murano', '#8a5cc4'], [45.4375, 12.3358, T.venedig, '#0077B6'], [45.445, 12.4611, T.strand, '#FFD166', 1]];
-    for (const [la, lo, n, f, dunkel] of P) {
-      const h = document.createElement('span'); h.textContent = n; h.style.setProperty('--c', f); if (dunkel) h.className = 'd';
-      L.marker([la, lo], { icon: L.divIcon({ className: 'pin', html: h.outerHTML, iconSize: [0, 0] }), title: n }).addTo(m).on('click', () => m.flyTo([la, lo], 15));
-    }
+    gr = L.layerGroup().addTo(m); zeigen(); einpassen();
   };
 };
 const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); laden(); } }, { rootMargin: '500px' });
