@@ -4,6 +4,7 @@ Texte unten ändern, dann:  python3 scripts/build_immobilien.py
 Kontakt-E-Mail: Umgebungsvariable MYBURANO_MAIL setzen. Ohne sie erscheint kein E-Mail-Knopf."""
 import json, html, os, pathlib, datetime
 import startseite as seite
+V = seite.V
 W = pathlib.Path(__file__).resolve().parent.parent
 B = 'https://myburano.com/'
 HEUTE = datetime.date.today().isoformat()
@@ -168,7 +169,7 @@ def kopf(l, r, url, titel, desc, alt, extra=''):
 <meta name="theme-color" content="#01111F">
 <link rel="icon" href="{r}icon-192.png">
 <link rel="preload" href="{r}fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{r}immo.css">
+<link rel="stylesheet" href="{r}immo.css?v={V('immo.css')}">
 {extra}</head>
 <body>
 '''
@@ -200,7 +201,7 @@ def startseite(l):
     t = T[l]; r = '../' if t['pfad'] else ''; url = B + t['pfad']
     alt = ''.join(f'<link rel="alternate" hreflang="{x}" href="{B}{T[x]["pfad"]}">\n' for x in T) + f'<link rel="alternate" hreflang="x-default" href="{B}en/">\n'
     faq = {'@context':'https://schema.org','@type':'FAQPage','inLanguage':l,'mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in t['faq']]}
-    k = kopf(l, r, url, t['titel'], t['desc'], alt, ld(FIRMA)+ld(faq)+'\n').replace('immo.css', 'insel.css')
+    k = kopf(l, r, url, t['titel'], t['desc'], alt, ld(FIRMA)+ld(faq)+'\n').replace('immo.css?v='+V('immo.css'), 'insel.css?v='+V('insel.css'))
     h = seite.baue(l, t, r, url, k, '', (chips, lambda i,t: wahl(i,t).replace('<label ','<label class="t" '), fuss), WA, TEL, TELA)
     z = W / t['pfad']; z.mkdir(exist_ok=True); (z/'index.html').write_text(h, encoding='utf-8')
     return url

@@ -1,5 +1,9 @@
 """Startseite von myburano.com (Bilder, Farben, Wasser). Wird von build_immobilien.py benutzt."""
-import html, json
+import html, json, hashlib, pathlib
+_W = pathlib.Path(__file__).resolve().parent.parent
+def V(datei):
+    'Kurzer Fingerabdruck der Datei, damit Browser nach Änderungen nicht die alte Fassung zeigen.'
+    return hashlib.md5((_W/datei).read_bytes()).hexdigest()[:8]
 e = html.escape
 
 N = {
@@ -76,7 +80,7 @@ def _f(titel, autor, liz, datei):
 S4, S3 = ('by-sa/4.0','CC BY-SA 4.0'), ('by-sa/3.0','CC BY-SA 3.0')
 FREMD = [('Via Vigna','Marco Ober',S4,'Via_vigna_House_entrance_in_Burano,_detail.jpg'),('Houses of Burano','Marco Ober',S4,'Houses_of_Burano_painted_with_complementary_colours.jpg'),
  ('Burano von der Fähre','Zairon',S4,'Venezia_Blick_von_der_F%C3%A4hre_auf_die_Isola_Burano_07.jpg'),('Anleger Burano','GodeNehler',S4,'Venedig_ACTV_Stop_Burano-4349.jpg'),('Kitesurfer an der Adria bei Lignano','Nem80',S3,'KItesurfing_Lignano.JPG'),('Venice Market','Modris Putns',S3,'Venice_Market,_Rialto_-_panoramio.jpg')]
-FOTOS = 'Foto (zugeschnitten, Farben angepasst): ' + '; '.join(_f(*x) for x in FREMD) + '.'
+FOTOS = '; '.join(_f(*x) for x in FREMD) + '.'
 
 def baue(l, t, r, url, kopf, ld_teile, hilf, WA, TEL, TELA):
     n = N[l]; f = t['f']; chips, wahl, fuss = hilf
@@ -144,8 +148,8 @@ def baue(l, t, r, url, kopf, ld_teile, hilf, WA, TEL, TELA):
 
 <section class="ende" id="kontakt"><div class="w"><h2>{e(n['e_h'])}</h2><p>{e(n['e_p'])}</p><div class="btns"><a class="btn" href="{WA}" target="_blank" rel="noopener">WhatsApp</a><a class="btn glas" href="tel:{TEL}">{TELA}</a></div></div></section>
 </main>
-''' + fuss(l, r).replace('</p></div></footer>', ' ' + FOTOS + '</p></div></footer>') + f'''<script type="application/json" id="texte">{json.dumps(js,ensure_ascii=False)}</script>
-<script src="{r}insel.js"></script>
+''' + fuss(l, r).replace('</p></div></footer>', ' ' + {'de':'Fotos (zugeschnitten, Farben angepasst): ','it':'Foto (ritagliate, colori ritoccati): ','en':'Photos (cropped, colours adjusted): '}[l] + FOTOS + '</p></div></footer>') + f'''<script type="application/json" id="texte">{json.dumps(js,ensure_ascii=False)}</script>
+<script src="{r}insel.js?v={V('insel.js')}"></script>
 </body>
 </html>
 '''
