@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:38:18.679Z",
+  "updated": "2027-01-01T08:05:40.308Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -4326,8 +4326,8 @@
       "text": "Thiessow auf alten Postkarten: Badestrand mit Strandkörben, Südstrand mit Lotsenberg, Fischerboote am Strand, Brandung, die Strandpromenade und ein altes Fischerhäuschen in Klein Zicker. Heute wohnen Sie hier in der Dünenvilla & Strandvilla in Thiessow: duenenvilla.de\n\nMusik: „Ankerplatz Rügen“",
       "hashtags": "#Rügen #Thiessow #AltePostkarten #Geschichte #Mönchgut #KleinZicker #Ostsee #Ferienwohnung",
       "videoUrl": "https://myburano.com/social/videos/2026-12_thiessow_postkarten.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-thiessow_postkarten-x",
@@ -4340,9 +4340,9 @@
       "text": "Thiessow wie es einmal war 📮 👉 duenenvilla.de",
       "hashtags": "#Rügen #Thiessow #AltePostkarten #Geschichte",
       "videoUrl": "https://myburano.com/social/videos/2026-12_thiessow_postkarten.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-thiessow_postkarten-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     }
   ]
 }
