@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:40:35.055Z",
+  "updated": "2027-01-02T11:19:07.630Z",
   "items": [
     {
       "id": "short-polarlicht-youtube",
@@ -2563,8 +2563,8 @@
       "text": "Silvester auf Rügen: Höhenfeuerwerk über der Ostsee in Binz und Göhren, gespiegelt im Wasser an der Seebrücke. Wir wünschen einen guten Rutsch ins neue Jahr! Musik: „Rügen Winter Light“.\n\nVermietest du auf Rügen? Deine eigene Landingpage mit 3 Unterseiten auf ostseebad-mönchgut.de – 14 Tage gratis testen, danach nur 9 € im Monat.",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz #Göhren #Ostsee #Seebrücke #NeuesJahr",
       "videoUrl": "https://myburano.com/social/videos/2026-12_feuerwerk_binz_goehren.mp4",
-      "status": "freigegeben",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "status": "verpasst",
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-feuerwerk_binz_goehren-x",
@@ -2577,9 +2577,9 @@
       "text": "Höhenfeuerwerk an der Ostsee 🎆 Guten Rutsch! 👉 ostseebad-mönchgut.de",
       "hashtags": "#Rügen #Silvester #Feuerwerk #Binz",
       "videoUrl": "https://myburano.com/social/videos/2026-12_feuerwerk_binz_goehren.mp4",
-      "status": "freigegeben",
+      "status": "verpasst",
       "linkFromId": "short-feuerwerk_binz_goehren-youtube",
-      "error": "Kanal nicht eingerichtet (Secrets fehlen)"
+      "error": "nicht gepostet: Termin liegt mehr als 36 Stunden zurück"
     },
     {
       "id": "short-ostsee_schlaeft-youtube",
