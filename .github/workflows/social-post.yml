@@ -28,6 +28,8 @@ jobs:
       TZ: Europe/Berlin
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main            # immer den neuesten Stand lesen, sonst postet ein wartender Lauf doppelt
 
       - uses: actions/setup-node@v4
         with:
